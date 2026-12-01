@@ -128,7 +128,7 @@
    "pages": [
     "/app/#/today"
    ],
-   "fix_kind": "page"
+   "fix_kind": "words"
   },
   {
    "id": "crm-ux-008",
@@ -224,7 +224,7 @@
    "pages": [
     "/app/"
    ],
-   "fix_kind": "page"
+   "fix_kind": "words"
   },
   {
    "id": "crm-ux-013",
@@ -243,7 +243,7 @@
    "pages": [
     "/app/"
    ],
-   "fix_kind": "page"
+   "fix_kind": "words"
   },
   {
    "id": "crm-ux-014",
@@ -263,7 +263,7 @@
     "/app/#/board",
     "/app/#/today"
    ],
-   "fix_kind": "page"
+   "fix_kind": "words"
   },
   {
    "id": "crm-ux-015",
@@ -282,7 +282,7 @@
    "pages": [
     "/"
    ],
-   "fix_kind": "page"
+   "fix_kind": "words"
   },
   {
    "id": "crm-ux-016",
@@ -353,7 +353,7 @@
    "principle_id": "p-one-path-one-set-of-words",
    "article": "",
    "fix": "step 2 leads with 'Tap the link Dinis sent you, on this phone', then Paste the link or code, QR picture or zip under 'Other ways' (agreed with cl-1.crm.sherpa)",
-   "fix_kind": "page",
+   "fix_kind": "words",
    "sent_to": "cl-1.conductor.crm",
    "status": "new"
   },
@@ -411,7 +411,7 @@
    "principle_id": "p-same-state-same-look",
    "article": "",
    "fix": "Mark a decision past its needed-by date with the overdue tag (shape, word and colour) used for overdue next steps.",
-   "fix_kind": "page",
+   "fix_kind": "words",
    "sent_to": "cl-1.conductor.crm",
    "status": "new"
   }
