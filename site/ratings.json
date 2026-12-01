@@ -755,16 +755,16 @@
   },
   "oscar.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Oscar",
-   "commit": "70d79bd",
+   "commit": "9529a89",
    "rating": 3,
    "five_designs": true,
-   "rounds": 1,
+   "rounds": 2,
    "agent": "b.site.oscar",
    "owner": "Oscar, a padel coach and personal trainer; first name and public Instagram only, with consent through Dinis Cruz",
    "maturity": "M3",
-   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (1 Dec, 70d79bd): five ideas told apart, axe clean in 20 views, under 8,000 px, sources honest. Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html",
-   "blocking": "no CSP live (the brief says there is one); no proof and nothing for a parent (content only Oscar can give); photos on Court only; chooser link wording; the IaC request's design_brief",
-   "phone_px": 3183
+   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (70d79bd). Round 2 (1 Dec, 9529a89): CSP live on every built page, axe clean in 20 views, under 8,000 px, chooser passes; Court and Drill cards at the 4 bar once (4 if round 3 repeats it). Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html",
+   "blocking": "no proof and nothing on who he coaches (content only Oscar can give); Court not yet its own idea apart from Drill cards; Scoreboard's thin type; Poster's headline over the photo; the IaC request's design_brief",
+   "phone_px": 4168
   }
  },
  "kpi": {
