@@ -24,7 +24,8 @@
   "maestro.b (since 2026-11-26T16:05Z): someone with remit, or Dinis's word, to replace .github/ci/build.mjs with the seed's copy; every Pages deploy here fails until then",
   "b.site.oscar (since 2026-12-01T19:50Z): round 1 fixes (CSP, photos on all five, Scoreboard, chooser link), then round 2",
   "Dinis: Oscar's content (who he coaches, levels, juniors, proof, a real line per offer) and his M5 yes",
-  "design.b.rounds: Cyber Essentials round 1 on live 670bd86"
+  "design.b.rounds: Cyber Essentials round 1 on live 670bd86",
+  "design.b.rounds: padel round 6 after Cyber Essentials round 1 (keeper's visual changes after Dinis said the designs are too text-based, relayed)"
  ],
  "dinis_can": [
   "look at Car Buyer and say so, which removes its draft notice (also on the hub's case)",
@@ -66,5 +67,5 @@
   "scheduled_wakes": "none (the 20 Nov hourly design loop is disabled)"
  },
  "session": "https://claude.ai/code/session_01Kw9UwDmfLmMC1vktxw9rF1",
- "heartbeat": "2026-12-01T23:25Z"
+ "heartbeat": "2026-12-01T23:30Z"
 }
