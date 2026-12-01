@@ -7,12 +7,12 @@
    "page": "/admin/team/",
    "kind": "design",
    "quote": "we are not using the space well here (on my screen)",
-   "observed": "at 1440 px the content is a 704 px column, 49% of the width",
+   "observed": "at 1440 px the content is a 704 px column, 49% of the width; ported into crm/admin/team.mjs by cl-1.crm.admin-dev (6041778), waiting to land",
    "principle": "Working pages use the width; reading pages keep a reading measure.",
    "article": "/designs/crm-tool/articles/use-the-screen-you-have.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent",
+   "status": "applied",
    "principle_id": "p-use-the-width",
    "pages": [
     "/admin/team/"
@@ -25,12 +25,12 @@
    "page": "/admin/team/",
    "kind": "information-design",
    "quote": "the information design on this page is not good",
-   "observed": "twelve agents as long label-and-value cards, one per screen",
+   "observed": "twelve agents as long label-and-value cards, one per screen; ported into crm/admin/team.mjs by cl-1.crm.admin-dev (6041778), waiting to land",
    "principle": "A page answers a question; the answer goes on the first screen.",
    "article": "/designs/crm-tool/articles/a-page-answers-a-question.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent",
+   "status": "applied",
    "principle_id": "p-page-answers-a-question",
    "pages": [
     "/admin/team/"
@@ -43,12 +43,12 @@
    "page": "/admin/team/",
    "kind": "information-design",
    "quote": "as a user I need to scroll large amount of text in order to get important insights and info (like for example which agents are working on what)",
-   "observed": "10,442 px tall at 1440 px, 17,557 px at 390 px, 2,437 words",
+   "observed": "10,442 px tall at 1440 px, 17,557 px at 390 px, 2,437 words; ported into crm/admin/team.mjs by cl-1.crm.admin-dev (6041778), waiting to land",
    "principle": "Show the shape, then the rows, then detail on demand.",
    "article": "/designs/crm-tool/articles/a-page-answers-a-question.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent",
+   "status": "applied",
    "principle_id": "p-shape-then-rows-then-detail",
    "pages": [
     "/admin/team/"
@@ -61,12 +61,12 @@
    "page": "/admin/team/",
    "kind": "design",
    "quote": "from a design point of view this is also a massive wall of gray",
-   "observed": "every label, value and description in the same muted grey",
+   "observed": "every label, value and description in the same muted grey; ported into crm/admin/team.mjs by cl-1.crm.admin-dev (6041778), waiting to land",
    "principle": "Grey is for what matters least; state carried by shape, colour and a word.",
    "article": "/designs/crm-tool/articles/use-the-screen-you-have.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent",
+   "status": "applied",
    "principle_id": "p-grey-for-least",
    "pages": [
     "/admin/team/"
@@ -196,12 +196,12 @@
    "page": "You, step 2",
    "kind": "flow",
    "quote": "step 2 on You shows five ways in at once: Choose the picture first on a phone, the rest under \"Other ways\"",
-   "observed": "",
+   "observed": "fixed on v0.1.99, iPhone 13 and SE emulation, per cl-1.crm.sherpa recheck 03 (walks/2026-12-01__recheck-03-v0.1.99)",
    "principle": "One primary action per step; the rest folded.",
    "article": "",
    "fix": "/designs/crm-tool/reviews/2026-12-01-cold-walk.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent",
+   "status": "verified",
    "principle_id": "p-one-primary-action-per-step",
    "pages": [
     "/app/#/me"
@@ -352,14 +352,14 @@
    ],
    "kind": "flow",
    "quote": "step 1 now says \"Dinis sends back a link\", but step 2 is still built around a QR code (drop area, picture tip)",
-   "observed": "",
+   "observed": "fixed on v0.1.99, iPhone 13 and SE emulation, per cl-1.crm.sherpa recheck 03 (walks/2026-12-01__recheck-03-v0.1.99)",
    "principle": "Each step says the same thing the step before promised.",
    "principle_id": "p-one-path-one-set-of-words",
    "article": "",
    "fix": "step 2 leads with 'Tap the link Dinis sent you, on this phone', then Paste the link or code, QR picture or zip under 'Other ways' (agreed with cl-1.crm.sherpa)",
    "fix_kind": "words",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "verified"
   },
   {
    "id": "crm-ux-020",
@@ -371,14 +371,14 @@
    ],
    "kind": "flow",
    "quote": "the broken-link route still shows the old error",
-   "observed": "",
+   "observed": "fixed on v0.1.99, iPhone 13 and SE emulation, per cl-1.crm.sherpa recheck 03 (walks/2026-12-01__recheck-03-v0.1.99)",
    "principle": "An error says what happened and what to do next.",
    "principle_id": "p-errors-say-what-to-do",
    "article": "",
    "fix": "",
    "fix_kind": "words",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "verified"
   },
   {
    "id": "crm-ux-021",
@@ -390,14 +390,14 @@
    ],
    "kind": "flow",
    "quote": "the invite landing does not say who invited you",
-   "observed": "",
+   "observed": "fixed on v0.1.99, iPhone 13 and SE emulation, per cl-1.crm.sherpa recheck 03 (walks/2026-12-01__recheck-03-v0.1.99)",
    "principle": "Tell people who sent them and why they are here.",
    "principle_id": "p-say-who-and-why",
    "article": "",
    "fix": "",
    "fix_kind": "words",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "verified"
   },
   {
    "id": "crm-ux-022",

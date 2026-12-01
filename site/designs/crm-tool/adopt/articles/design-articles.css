@@ -10,3 +10,11 @@
 .list-articles a { font-weight: 700; font-size: 19px; }
 table.dt { border-collapse: collapse; width: 100%; font-size: 15px; } table.dt th, table.dt td { border-bottom: 1px solid #dcd9d0; padding: 8px 10px 8px 0; text-align: left; vertical-align: top; }
 .rule, .pair p, .pair li, table.dt td { color: #1b1c1a; }
+/* Dark mode (added by cl-1.crm.admin-dev in 86c9a0b; folded back here). */
+@media (prefers-color-scheme: dark) {
+  .rule { background: rgba(124, 196, 171, .12); border-left-color: #7cc4ab; }
+  .pair > div { background: transparent; box-shadow: 0 0 0 1px rgba(255, 255, 255, .18) inset; }
+  .rule, .pair p, .pair li, table.dt td { color: inherit; }
+  table.dt th, table.dt td { border-bottom-color: rgba(255, 255, 255, .18); }
+}
+@media (max-width: 30rem) { table.dt { display: block; overflow-x: auto; } }
