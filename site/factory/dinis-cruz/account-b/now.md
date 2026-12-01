@@ -17,4 +17,4 @@ Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html
 
 **Deploy blocker (since 26 Nov, still open 27 Nov):** Pages fails axe colour contrast on the seeded /admin/, /agents/ and /start/. Cause (b.factory): our `.github/ci/build.mjs` is older than the seed's and fades the version chip (opacity .75). The fix is to copy the seed's build.mjs; that file is outside design.b's area, so it waits on Dinis's word, the seed's owner, or an agent with that remit (asked through maestro.b).
 
-**padel.sport.sovereignweb.site (1 Dec):** rated 4, M4 at round 5 (9607928): Court four of five at 4 or more in rounds 4 and 5, axe clean, under 8,000 px. Kept under Keeping a 4. Small: low-vision reading. M5 is the owner's yes. The IaC request (M0) is still owed.
+**padel.sport.sovereignweb.site (1 Dec):** rated 4, M4 at round 5 (9607928): Court four of five at 4 or more in rounds 4 and 5, axe clean, under 8,000 px. Kept under Keeping a 4. Small: low-vision reading. M5 is the owner's yes. Brief hosted at briefs/padel.html for the IaC request (M0), now with b.factory.
