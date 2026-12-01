@@ -1,5 +1,5 @@
 {
- "about": "Dinis Cruz's notes on the CRM (crm.tool.sovereignweb.site): design issues, concerns and bugs, one entry per observation, his words kept verbatim. Kept by cl-1.crm.design; to be indexed and graphed with the CRM librarian and ontologist once they run. Fields: id, source (who observed it; default Dinis Cruz), date, page, kind (design|information-design|wording|flow|bug|concern|principle), quote (verbatim), observed (measured facts), principle (the general lesson), article (where the lesson is written up), fix (proposal), sent_to, principle_id (stable id shared with the librarian and ontologist), pages (array of site paths; \"*\" for the whole site), fix_kind (page|spec|words), status (new|proposed|sent|applied|verified|wont-fix).",
+ "about": "Dinis Cruz's notes on the CRM (crm.tool.sovereignweb.site): design issues, concerns and bugs, one entry per observation, his words kept verbatim. Kept by cl-1.crm.design; to be indexed and graphed with the CRM librarian and ontologist once they run. Fields: id, source (who observed it; default Dinis Cruz), date, page, kind (design|information-design|wording|flow|bug|concern|principle), quote (verbatim), observed (measured facts), principle (the general lesson), article (where the lesson is written up), fix (proposal), sent_to, principle_id (stable id shared with the librarian and ontologist), pages (array of site paths; \"*\" for the whole site), fix_kind (page|spec|words), task (board item, when filed), status (new|proposed|sent|applied|verified|wont-fix).",
  "issues": [
   {
    "id": "crm-ux-001",
@@ -89,7 +89,8 @@
    "pages": [
     "*"
    ],
-   "fix_kind": "spec"
+   "fix_kind": "spec",
+   "task": "agreed by cl-1.conductor.crm; The Board first"
   },
   {
    "id": "crm-ux-006",
@@ -300,7 +301,8 @@
    "pages": [
     "/app/"
    ],
-   "fix_kind": "spec"
+   "fix_kind": "spec",
+   "task": "org-task0035 (cl-1.crm.vault-app)"
   },
   {
    "id": "crm-ux-017",
@@ -318,7 +320,8 @@
    "pages": [
     "/app/#/me"
    ],
-   "fix_kind": "spec"
+   "fix_kind": "spec",
+   "task": "org-task0036 (cl-1.crm.ontologist, then cl-1.crm.vault-app)"
   },
   {
    "id": "crm-ux-018",
@@ -336,7 +339,8 @@
    "pages": [
     "/app/#/me"
    ],
-   "fix_kind": "spec"
+   "fix_kind": "spec",
+   "task": "org-task0037 (cl-1.conductor.crm, finding the owner of the AWS and Gmail auth)"
   },
   {
    "id": "crm-ux-019",
