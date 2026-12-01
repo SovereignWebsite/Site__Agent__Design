@@ -32,3 +32,15 @@ Oscar's site, built from the same Studio, had animation that ran without end and
 ## The rating
 
 **Keeps 4, M4.** The hub's five designs and Learn pass 2.2.2, and no measured check failed. The one fail is on a Studio design sample, not on the hub's five designs. It is held to the same rule as Oscar's: fixed before the next round, or the site is rated 1 until it is fixed. M5 is still the owner's yes.
+
+## Follow-up: fixed (22:57 UTC, live 051c0ce, v0.1.83)
+
+The Studio pages are b.padel.studio's; it made the fixes. design.b.rounds scanned the 46 built pages again, with and without reduced motion.
+
+- **Arcade: pass.** "Press start" blinks three times (1.1 s each, 3.3 s in all) and then stays still.
+- **A Play/Pause on every animated court**, over its top-right corner, on /studio/, /studio/how/, the five Studio samples, /studio/play/ and the embed demos. Each has a visible focus ring; Enter pauses all drawing on the page and Space resumes it. It is on the phone's first screen wherever the drawing is, with one near miss: on matchday the button ends 8 px below the 844 px fold while the drawing's top edge moves on screen. Quarterly's drawing and button both start below the fold.
+- **Court and Learn still wait for Play.** Learn's six plays sit in closed sections; opening one does not start it, and each pauses on a second Enter. Learn is now 6,850 px on a phone (desktop 4,911), under 8,000.
+- **Nothing else moves by itself.** No animation runs past 7 seconds on any page; the only drawing that starts on load is on the Studio pages, each with its Pause and none under reduced motion.
+- **axe clean** on /studio/, arcade and /learn/ at 390 and 1366 px, light and dark (12 views).
+
+**WCAG 2.2.2 passes on every page; the rated-1 condition is closed. Keeps 4, M4.** One small point left for b.padel.studio: a few pixels less above matchday's drawing, so its Pause is on the first screen.
