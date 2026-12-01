@@ -1,5 +1,5 @@
 {
- "about": "Dinis Cruz's notes on the CRM (crm.tool.sovereignweb.site): design issues, concerns and bugs, one entry per observation, his words kept verbatim. Kept by cl-1.crm.design; to be indexed and graphed with the CRM librarian and ontologist once they run. Fields: id, source (who observed it; default Dinis Cruz), date, page, kind (design|information-design|wording|flow|bug|concern|principle), quote (verbatim), observed (measured facts), principle (the general lesson), article (where the lesson is written up), fix (proposal), sent_to, status (new|proposed|sent|applied|verified|wont-fix).",
+ "about": "Dinis Cruz's notes on the CRM (crm.tool.sovereignweb.site): design issues, concerns and bugs, one entry per observation, his words kept verbatim. Kept by cl-1.crm.design; to be indexed and graphed with the CRM librarian and ontologist once they run. Fields: id, source (who observed it; default Dinis Cruz), date, page, kind (design|information-design|wording|flow|bug|concern|principle), quote (verbatim), observed (measured facts), principle (the general lesson), article (where the lesson is written up), fix (proposal), sent_to, principle_id (stable id shared with the librarian and ontologist), pages (array of site paths; \"*\" for the whole site), fix_kind (page|spec|words), status (new|proposed|sent|applied|verified|wont-fix).",
  "issues": [
   {
    "id": "crm-ux-001",
@@ -12,7 +12,12 @@
    "article": "/designs/crm-tool/articles/use-the-screen-you-have.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-use-the-width",
+   "pages": [
+    "/admin/team/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-002",
@@ -25,7 +30,12 @@
    "article": "/designs/crm-tool/articles/a-page-answers-a-question.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-page-answers-a-question",
+   "pages": [
+    "/admin/team/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-003",
@@ -38,7 +48,12 @@
    "article": "/designs/crm-tool/articles/a-page-answers-a-question.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-shape-then-rows-then-detail",
+   "pages": [
+    "/admin/team/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-004",
@@ -51,7 +66,12 @@
    "article": "/designs/crm-tool/articles/use-the-screen-you-have.html",
    "fix": "/designs/crm-tool/admin-team/",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-grey-for-least",
+   "pages": [
+    "/admin/team/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-005",
@@ -62,9 +82,14 @@
    "observed": "five themes exist (in the top bar); one design",
    "principle": "A design is a point of view; a theme is colour and type on top.",
    "article": "/designs/crm-tool/articles/a-design-is-not-a-theme.html",
-   "fix": "spec of five designs and five themes, with a switcher (next)",
+   "fix": "/designs/crm-tool/designs-and-themes.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "proposed",
+   "principle_id": "p-design-is-not-a-theme",
+   "pages": [
+    "*"
+   ],
+   "fix_kind": "spec"
   },
   {
    "id": "crm-ux-006",
@@ -77,7 +102,14 @@
    "article": "",
    "fix": "/designs/crm-tool/reviews/2026-12-01-cold-walk.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-one-path-one-set-of-words",
+   "pages": [
+    "/",
+    "/app/#/me",
+    "/app/#/open"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-007",
@@ -86,12 +118,17 @@
    "page": "Today (phone)",
    "kind": "bug",
    "quote": "the Today welcome button is 394 px and does not wrap, so the page widens to 429 px on an iPhone 13",
-   "observed": "",
+   "observed": "checked live v0.1.96 by cl-1.crm.design: Today is 390 px wide on a 390 px phone",
    "principle": "Let buttons wrap; nothing wider than the viewport.",
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "verified",
+   "principle_id": "p-nothing-wider-than-the-viewport",
+   "pages": [
+    "/app/#/today"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-008",
@@ -100,12 +137,17 @@
    "page": "home",
    "kind": "flow",
    "quote": "four \"Start here\" links on the home page go to two different places, three of them to the site-owner GitHub page",
-   "observed": "",
+   "observed": "checked live v0.1.96 by cl-1.crm.design: no Start here links remain on the home page",
    "principle": "One label, one target.",
    "article": "",
    "fix": "/designs/crm-tool/reviews/2026-12-01-cold-walk.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "verified",
+   "principle_id": "p-one-label-one-target",
+   "pages": [
+    "/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-009",
@@ -114,12 +156,18 @@
    "page": "app menu, #/open",
    "kind": "flow",
    "quote": "\"Open your vault\" in the menu competes with You and asks invitees for keys they do not have",
-   "observed": "",
+   "observed": "v0.1.96: renamed \"Open with a vault key\", still in the main menu",
    "principle": "One path for a newcomer; expert routes folded away.",
    "article": "",
    "fix": "/designs/crm-tool/reviews/2026-12-01-cold-walk.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "applied",
+   "principle_id": "p-one-path-for-newcomers",
+   "pages": [
+    "/app/#/open",
+    "/app/#/me"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-010",
@@ -133,7 +181,12 @@
    "article": "",
    "fix": "/designs/crm-tool/reviews/2026-12-01-cold-walk.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-task-before-chrome",
+   "pages": [
+    "/app/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-011",
@@ -147,7 +200,12 @@
    "article": "",
    "fix": "/designs/crm-tool/reviews/2026-12-01-cold-walk.html",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-one-primary-action-per-step",
+   "pages": [
+    "/app/#/me"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-012",
@@ -161,7 +219,12 @@
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "new",
+   "principle_id": "p-sentences-not-data",
+   "pages": [
+    "/app/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-013",
@@ -175,7 +238,12 @@
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "new",
+   "principle_id": "p-inputs-before-submit",
+   "pages": [
+    "/app/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-014",
@@ -189,7 +257,13 @@
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "new",
+   "principle_id": "p-show-waits-where-people-look",
+   "pages": [
+    "/app/#/board",
+    "/app/#/today"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-015",
@@ -203,7 +277,12 @@
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new"
+   "status": "new",
+   "principle_id": "p-answer-on-first-screen",
+   "pages": [
+    "/"
+   ],
+   "fix_kind": "page"
   },
   {
    "id": "crm-ux-016",
@@ -216,7 +295,12 @@
    "article": "",
    "fix": "Passkey once per browser session (or at sensitive steps: opening a confidential vault, sealing, sending), not on every load; the browser's own key holds what a session needs.",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-proof-in-proportion-to-risk",
+   "pages": [
+    "/app/"
+   ],
+   "fix_kind": "spec"
   },
   {
    "id": "crm-ux-017",
@@ -229,7 +313,12 @@
    "article": "",
    "fix": "A personal vault per user, sealed to their browser key; requirement for cl-1.conductor.crm.",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-personal-data-in-personal-vault",
+   "pages": [
+    "/app/#/me"
+   ],
+   "fix_kind": "spec"
   },
   {
    "id": "crm-ux-018",
@@ -242,7 +331,69 @@
    "article": "",
    "fix": "Google (Gmail) sign-in as an extra verification on the CRM, reusing the existing AWS and Gmail auth work; requirement for cl-1.conductor.crm.",
    "sent_to": "cl-1.conductor.crm",
-   "status": "sent"
+   "status": "sent",
+   "principle_id": "p-more-than-one-factor",
+   "pages": [
+    "/app/#/me"
+   ],
+   "fix_kind": "spec"
+  },
+  {
+   "id": "crm-ux-019",
+   "source": "cl-1.crm.sherpa, recheck 01 on v0.1.92 (Site__Agent__Sherpa)",
+   "date": "2026-12-01",
+   "page": "/app/#/me",
+   "pages": [
+    "/app/#/me"
+   ],
+   "kind": "flow",
+   "quote": "step 1 now says \"Dinis sends back a link\", but step 2 is still built around a QR code (drop area, picture tip)",
+   "observed": "",
+   "principle": "Each step says the same thing the step before promised.",
+   "principle_id": "p-one-path-one-set-of-words",
+   "article": "",
+   "fix": "step 2 leads with 'Tap the link Dinis sent you, on this phone', then Paste the link or code, QR picture or zip under 'Other ways' (agreed with cl-1.crm.sherpa)",
+   "fix_kind": "page",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "new"
+  },
+  {
+   "id": "crm-ux-020",
+   "source": "cl-1.crm.sherpa, recheck 01 on v0.1.92 (Site__Agent__Sherpa)",
+   "date": "2026-12-01",
+   "page": "/app/#/me",
+   "pages": [
+    "/app/#/me"
+   ],
+   "kind": "flow",
+   "quote": "the broken-link route still shows the old error",
+   "observed": "",
+   "principle": "An error says what happened and what to do next.",
+   "principle_id": "p-errors-say-what-to-do",
+   "article": "",
+   "fix": "",
+   "fix_kind": "words",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "new"
+  },
+  {
+   "id": "crm-ux-021",
+   "source": "cl-1.crm.sherpa, recheck 01 on v0.1.92 (Site__Agent__Sherpa)",
+   "date": "2026-12-01",
+   "page": "/app/#/me",
+   "pages": [
+    "/app/#/me"
+   ],
+   "kind": "flow",
+   "quote": "the invite landing does not say who invited you",
+   "observed": "",
+   "principle": "Tell people who sent them and why they are here.",
+   "principle_id": "p-say-who-and-why",
+   "article": "",
+   "fix": "",
+   "fix_kind": "words",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "new"
   }
  ]
 }
