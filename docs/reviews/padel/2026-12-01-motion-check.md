@@ -44,3 +44,5 @@ The Studio pages are b.padel.studio's; it made the fixes. design.b.rounds scanne
 - **axe clean** on /studio/, arcade and /learn/ at 390 and 1366 px, light and dark (12 views).
 
 **WCAG 2.2.2 passes on every page; the rated-1 condition is closed. Keeps 4, M4.** One small point left for b.padel.studio: a few pixels less above matchday's drawing, so its Pause is on the first screen.
+
+**Matchday's Pause, rechecked by design.b (23:50 UTC, live 316107d, v0.1.86):** at 390x844 the drawing starts at 777 px and "Pause the animation" runs from 785 to 817 px, on the first screen. The last point from this check is closed.
