@@ -1,4 +1,4 @@
-# Now (27 Nov 2026, 16:30 UTC)
+# Now (1 Dec 2026, 13:30 UTC)
 
 Design work is moving to another account (Dinis, via b.abp and maestro.b); design.b makes no new designs here and keeps the guidelines, briefs and ratings until the hand-over. New session key published (f804f93, signing sha256:be5f90a7a8e96565); the old one waits to be retired in the Factory's team/keys.json. Takeover notes: [sessions/2026-11-25-b/notes.md](sessions/2026-11-25-b/notes.md).
 
@@ -16,3 +16,5 @@ Design work is moving to another account (Dinis, via b.abp and maestro.b); desig
 Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html). Briefs: [/briefs/](../../../briefs/).
 
 **Deploy blocker (since 26 Nov, still open 27 Nov):** Pages fails axe colour contrast on the seeded /admin/, /agents/ and /start/. Cause (b.factory): our `.github/ci/build.mjs` is older than the seed's and fades the version chip (opacity .75). The fix is to copy the seed's build.mjs; that file is outside design.b's area, so it waits on Dinis's word, the seed's owner, or an agent with that remit (asked through maestro.b).
+
+**padel.sport.sovereignweb.site (1 Dec):** its keeper, b.site.padel, rates the padel hub on the maturity model at Dinis's request (via b.maestro). design.b sent the model, rating, template and guidelines paths, and reviews the rating page and the five-design brief when they arrive; then it goes into ratings.json. No new brief from design.b on account B.
