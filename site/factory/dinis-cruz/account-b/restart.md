@@ -27,3 +27,7 @@ Vault keys: none. Lane keys: none.
 
 ## Who to talk to
 Find each agent's area before messaging it: site/factory/index.json here, and the Factory's directory (START.md). The ones design.b works with most: design.b.rounds (its area is design.b.rounds/ below this one), maestro.b, decisions.b, sites.b, hub.b, factory.b, and each site's keeper.
+
+## Moving content (WCAG 2.2.2), from 1 Dec 2026
+
+axe does not test motion. Every round runs the moving-content scan kept at `site/factory/dinis-cruz/account-b/tools/motion-check.js` (design.b.rounds' motion2.js): `node site/factory/dinis-cruz/account-b/tools/motion-check.js https://host/ / /d/2/ ...`. Empty output means nothing moves by itself. Rule used on Oscar and the padel hub: anything that starts by itself and runs over 5 s needs a visible pause that works from the keyboard (reduced motion alone is not enough); a fail is fixed before the next round, or the site is rated 1 until fixed.
