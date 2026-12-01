@@ -1,6 +1,6 @@
 {
  "about": "design.b ratings of PUBLIC sites only, 0 to 5 per rating.md. round = design rounds sent to the site's agent. First ratings from the 20 Nov 2026 review (reviews-all-sites-2026-11-20.html).",
- "updated": "2026-12-01T14:00Z",
+ "updated": "2026-12-01T14:20Z",
  "sites": {
   "sovereignwebsite.ai": {
    "repo": "SovereignWebsite__Website",
@@ -742,16 +742,16 @@
   },
   "padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel",
-   "commit": "38f527e",
-   "rating": 3,
+   "commit": "d49bc74",
+   "rating": 1,
    "five_designs": true,
-   "rounds": 1,
+   "rounds": 2,
    "agent": "b.site.padel",
    "owner": "the Padel UK hub, a sport site (Dinis, via b.maestro)",
    "maturity": "M3",
-   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (1 Dec, 38f527e): five ideas told apart by all five personas, axe clean, under 8,000 px, chooser passes. Not known: no IaC request with a design_brief (M0), so the keeper's page places it below M0; placed from what it shows (never block on the owner)",
-   "blocking": "coaches with area, juniors and prices; labels that match (news is not Results; 14 vs 8 headlines); a light Scoreboard; the IaC request with design_brief (keeper and Factory)",
-   "phone_px": 6511
+   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (1 Dec, 38f527e): five ideas told apart by all five personas, axe clean, under 8,000 px, chooser passes. Not known: no IaC request with a design_brief (M0), so the keeper's page places it below M0; placed from what it shows (never block on the owner); round 2 (1 Dec, 6f8eca7 judged, d49bc74 measured): one serious axe finding (Order of Play dark, 1.59:1), so 1 until fixed, then 3; M3 held",
+   "blocking": "Order of Play's dark 'Start here' button at 1.59:1 (serious, axe); a weekly reason to come back; Order of Play says results and has none; Court Plan lacks 'Start here'; the IaC request with design_brief",
+   "phone_px": 6930
   }
  },
  "kpi": {
