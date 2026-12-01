@@ -214,12 +214,12 @@
    "page": "decision confirm",
    "kind": "information-design",
    "quote": "the decision confirm step shows raw JSON; a plain summary with the files folded below it",
-   "observed": "",
+   "observed": "fixed on v0.1.96, iPhone 13 emulation, per cl-1.crm.sherpa recheck 02 (walks/2026-12-01__recheck-02-v0.1.96)",
    "principle": "Show people sentences, not data structures.",
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new",
+   "status": "verified",
    "principle_id": "p-sentences-not-data",
    "pages": [
     "/app/"
@@ -233,12 +233,12 @@
    "page": "decision page",
    "kind": "flow",
    "quote": "the note box sits below the answer buttons and gets skipped",
-   "observed": "",
+   "observed": "fixed on v0.1.96, iPhone 13 emulation, per cl-1.crm.sherpa recheck 02 (walks/2026-12-01__recheck-02-v0.1.96)",
    "principle": "Inputs before the button that submits them.",
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new",
+   "status": "verified",
    "principle_id": "p-inputs-before-submit",
    "pages": [
     "/app/"
@@ -252,12 +252,12 @@
    "page": "Lead board, Today",
    "kind": "information-design",
    "quote": "waiting decisions have no badge on the Lead board or on Today",
-   "observed": "",
+   "observed": "fixed on v0.1.96, iPhone 13 emulation, per cl-1.crm.sherpa recheck 02 (walks/2026-12-01__recheck-02-v0.1.96)",
    "principle": "What waits on you shows where you already look.",
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new",
+   "status": "verified",
    "principle_id": "p-show-waits-where-people-look",
    "pages": [
     "/app/#/board",
@@ -272,12 +272,12 @@
    "page": "home (phone)",
    "kind": "design",
    "quote": "on a phone, the home page's two ways in are below the fold",
-   "observed": "",
+   "observed": "fixed on v0.1.96, iPhone 13 emulation, per cl-1.crm.sherpa recheck 02 (walks/2026-12-01__recheck-02-v0.1.96)",
    "principle": "The answer on the first screen, phone included.",
    "article": "",
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
-   "status": "new",
+   "status": "verified",
    "principle_id": "p-answer-on-first-screen",
    "pages": [
     "/"
@@ -392,6 +392,26 @@
    "article": "",
    "fix": "",
    "fix_kind": "words",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "new"
+  },
+  {
+   "id": "crm-ux-022",
+   "source": "cl-1.crm.sherpa, recheck 02 on v0.1.96 (Site__Agent__Sherpa)",
+   "date": "2026-12-01",
+   "page": "/app/",
+   "pages": [
+    "/app/#/today",
+    "/app/#/board"
+   ],
+   "kind": "information-design",
+   "quote": "a decision past its \"needed by\" date isn't marked overdue (plain muted text), unlike overdue next steps",
+   "observed": "",
+   "principle": "The same state looks the same everywhere: overdue is overdue, whatever the item.",
+   "principle_id": "p-same-state-same-look",
+   "article": "",
+   "fix": "Mark a decision past its needed-by date with the overdue tag (shape, word and colour) used for overdue next steps.",
+   "fix_kind": "page",
    "sent_to": "cl-1.conductor.crm",
    "status": "new"
   }
