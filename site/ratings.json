@@ -765,6 +765,18 @@
    "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (70d79bd), round 2 (9529a89). Round 3 (1 Dec, 1c5abc5): rated 4, M4: Court had four of five at look 4 or more in rounds 2 and 3, axe clean in 20 views, CSP live, under 8,000 px, chooser passes, five designs told apart. Round 4 (2244b03): keeps 4; hand checks pass (keyboard path, 200 per cent zoom, reading order) but Esc does not close the two menus. Round 5 (e301b1a): keeps 4 on the line (Court look 3.4); hand checks pass in full, Esc included; Poster at the 4 bar once. Round 6 (6e85095): WCAG 2.2.2 found (endless animation on four designs). Round 7 (4476d82): motion removed, fixed; keeps 4, Court's look 3.8; ten of twelve why-nots are content. M5 is Oscar's recorded yes, through Dinis. Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html",
    "blocking": "none for 4. Next: content from Oscar (who he coaches, levels, juniors, proof, one real line per offer), which is ten of the twelve why-nots; Court's court strip to read as a court; M5 is Oscar's yes; the IaC request's design_brief",
    "phone_px": 4688
+  },
+  "cyber-essentials.standards.sovereignweb.site": {
+   "repo": "Site__Standards__Cyber-Essentials",
+   "commit": "670bd86",
+   "rating": null,
+   "five_designs": true,
+   "rounds": 0,
+   "agent": "b.cyber-essentials",
+   "owner": "the Cyber Essentials Agile Cell (AgileCell__Security__Cyber-Essentials), for Dinis Cruz; the examples Harbour Lane Studio Ltd and Keystone Managed IT Ltd are fictional",
+   "maturity": "M1",
+   "maturity_note": "registered 1 Dec 2026 at v0.1.3 (670bd86); round 1 asked. Brief hosted at briefs/cyber-essentials.html. Not known: the IaC request's design_brief field",
+   "blocking": "round 1 not yet run; CSP header still to be set (brief checklist); security.b review open"
   }
  },
  "kpi": {

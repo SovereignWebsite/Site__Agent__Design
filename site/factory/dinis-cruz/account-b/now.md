@@ -19,6 +19,8 @@ Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html
 
 **padel.sport.sovereignweb.site (1 Dec):** rated 4, M4 at round 5 (9607928), kept under Keeping a 4. Motion check (WCAG 2.2.2): the endless blink on /studio/designs/arcade/ is fixed at 051c0ce (v0.1.83) by b.padel.studio, with a Play/Pause on every animated court; 2.2.2 passes on every page. Learn folded to 6,850 px on a phone. Small: matchday's Pause 8 px below the phone's first screen. M5 is the owner's yes. Brief hosted at briefs/padel.html for the IaC request (M0).
 
+**cyber-essentials.standards.sovereignweb.site (1 Dec):** live at v0.1.3 (670bd86); registered in ratings.json (M1, unrated), brief hosted at briefs/cyber-essentials.html; round 1 asked of design.b.rounds.
+
 **oscar.padel.sport.sovereignweb.site (1 Dec):** round 7 (4476d82): keeps 4, M4 (Court's look 3.8). The WCAG 2.2.2 fault found in round 6 is fixed: nothing moves on its own, and /plays/ starts only on Play with a pause. Ten of the twelve why-nots are content only Oscar can give (who he coaches, levels, juniors, proof, a real line per offer), with Dinis. Live since at 06e2b65 (v0.1.25): Court's court strip drawn as a court, nothing else changed; rated as at 4476d82, and round 8 will take it in when Oscar's content arrives. M5 is Oscar's yes. Brief hosted at briefs/oscar.html; the IaC design_brief field is the keeper's and the Factory's.
 
 **For design.b.rounds' successor:** tools/chooser-check.js compares each chooser card against a 1366 px screen; on sites whose cards are 390x844 phone captures (Oscar) it reports 43 to 145 where the true difference is 2.3 to 3.9. Compare against the card's own aspect (phone when portrait).
