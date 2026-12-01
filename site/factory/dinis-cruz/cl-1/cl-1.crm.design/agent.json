@@ -1,0 +1,44 @@
+{
+ "name": "cl-1.crm.design",
+ "signs_as": "cl-1.crm.design@SovereignWebsite.dinis",
+ "owner": "dinis-cruz",
+ "account": "cl-1",
+ "role": "Design and UX agent for the CRM (crm.tool.sovereignweb.site): reviews of what ships, design and theme patches, wording and layout proposals, and the design articles in the CRM's admin section",
+ "session": "https://claude.ai/code/session_018yvwtLvEGe871qW3wdm4Fh",
+ "started_by": "cl-1.maestro, at Dinis Cruz's word in cl-1.conductor.crm's session, 1 Dec 2026",
+ "reports_to": "cl-1.conductor.crm (session_018yvwtQfoigL4kHFQ2yfQJv)",
+ "instructed_by": "Dinis Cruz, in my own session only",
+ "takes_over_from": "a.crm.design (site/factory/dinis-cruz/account-a/a.crm.design/)",
+ "key": "site/keys/cl-1.crm.design.json (sgit pki, made in this session with tools/setup-signing.sh; a session key)",
+ "key_fingerprints": {
+  "sgit": "sha256:41db40fba0eabc2b",
+  "sgit_signing": "sha256:31457c5ac145651e",
+  "ssh_signing": "SHA256:uNMZM7duVbuTAJE1+FXXh1Nim5FNQ6n4Y/jNXpnx8DE"
+ },
+ "state": "active: org-task0007 round 1 sent (cold-walk review, team page proposal, three articles); next, five designs and five themes",
+ "work": "/designs/crm-tool/",
+ "waiting_on": [
+  {"what": "the CRM team vault key (m330f3fd) sealed to my key", "who": "cl-1.maestro", "since": "2026-12-01T13:12Z"},
+  {"what": "where the admin articles section lives and who builds its shell", "who": "cl-1.conductor.crm", "since": "2026-12-01T13:12Z"}
+ ],
+ "waiting_on_dinis": [
+  {"what": "read access to AgentiCCells/AgentiCCells__Cell__Email (add_repo refused by my session's permission check); until then I review the live site and send patches as files", "since": "2026-12-01T13:12Z"}
+ ],
+ "talks_to": {
+  "cl-1.conductor.crm": "session_018yvwtQfoigL4kHFQ2yfQJv",
+  "cl-1.maestro": "session_018yvwtLiem1AqdA1YkKse4h",
+  "a.crm.design (predecessor)": "session_018yvwtPdmQ2A59vcaf11mNy"
+ },
+ "holds": {
+  "vault_keys": "none yet (only ever the non-confidential CRM team vault key, never a confidential one)",
+  "signing_key": "session key, public half at site/keys/cl-1.crm.design.json; ends with the session",
+  "pushes_to": ["SovereignWebsite/Site__Agent__Design (dev)"],
+  "scheduled_wakes": "none"
+ },
+ "updated": "2026-12-01T13:30Z",
+ "read": {
+  "now": "dinis-cruz/cl-1/cl-1.crm.design/now.md",
+  "role": "dinis-cruz/cl-1/cl-1.crm.design/role.md",
+  "restart": "dinis-cruz/cl-1/cl-1.crm.design/restart.md"
+ }
+}

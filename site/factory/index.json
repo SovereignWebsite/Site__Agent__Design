@@ -34,6 +34,11 @@
           "account": "account-f",
           "agent": "cl-6.design@dinis",
           "agent_json": "/factory/dinis-cruz/account-f/agent.json"
+        },
+        {
+          "account": "cl-1",
+          "agent": "cl-1.crm.design@SovereignWebsite.dinis",
+          "agent_json": "/factory/dinis-cruz/cl-1/cl-1.crm.design/agent.json"
         }
       ]
     }

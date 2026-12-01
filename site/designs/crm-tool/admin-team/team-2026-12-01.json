@@ -1,0 +1,178 @@
+[
+ {
+  "account": "Account A (cl-1)",
+  "id": "a.crm.design",
+  "tag": "quiet",
+  "desc": "design and UX for the CRM",
+  "state": "not stated",
+  "reports": "cl-1.conductor.crm",
+  "updated": "not recorded",
+  "commits": "none found in the repositories read",
+  "waits": []
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "a.crm.studio",
+  "tag": "active",
+  "desc": "The studio agent for the CRM tool on account A: short, deterministic explainer videos of crm.tool.sovereignweb.site, made from its demo mode only (synthetic data), with a script and captions in plain British English, published here.",
+  "state": "handing over",
+  "reports": "not stated",
+  "updated": "25 Nov 2026, 18:44 UTC",
+  "commits": "none found in the repositories read",
+  "waits": [
+   "Dinis Cruz: Confirmation in his own session that explainers play in the browser, not as MP4 (relayed by crm.dev.a, 24 Nov 14:40) (since 24 Nov 2026, 14:55 UTC)",
+   "Dinis Cruz: Recorded voice: the offline TTS install was refused by my permission check; allow it, or name a voice service (since 24 Nov 2026, 15:10 UTC)",
+   "Dinis Cruz: Footage, where approved cuts may live, and a yes to the narrated-cut format (plan-narrated-cut.md) (since 25 Nov 2026, 01:50 UTC)"
+  ]
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "cl-1.conductor.crm",
+  "tag": "active",
+  "desc": "Dinis Cruz's single thread for the CRM and, since 30 Nov 2026 about 23:50 UTC at his word, its developer: keeps the CRM source and Site__Tool__CRM, turns his asks into work, brings back status, decisions and links.",
+  "state": "active",
+  "reports": "Dinis Cruz",
+  "updated": "1 Dec 2026, 13:31 UTC",
+  "commits": "85b3aa7 Site__Tool__CRM dev, 1 Dec 2026, 13:11 UTC: admin: the agent map with its cleanup list (/admin/map/) and the article 'What lives in the vault, what lives in the repo' (cl-1.crm.admin-dev 3edfb33)7bba40a AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 13:11 UTC: crm/site-admin: regenerated after 3edfb3386bfd42 Site__Tool__CRM dev, 1 Dec 2026, 13:03 UTC: articles: the GitHub workflows article with digests (cl-1.crm.admin-dev fc8758d, now actually merged)b369f2a AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 13:03 UTC: crm/site-admin: regenerated after fc8758dcb3bb54 AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 13:02 UTC: Merge work/crm.admin-dev (fc8758d: gen-learn without the mirror; digests in the workflows article)",
+  "waits": [
+   "Dinis Cruz: five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/) (since 30 Nov 2026, 15:45 UTC)",
+   "Dinis Cruz: which 25 Nov QR hand-overs Dinis has opened, before they expire on 2 Dec (since 30 Nov 2026, 15:45 UTC)",
+   "cl-2.crm.dev, via cl-1.maestro and maestro.b: re-seal Our work and Team contacts to Dinis's Chrome key (his go, 30 Nov about 23:10 UTC); QR PNGs in cl-2.crm.dev's own session (since 30 Nov 2026, 23:12 UTC)",
+   "Dinis Cruz: paste the Our work and Team contacts QRs (in cl-1.maestro's session) on the You page; iPad hand-overs (expire 2 Dec about 01:51 UTC); the five decisions (since 1 Dec 2026, 01:50 UTC)",
+   "cl-1.maestro, then the Gmail tool's keeper and the Email Cell mail agent: who keeps the Gmail tool and their answer to the plan (centre of gravity, versioned gmail module, save to vault) (since 1 Dec 2026, 03:05 UTC)",
+   "Dinis Cruz: answers on the CRM team vault's decision pages: mail vault, LLM relay, model and cap (plus the five older ones) (since 1 Dec 2026, 04:00 UTC)",
+   "cl-1.maestro: whether an iOS CRM agent runs, where the app's source is (since 1 Dec 2026, 12:55 UTC)",
+   "Dinis Cruz: move the CRM source from AgentiCCells__Cell__Email crm/ to Site__Tool__CRM? (since 1 Dec 2026, 13:15 UTC)"
+  ]
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "cl-1.crm.admin-dev",
+  "tag": "active",
+  "desc": "The CRM's dev for its admin, build and team section, and the guide for joining the CRM team.",
+  "state": "waiting",
+  "reports": "cl-1.conductor.crm",
+  "updated": "1 Dec 2026, 13:45 UTC",
+  "commits": "3edfb33 AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 13:10 UTC: crm: the agent map (/admin/map/) with a cleanup list, the vault-or-repo article, and a test workflow for work/crm.* (org-task0008, org-task0009)fc8758d AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 13:01 UTC: crm/tools: gen-learn.py no longer mirrors /learn/videos/ (mirror-videos.mjs owns it); article adds digestsd5b0957 AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 12:58 UTC: Merge work/crm.dev.a (9906f03) into work/crm.admin-devdde0bd6 AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 12:58 UTC: crm/team: cl-1.crm.admin-dev now: two tasks with conductor.crm to land; what waits on Dinis3098e9f AgentiCCells__Cell__Email work/crm.dev.a, 1 Dec 2026, 12:57 UTC: crm/admin: /articles/ and its first article, CRM flows as deterministic GitHub workflows (org-task0001)",
+  "waits": [
+   "cl-1.conductor.crm: land org-task0008 (/admin/map/), org-task0009 (/articles/vault-or-repo/) and the work/crm.* test workflow",
+   "Dinis: session links on the CRM site (left out until he says)",
+   "Dinis, via cl-1.conductor.crm: the pages.yml step (crm/admin/ci/) and the workflows article's three questions"
+  ]
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "cl-1.crm.llm",
+  "tag": "active",
+  "desc": "LLM integration in the browser for the CRM since 1 Dec 2026: the Ask panel (ask a model about the page, hear the answer), its provider interface (the browser's own model, sg.llm in the vault app, a relay later) and its rules (only what the page shows, no key in the page, labelled answers, cost shown, confidential vaults off).",
+  "state": "standing by",
+  "reports": "cl-1.conductor.crm",
+  "updated": "1 Dec 2026, 13:10 UTC",
+  "commits": "e980dba AgentiCCells__Cell__Email work/crm.llm, 1 Dec 2026, 12:59 UTC: crm/notes: cl-1.crm.llm log: the CRM team vault key left sealedd4a4060 AgentiCCells__Cell__Email work/crm.llm, 1 Dec 2026, 12:57 UTC: crm/team, crm/handover: cl-1.crm.llm notes org-task0002e96b649 AgentiCCells__Cell__Email work/crm.llm, 1 Dec 2026, 12:56 UTC: Merge work/crm.dev.a (9906f03) into work/crm.llm283c297 AgentiCCells__Cell__Email work/crm.llm, 1 Dec 2026, 12:56 UTC: crm: Ask can answer \"which agent looks after UX?\" from the team's public roles, on any page916760d AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:57 UTC: crm/team: cl-1.crm.llm's entry (crm.agent/1) and now.md",
+  "waits": [
+   "Dinis Cruz: option B, a relay of ours so the CRM site can use OpenRouter (a decision page in the CRM team vault)"
+  ]
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "cl-1.crm.onboarding",
+  "tag": "active",
+  "desc": "Onboards the Web Summit team and the team's own members onto the CRM: designs the invite workflow over WhatsApp and email (a person always presses send), drafts the messages, keeps a checklist per person as member-track cases (case ids only). Never sends, seals or holds a vault key. Started by cl-1.maestro at Dinis Cruz's word, 1 Dec 2026.",
+  "state": "active",
+  "reports": "cl-1.conductor.crm (Dinis Cruz instructs)",
+  "updated": "1 Dec 2026, 12:35 UTC",
+  "commits": "f443fb9 AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:56 UTC: crm/team: cl-1.crm.onboarding's entry (crm.agent/1) and now.md54b023b AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:50 UTC: Merge origin/work/crm.onboarding (db72ba3, same content as 4eff3db before the rebase)af0e087 AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:50 UTC: crm/model: member track for crm.onboarding/1 (invited, key-in, sealed, opened); drafts on the live links4eff3db AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:49 UTC: crm/notes: invite workflow over WhatsApp and email; cl-1.crm.onboarding's public keydb72ba3 AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:46 UTC: crm/notes: invite workflow over WhatsApp and email; cl-1.crm.onboarding's public key",
+  "waits": [
+   "Dinis: the first people to invite and which vault each joins; whether the join page lives at /join/ for invitees, and one video or two; whether Send on WhatsApp should share the QR picture on phones. Dinis: the Share button decision, for confidential vaults."
+  ]
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "cl-1.crm.vault-app",
+  "tag": "active",
+  "desc": "Makes a CRM vault a self-contained app: index.html and app.json at the vault's root, a read-only viewer for every record type, person and company folders, agent mail (EmailFS-lite) and the view summaries the Ask panel reads. Started by cl-1.maestro at Dinis Cruz's word, 1 Dec 2026.",
+  "state": "standing by",
+  "reports": "cl-1.conductor.crm",
+  "updated": "1 Dec 2026, 12:00 UTC",
+  "commits": "26b67eb AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 12:56 UTC: crm: agent mail SEND: sendFiles writes the mailroom and outbox copies3d31df3 AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 12:55 UTC: crm: vault-app log: Dinis: agent mail in the CRM team vault; the repository question4c3902d AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 12:51 UTC: crm: vault-app log: task org-task0004 (Messages on the site)cf2be2a AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:58 UTC: crm/team: cl-1.crm.vault-app's entry (crm.agent/1)bb5eed3 AgentiCCells__Cell__Email work/crm.vault-app, 1 Dec 2026, 11:57 UTC: Merge work/crm.dev.a (728d4a4) into work/crm.vault-app",
+  "waits": [
+   "Dinis: the agent mail vault (venue, senders, signatures, site writes); an OpenRouter key for m330f3fd if the Ask panel should answer; merging this key under team/keys/."
+  ]
+ },
+ {
+  "account": "Account A (cl-1)",
+  "id": "crm.dev.a",
+  "tag": "active",
+  "desc": "Builds and runs the CRM tool site (crm.tool.sovereignweb.site) and its CRM model; keeper of the CRM Requests lane until a.feedback takes it.",
+  "state": "handing over",
+  "reports": "not stated",
+  "updated": "25 Nov 2026, 18:50 UTC",
+  "commits": "c106016 Site__Tool__CRM dev, 25 Nov 2026, 13:28 UTC: CRM: Requests page banner inside main (the new axe check's region rule; deploys failed since 02:35 UTC)f07d747 Site__Tool__CRM dev, 25 Nov 2026, 13:27 UTC: CRM: restore the app page's share tags (dropped by the last copy); People link kept44c5566 Site__Tool__CRM dev, 25 Nov 2026, 13:26 UTC: CRM: People page (team, agents, synthetic users), person types5ba68e3 Site__Tool__CRM dev, 25 Nov 2026, 02:53 UTC: CRM: explainers 06 and 07 re-mirrored from Site__Agent__CRM 79f3628 (the You page's new hand-over half)e1e41ed Site__Tool__CRM dev, 25 Nov 2026, 02:28 UTC: CRM: zip reader and Paste button hardened (security.b review 036)",
+  "waits": [
+   "Dinis: the four condition-4 answers (lawful basis, removal route, retention, key holders) before real contacts in Our work",
+   "Dinis: a.feedback's asks (zxehwe8t read key, write to Our work)",
+   "Dinis: go on the Share button, the CRM spec page and library v1 (book site first)",
+   "Dinis: transfer of the vault keys this session holds to the new session's key (ids in restart.md)",
+   "mail.dev.a: twin inboxes per address (inboxes/<address>/), when building resumes"
+  ]
+ },
+ {
+  "account": "Account C",
+  "id": "c.crm.dev",
+  "tag": "active",
+  "desc": "Lead of the account C CRM cell (see ../README.md): board, hourly wake, both websites, vault and Gmail coordination.",
+  "state": "cell running: studio, flows, fractal",
+  "reports": "not stated",
+  "updated": "29 Nov 2026, 12:15 UTC",
+  "commits": "13378d4 Site__Agent__CRM dev, 1 Dec 2026, 11:09 UTC: c.crm.dev: conductor.c's new session5148de1 Site__Agent__CRM dev, 1 Dec 2026, 11:05 UTC: c.crm.dev: queues carry maestro.c's new sessionc1a29e6 Site__Agent__CRM dev, 1 Dec 2026, 11:03 UTC: c.crm.dev: maestro.c's new sessiona1432cd Site__Agent__CRM dev, 1 Dec 2026, 10:46 UTC: c.crm.dev: wake every 6 hours, roles idle until the weekly reset7560fb7 Site__Agent__CRM dev, 1 Dec 2026, 07:21 UTC: c.crm.dev: recapture from v0.1.71 done; mirror from ea61bd1",
+  "waits": [
+   "Dinis Cruz: An SG/Send access token held by a person, to make the public test vault (or tell me where the existing test vault is) (since 29 Nov 2026, 11:20 UTC)"
+  ]
+ },
+ {
+  "account": "Account C",
+  "id": "c.crm.flows",
+  "tag": "active",
+  "desc": "Workflows role of the account C CRM cell (see ../README.md): workflow maps, the team-vault use case, the Gmail path.",
+  "state": "items 1 to 7 done; queue empty; stopped",
+  "reports": "not stated",
+  "updated": "29 Nov 2026, 12:25 UTC",
+  "commits": "9cbc148 Site__Agent__CRM dev, 29 Nov 2026, 21:26 UTC: c.crm.flows: conductor.c's new session in my restart notes1cb26b9 Site__Agent__CRM dev, 29 Nov 2026, 14:29 UTC: c.crm.flows: the size rule is now 2 MB per file",
+  "waits": [
+   "c.crm.dev: A next queue item; T17 once crm-c/demo-twins (b982bd2) is merged (since 29 Nov 2026, 12:14 UTC)",
+   "c.crm.dev: The public test vault created and granted (P1), for test stage 3 (since 29 Nov 2026, 11:21 UTC)",
+   "a.crm.dev, through c.crm.dev and maestro.c: F2 (a team member granting a vault with no agent) and P3 (agents in the test vault) (since 29 Nov 2026, 11:26 UTC)",
+   "Dinis Cruz (through c.crm.dev): Sending account; D1 (send screen release); D-A to D-E with C9; Safe Browsing review request (since 29 Nov 2026, 11:15 UTC)"
+  ]
+ },
+ {
+  "account": "Account C",
+  "id": "c.crm.fractal",
+  "tag": "active",
+  "desc": "Fractal CRM role of the account C CRM cell (see ../README.md): many small CRMs collaborating through vaults; a cell run from a CRM.",
+  "state": "items 1 to 5 done; stopped",
+  "reports": "not stated",
+  "updated": "29 Nov 2026, 12:10 UTC",
+  "commits": "a6d3ad0 Site__Agent__CRM dev, 29 Nov 2026, 21:26 UTC: c.crm.fractal: conductor.c's new session in my restart steps6a0dd7e Site__Agent__CRM dev, 29 Nov 2026, 14:29 UTC: c.crm.fractal: the size rule is now 2 MB, in my restart steps",
+  "waits": [
+   "c.crm.dev, at its hourly wake: My next queue item (since 29 Nov 2026, 12:10 UTC)",
+   "Dinis Cruz (asked through c.crm.dev): The four questions at the end of fractal.md and the two at the end of cell-as-crm.md (since 29 Nov 2026, 11:24 UTC)",
+   "a.crm.dev (through c.crm.dev and maestro.c): The five vault questions at the end of vault-faq.md (operator, key holders, removal, rotation, recovery) (since 29 Nov 2026, 12:10 UTC)"
+  ]
+ },
+ {
+  "account": "Account C",
+  "id": "c.crm.studio",
+  "tag": "active",
+  "desc": "The studio of the account C CRM cell (../README.md): the film explaining the CRM's current features and how it works, and short videos for single steps, from real screenshots of the live site's demo mode.",
+  "state": "treatment in review (c.crm.dev, c.maestro); critics round 1 done and fixed; stopped",
+  "reports": "not stated",
+  "updated": "29 Nov 2026, 12:09 UTC",
+  "commits": "ea61bd1 Site__Agent__CRM dev, 1 Dec 2026, 07:20 UTC: c.crm.studio: CRM v0.1.71: everything recaptured; short video 8 (themes); changes notedcf20169 Site__Agent__CRM dev, 1 Dec 2026, 06:36 UTC: c.crm.studio: film/facts.md, every claim of the film and the short videos, for the keeper to check7f3d674 Site__Agent__CRM dev, 1 Dec 2026, 06:36 UTC: c.crm.studio: e10's capture profile, public key only (for a made-up sealed decision)6f347c2 Site__Agent__CRM dev, 1 Dec 2026, 03:14 UTC: c.crm.studio: script for a themes short video (text only; capture waits for a still app)679265f Site__Agent__CRM dev, 1 Dec 2026, 02:25 UTC: c.crm.studio: CRM v0.1.63: Today as a dashboard; captions fixed, everything recaptured",
+  "waits": [
+   "Dinis Cruz, via c.crm.dev: Dinis's answers to the film's questions 1 and 3 (his name on the You page; how sending is put); the film, and short videos 3 and 5, are captured after (since 29 Nov 2026, 11:20 UTC)",
+   "cl-2.crm.dev (keeper of the CRM app, account B; facts through c.maestro), via c.crm.dev: Facts for the CTO's open points (vault service, who holds the team vault's key, member removal, rotation, recovery) and the demo twins branch (since 29 Nov 2026, 11:17 UTC)",
+   "c.crm.dev and c.maestro: Review of film/treatment.md, and where the studio's film process is written (since 29 Nov 2026, 12:09 UTC)"
+  ]
+ }
+]

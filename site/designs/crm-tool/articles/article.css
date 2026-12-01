@@ -1,0 +1,12 @@
+/* Articles for the CRM's admin section (cl-1.crm.design). Reading width, clear examples. */
+main.article { max-width: 760px; }
+main.article p, main.article li { font-size: 17px; line-height: 1.6; }
+.rule { border-left: 5px solid var(--vault); background: var(--vault-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; font-size: 18px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 12px 0; }
+.pair > div { border-radius: 8px; padding: 10px 14px; border-top: 5px solid; background: var(--raise); box-shadow: 0 0 0 1px var(--line) inset; }
+.pair .good { border-color: var(--vault); } .pair .bad { border-color: var(--signal); }
+.pair h3 { margin: 0 0 4px; font-size: 15px; text-transform: uppercase; letter-spacing: .05em; }
+.pair p, .pair li { font-size: 15px !important; }
+.list-articles { list-style: none; padding: 0; } .list-articles li { border-top: 1px solid var(--line); padding: 12px 0; }
+.list-articles a { font-weight: 700; font-size: 19px; }
+table.dt { border-collapse: collapse; width: 100%; font-size: 15px; } table.dt th, table.dt td { border-bottom: 1px solid var(--line); padding: 8px 10px 8px 0; text-align: left; vertical-align: top; }

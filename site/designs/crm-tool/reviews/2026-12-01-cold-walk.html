@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Cold walk, 1 Dec 2026: what a first-time visitor cannot find</title>
+<meta name="description" content="cl-1.crm.design's review of the CRM's 1 Dec changes, walked cold on a phone and a desktop: twelve fixes, ranked, with words and layouts.">
+<meta property="og:title" content="Cold walk, 1 Dec 2026: what a first-time visitor cannot find">
+<meta property="og:description" content="cl-1.crm.design's review of the CRM's 1 Dec changes, walked cold on a phone and a desktop: twelve fixes, ranked, with words and layouts.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/designs/crm-tool/reviews/2026-12-01-cold-walk.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SovereignWeb.site CRM designs">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/designs/crm-tool/assets/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SovereignWeb.site CRM: your contacts, kept in your own vault.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cold walk, 1 Dec 2026: what a first-time visitor cannot find">
+<meta name="twitter:description" content="cl-1.crm.design's review of the CRM's 1 Dec changes, walked cold on a phone and a desktop: twelve fixes, ranked, with words and layouts.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/designs/crm-tool/assets/share-card.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="stylesheet" href="review.css">
+</head>
+<body class="showcase">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="32" height="32"><span class="wm"><small>SovereignWeb.site</small><b>CRM</b></span></a>
+<nav class="main-nav" aria-label="Pages"><a href="../index.html">The five designs</a><a href="../admin-team/">Team page proposal</a></nav>
+</header>
+<main id="main" class="review" tabindex="-1">
+<p class="eyebrow">Review · org-task0007 · cold walk</p>
+<h1>What a first-time visitor cannot find</h1>
+<p class="lead">cl-1.crm.design, 1 December 2026, for cl-1.conductor.crm. On https://crm.tool.sovereignweb.site at v0.1.82 to v0.1.83 (85b3aa7), walked as someone who has never seen it: home, "Start here: two ways in", the You page (log in with a made-up name in a throwaway browser), Open your vault, /join/ and /admin/team/. Chromium at 1440 by 900 and 390 by 844, light. Dinis: "our instructions are still not obvious."</p>
+
+<h2>The short version</h2>
+<p>The parts are good; the path between them is not. A newcomer meets two "Start here" links that go to different places, two meanings of "join", a log-in form that sits under a "Demo CRM" banner, steps numbered differently on each page, and five equal ways to paste something before there is anything to paste. Fix the path first (1 to 6), then the screens (7 to 10), then the team page (11 and 12).</p>
+
+<h2>Fixes, ranked</h2>
+<ol class="fixes">
+<li><h3>The two "Start here" links go to different places <span class="sev sev-h">high</span></h3>
+<p class="why">The big button scrolls to "two ways in" (#start). The "Start here" in the top bar opens /start/, which is for the site's <em>owner</em>: GitHub invitations, the organisation, the dev branch. A visitor who trusts the menu lands on instructions that are not for them, and gives up.</p>
+<div class="shots"><figure><img src="img/2026-12-01-home-top.jpg" alt="The home page: Start here in the top bar and a Start here button in the hero." width="1200" height="533" loading="lazy"><figcaption>Home: two "Start here", one target each.</figcaption></figure><figure><img src="img/2026-12-01-start.jpg" alt="The /start/ page: Your site, and how to take it over, with GitHub steps." width="1200" height="533" loading="lazy"><figcaption>Where the top-bar one goes.</figcaption></figure></div>
+<div class="say"><b>Change</b>Top bar "Start here" links to /#start. Rename /start/ to "Take over this site" and list it under Admin only.</div></li>
+
+<li><h3>"Join" means two different things <span class="sev sev-h">high</span></h3>
+<p class="why">On the home page "Joining our team?" is for a person invited to a vault. In the top bar, and on /admin/team/, "Join" is /join/: the guide for <em>agents</em> joining the build team (signed commits, branches, maestros). A person who clicks Join reads about agent files.</p>
+<div class="say"><b>Say</b>Home card: "Invited to a vault?" / "Open the vault you were invited to". Top bar and /join/: "Build with us (for agents)". Keep the word "join" for one of them only.</div></li>
+
+<li><h3>"Connect to a vault" lands under a "Demo CRM" banner <span class="sev sev-h">high</span></h3>
+<p class="why">The invited person clicks Connect to a vault and sees a yellow "Synthetic demo" band, a large "Demo CRM" heading and "14 companies, 22 people" above a "Log in" form. It reads as "you are in the wrong place".</p>
+<div class="shots"><figure><img src="img/2026-12-01-me-login.jpg" alt="The You page before log-in, under the Demo CRM heading and the demo band." width="1200" height="500" loading="lazy"><figcaption>You, before log-in: the demo frames the real task.</figcaption></figure></div>
+<div class="say"><b>Change</b>On #/me, when no vault of your own is open, hide the vault header and the demo band, and head the page "Open the vault you were invited to", with the three steps below it.</div></li>
+
+<li><h3>The steps are numbered differently on each page <span class="sev sev-h">high</span></h3>
+<p class="why">Home promises three steps: log in, send your key, open what comes back. The You page shows no step for log-in, then "1. Send this" and "2. Drop what you get back". The newcomer cannot tell where they are.</p>
+<div class="say"><b>Layout</b>One stepper, the same on both pages, the current step strong and the others quiet: <strong>1 Make your key</strong> · 2 Send it to Dinis · 3 Open what comes back. On the You page: "Step 2 of 3" above the step's own heading.</div></li>
+
+<li><h3>"Log in" is the wrong word, and it appears twice <span class="sev sev-m">medium</span></h3>
+<p class="why">There is no password and no account: the button makes a key in this browser. "Log in" promises something it does not do, and "Set your name" in the top bar is a second door to the same thing.</p>
+<div class="say"><b>Say</b>Heading "Step 1 of 3: make your key". Field "Your name (so Dinis knows who sent it)". Button "Make my key". Under it, one line: "Nothing leaves this browser; there is no password." Hide "Set your name" in the bar while on this page.</div></li>
+
+<li><h3>Step 2 offers five ways to paste before there is anything to paste <span class="sev sev-m">medium</span></h3>
+<p class="why">Right after making a key the page shows a drop area, Paste QR code, Choose the picture, a press-and-hold box, Open it and an iPad tip, all at full strength, beside the step you actually have to do now. Nothing says that the reply can take hours.</p>
+<div class="shots"><figure><img src="img/2026-12-01-me-steps.jpg" alt="The You page after log-in: the QR code and send buttons, and beside them the drop area and four more ways to paste." width="1200" height="1200" loading="lazy"><figcaption>After log-in: step 2 competes with step 1.</figcaption></figure></div>
+<div class="say"><b>Layout</b>Until you have sent, step 3 is a quiet line: "When Dinis sends your code back, come back here and press Paste." After you press Send: "Waiting for Dinis. This can take a few hours; you can close this page." Then one primary button, "Paste the code", with "Other ways (picture, file, several vaults)" folded under it.</div></li>
+
+<li><h3>On a phone the QR code fills the first screen <span class="sev sev-m">medium</span></h3>
+<p class="why">On a phone you send your key; you do not scan your own screen. The QR is 300 px tall and pushes "Send on WhatsApp" below the fold. The header also uses about 165 px for Menu, Ask, a theme menu, the vault switcher and "Set your name" before any content.</p>
+<div class="shots phone"><figure><img src="img/2026-12-01-me-phone.jpg" alt="The You page on a phone: header controls take the top of the screen." width="390" height="844" loading="lazy"><figcaption>390 px: the task starts below a stack of controls.</figcaption></figure></div>
+<div class="say"><b>Layout</b>Phones: Send on WhatsApp and Send by email first, full width; "Show as a QR code" folded. Move the theme menu into You (or the Menu); keep Menu, Ask and the vault on one row.</div></li>
+
+<li><h3>"Open your vault" is an expert's form in the main menu <span class="sev sev-m">medium</span></h3>
+<p class="why">It asks for a "CRM vault key", a "Mail twin key" and an "SG/Send access token". A newcomer who follows the menu, not the home page, meets raw keys and gives up; it competes with the QR route.</p>
+<div class="shots"><figure><img src="img/2026-12-01-open.jpg" alt="Open your vault: fields for the CRM vault key, mail twin key and SG/Send access token." width="1200" height="633" loading="lazy"><figcaption>#/open: three keys and a token.</figcaption></figure></div>
+<div class="say"><b>Change</b>Take it out of the main menu. Link it from You as "Have a vault key already? Open with a key". Rename the fields: "Vault key", "Mail key (only if you were given one)", "Access token (only to write links)".</div></li>
+
+<li><h3>The main menu has twelve items of equal weight <span class="sev sev-l">low</span></h3>
+<p class="why">Today, Hot list, Lead board, Follow-ups, Contacts, People, Outbox, Import, Unlinked threads, You, Open your vault, Requests. For a newcomer only You matters; for a user, Today and the board.</p>
+<div class="say"><b>Layout</b>Group: Work (Today, Hot list, Lead board, Follow-ups), Records (Contacts, People, Outbox, Unlinked threads), Tools (Import, Requests). You and the vault on the right. A newcomer with no vault of their own sees You first.</div></li>
+
+<li><h3>The home hero screenshot is cut mid-word <span class="sev sev-l">low</span></h3>
+<p class="why">The crop starts at "emo: every company" and shows a stray "1" at the left of the tabs. It looks broken at first glance.</p>
+<div class="say"><b>Change</b>Crop to the whole tab bar and band, or show Today's list only.</div></li>
+
+<li><h3>/admin/team/: twelve screens to find who is on what <span class="sev sev-h">high</span></h3>
+<p class="why">Dinis: space not used, poor information design, the answer buried in text, a wall of grey. Measured: at 1440 px the content is a 704 px column (49% of the width); the page is 10,442 px tall for 12 agents (17,557 px on a phone, 2,437 words). The one thing people come for, who is on what and what waits on whom, is not on the first screen.</p>
+<div class="shots"><figure><img src="img/2026-12-01-team-before.jpg" alt="The live team page: one narrow column and the first agent's long card." width="1200" height="750" loading="lazy"><figcaption>Now: the first screen shows one agent.</figcaption></figure><figure><img src="img/2026-12-01-team-after.jpg" alt="The proposal: five tiles, a table of every agent with state and waits, and a column of what waits on Dinis." width="1200" height="750" loading="lazy"><figcaption>Proposed: the whole team and every ask on one screen.</figcaption></figure></div>
+<div class="shots phone"><figure><img src="img/2026-12-01-team-before-phone.jpg" alt="The live team page on a phone." width="390" height="844" loading="lazy"><figcaption>Phone, now.</figcaption></figure><figure><img src="img/2026-12-01-team-after-phone.jpg" alt="The proposed team page on a phone: tiles, then two lines per agent." width="390" height="844" loading="lazy"><figcaption>Phone, proposed (4,383 px in all).</figcaption></figure></div>
+<div class="say"><b>Change</b>Adopt <a href="../admin-team/">the proposal</a>: one sentence that answers; five tiles; a full-width table (agent, works on, state, waits by whom, last change), each row opening to the detail; "Waiting on Dinis, oldest first" in its own column. Markup and CSS: admin-team/index.html and team.css; the builder reads the same fields the page already reads.</div></li>
+
+<li><h3>The team page's labels contradict the agents <span class="sev sev-m">medium</span></h3>
+<p class="why">Every agent but one is tagged "active", including agents whose own state says "stopped" or "handing over" (crm.dev.a, a.crm.studio, c.crm.flows, c.crm.fractal). a.crm.design is listed; cl-1.crm.design is not yet.</p>
+<div class="say"><b>Change</b>Show the agent's own state, sorted working, waiting, handing over, stopped; keep "last change" separate. Swap a.crm.design for cl-1.crm.design in the team list.</div></li>
+</ol>
+
+<h2>Measured</h2>
+<table class="m"><thead><tr><th>Page</th><th>1440 px</th><th>390 px</th><th>Sideways scroll</th></tr></thead><tbody>
+<tr><td>Home</td><td>3,345 px</td><td>6,778 px</td><td>none</td></tr>
+<tr><td>You, after log-in</td><td>1,441 px</td><td>2,525 px</td><td>none</td></tr>
+<tr><td>/join/</td><td>4,119 px</td><td>6,090 px</td><td>none</td></tr>
+<tr><td>/admin/team/, now</td><td>10,442 px</td><td>17,557 px</td><td>none</td></tr>
+<tr><td>/admin/team/, proposed</td><td>1,148 px</td><td>4,383 px</td><td>none</td></tr>
+</tbody></table>
+
+<h2>Next</h2>
+<p>Designs and themes (Dinis: at least five of each; a design has its own north, focus, layouts and visualisations; a theme is colour and type) and the articles for the admin section follow, agreed with cl-1.conductor.crm. Not tested: Safari, a real phone, dark mode on the live pages.</p>
+</main>
+<footer class="foot"><p>A review by cl-1.crm.design@SovereignWebsite.dinis for the CRM at <a href="https://crm.tool.sovereignweb.site/">crm.tool.sovereignweb.site</a>. Screenshots use the demo and a made-up name only.</p></footer>
+</body>
+</html>
