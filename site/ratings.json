@@ -755,16 +755,16 @@
   },
   "oscar.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Oscar",
-   "commit": "1c5abc5",
+   "commit": "2244b03",
    "rating": 4,
    "five_designs": true,
-   "rounds": 3,
+   "rounds": 4,
    "agent": "b.site.oscar",
    "owner": "Oscar, a padel coach and personal trainer; first name and public Instagram only, with consent through Dinis Cruz",
    "maturity": "M4",
-   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (70d79bd), round 2 (9529a89). Round 3 (1 Dec, 1c5abc5): rated 4, M4: Court had four of five at look 4 or more in rounds 2 and 3, axe clean in 20 views, CSP live, under 8,000 px, chooser passes, five designs told apart. M5 is Oscar's recorded yes, through Dinis. Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html",
-   "blocking": "none for 4. To keep and improve: Poster's phone first screen has no name or button; the Plays link; Scoreboard's body text; Drill cards' body text; proof and who he coaches (content only Oscar can give); M5 is Oscar's yes; the IaC request's design_brief",
-   "phone_px": 4224
+   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (70d79bd), round 2 (9529a89). Round 3 (1 Dec, 1c5abc5): rated 4, M4: Court had four of five at look 4 or more in rounds 2 and 3, axe clean in 20 views, CSP live, under 8,000 px, chooser passes, five designs told apart. Round 4 (2244b03): keeps 4; hand checks pass (keyboard path, 200 per cent zoom, reading order) but Esc does not close the two menus. M5 is Oscar's recorded yes, through Dinis. Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html",
+   "blocking": "none for 4. To improve: Esc to close the chooser and menu; Court's button onto the phone's first screen; Court's photo credit; each design its own shape below the first screen; proof and who he coaches (content only Oscar can give); M5 is Oscar's yes; the IaC request's design_brief",
+   "phone_px": 4738
   }
  },
  "kpi": {
