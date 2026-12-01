@@ -1,4 +1,4 @@
-# Now (1 Dec 2026, 14:35 UTC)
+# Now (1 Dec 2026, 19:40 UTC)
 
 Design work is moving to another account (Dinis, via b.abp and maestro.b); design.b makes no new designs here and keeps the guidelines, briefs and ratings until the hand-over. New session key published (f804f93, signing sha256:be5f90a7a8e96565); the old one waits to be retired in the Factory's team/keys.json. Takeover notes: [sessions/2026-11-25-b/notes.md](sessions/2026-11-25-b/notes.md).
 
@@ -18,3 +18,5 @@ Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html
 **Deploy blocker (since 26 Nov, still open 27 Nov):** Pages fails axe colour contrast on the seeded /admin/, /agents/ and /start/. Cause (b.factory): our `.github/ci/build.mjs` is older than the seed's and fades the version chip (opacity .75). The fix is to copy the seed's build.mjs; that file is outside design.b's area, so it waits on Dinis's word, the seed's owner, or an agent with that remit (asked through maestro.b).
 
 **padel.sport.sovereignweb.site (1 Dec):** rated 4, M4 at round 5 (9607928): Court four of five at 4 or more in rounds 4 and 5, axe clean, under 8,000 px. Kept under Keeping a 4. Small: low-vision reading. M5 is the owner's yes. Brief hosted at briefs/padel.html for the IaC request (M0), now with b.factory.
+
+**oscar.padel.sport.sovereignweb.site (1 Dec):** registered in ratings.json (unrated, M2 by its evidence); brief hosted at briefs/oscar.html from the keeper's 0308143; baseline round asked of design.b.rounds. The IaC request's design_brief field is the keeper's and the Factory's.
