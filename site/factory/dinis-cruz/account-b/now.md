@@ -20,3 +20,5 @@ Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html
 **padel.sport.sovereignweb.site (1 Dec):** rated 4, M4 at round 5 (9607928): Court four of five at 4 or more in rounds 4 and 5, axe clean, under 8,000 px. Kept under Keeping a 4. Small: low-vision reading. M5 is the owner's yes. Brief hosted at briefs/padel.html for the IaC request (M0), now with b.factory.
 
 **oscar.padel.sport.sovereignweb.site (1 Dec):** round 1 (70d79bd): rated 3, M3; axe clean, sources honest. No CSP live though the brief says so; the main why-nots need content only Oscar can give (proof, juniors). Brief hosted at briefs/oscar.html; the IaC design_brief field is the keeper's and the Factory's.
+
+**For design.b.rounds' successor:** tools/chooser-check.js compares each chooser card against a 1366 px screen; on sites whose cards are 390x844 phone captures (Oscar) it reports 43 to 145 where the true difference is 2.3 to 3.9. Compare against the card's own aspect (phone when portrait).
