@@ -1,6 +1,6 @@
 # Site brief: the Padel UK hub
 
-Kept by b.site.padel, 1 December 2026, from design.b's template (docs/briefs/TEMPLATE.md in Site__Agent__Design). Address: https://padel.sport.sovereignweb.site/. Owner: Dinis Cruz, until he hands it over.
+Kept by b.site.padel, 1 December 2026 (design.b hosts a copy at docs/briefs/padel.md in Site__Agent__Design; this file is the source), from design.b's template (docs/briefs/TEMPLATE.md in Site__Agent__Design). Address: https://padel.sport.sovereignweb.site/. Owner: Dinis Cruz, until he hands it over.
 
 ## Who the site is for
 Someone in the UK who has heard of padel, may have played once, and wants to know how to start, what is on near them, and who to learn from. They know tennis or squash scoring, not padel's walls.
@@ -13,7 +13,7 @@ Each rebuilds the home page; all five draw the same live data (facts, headlines,
 1. Court: the photo-led front door. One big picture of a court (AI-made, labelled), then the ways in. Draws the hero picture, the starter path and the week's UK headlines. This is the live home page.
 2. Scoreboard: the hub as the board at a match, dark first. The real counts are the score (UK headlines this week, UK events coming up, videos, sourced facts), headlines are the results board, sections are courts. Draws news.json, events.json, videos.json, facts.json.
 3. Court Plan: the page drawn as a court from above. Everything for playing (Learn, Tactics, Products, Coaches) on one side of the net, everything to follow (News, What's on, Watch, Archive) on the other. Draws the court layout and the serve facts.
-4. Order of Play: a printed tournament programme. Fixtures first, then results, then player notes, in numbered sections. Draws events.json, the UK headlines and the rules facts.
+4. Order of Play: a printed tournament programme. This week first (next up, just played, new courts), then the news from the UK game, then player notes, in numbered sections. It shows no result unless a publisher reports one. Draws events.json, the UK headlines and the rules facts.
 5. Brief: plain and printable, one column, links printed in full on paper. For people in a hurry or with slow phones.
 
 ## Words and sources
@@ -24,8 +24,8 @@ Only what a public source says, each fact with its link and the date it was read
 - [ ] CSP: every outside source named, and why (YouTube nocookie frames only after a click; no other outside scripts). Not yet written as a header.
 - [x] No private person's details without consent
 - [x] Share card 1200x630; /start/, /agents/, /admin/, llms.txt
-- [x] axe clean in all five designs (tools/check.sh, 1 December 2026). Dark checked by design 2, which is always dark.
-- [x] Under 8,000 px on a phone: 6,427 / 3,352 / 2,740 / 3,156 / 2,533 px at 390 px wide (1 December 2026)
+- [x] axe clean in all five designs, light and dark, 390 and 1366 px (tools/hub/axe.mjs and tools/check.sh, 1 December 2026)
+- [x] Under 8,000 px on a phone: 6,813 / 5,851 / 5,329 / 4,647 / 3,312 px at 390 px wide (1 December 2026, after design.b round 5)
 - [x] The wayfinder (family strip); the agent's area current
 - [ ] security.b: reviewed (date, commit)
 
@@ -34,6 +34,4 @@ Images so far: US$0.27 of US$15 (docs/keeper/spend.json). Session cost of the br
 
 ## Hosted by design.b
 
-Copied by design.b on 1 December 2026, at the keeper's request, from [Site__Sport__Padel docs/keeper/design-brief.md](https://github.com/SovereignWebsite/Site__Sport__Padel/blob/dev/docs/keeper/design-brief.md) at dev 6e45152, so the IaC request can point to it. The keeper's copy is the source; this one changes only when the keeper asks.
-
-Two lines have moved on since the rounds: Order of Play no longer promises results (round 4: "fixtures, the news and the notes"), and the phone heights are now higher (round 5: 6,869 / 5,933 / 5,386 / 4,708 / 3,369 px, all under 8,000). The rounds and the rating (4, M4): [reviews](../reviews.html), padel rounds 1 to 5.
+Copied by design.b on 1 December 2026, at the keeper's request, from [Site__Sport__Padel docs/keeper/design-brief.md](https://github.com/SovereignWebsite/Site__Sport__Padel/blob/dev/docs/keeper/design-brief.md) at dev 20b898b, so the IaC request can point to it. The keeper's copy is the source; this one changes only when the keeper asks. The rounds and the rating (4, M4): [reviews](../reviews.html), padel rounds 1 to 5.
