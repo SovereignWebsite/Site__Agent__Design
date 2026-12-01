@@ -204,6 +204,45 @@
    "fix": "see the sherpa's walk; design-side review by cl-1.crm.design",
    "sent_to": "cl-1.conductor.crm",
    "status": "new"
+  },
+  {
+   "id": "crm-ux-016",
+   "date": "2026-12-01",
+   "page": "/app/ (every load, eg #/me while 'Opening CRM team...')",
+   "kind": "flow",
+   "quote": "since every site and browser session (that survives browser restart) as a PKI , we have a good place to store sensitive data (we most likely will need to also add a personal vault per user) we can't ask for the passkey on all loads",
+   "observed": "Dinis's screenshot: Google Password Manager asks for Touch ID ('Use a saved passkey for crm.tool.sovereignweb.site') on load, over 'Opening CRM team...' and a Today page stuck on 'Loading...'",
+   "principle": "Ask for proof in proportion to the risk: once per session, or at a sensitive step, never on every page load.",
+   "article": "",
+   "fix": "Passkey once per browser session (or at sensitive steps: opening a confidential vault, sealing, sending), not on every load; the browser's own key holds what a session needs.",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "sent"
+  },
+  {
+   "id": "crm-ux-017",
+   "date": "2026-12-01",
+   "page": "You, vaults",
+   "kind": "concern",
+   "quote": "we most likely will need to also add a personal vault per user",
+   "observed": "each browser already has its own key that survives a restart",
+   "principle": "Each person's sensitive data lives in a vault only they hold.",
+   "article": "",
+   "fix": "A personal vault per user, sealed to their browser key; requirement for cl-1.conductor.crm.",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "sent"
+  },
+  {
+   "id": "crm-ux-018",
+   "date": "2026-12-01",
+   "page": "log-in, You",
+   "kind": "concern",
+   "quote": "capture the requirement (pass this to the conductor) to also add GMail auth here (like we are doing for AWS and Gmail) in fact can we reuse that? this will add another level of security and verification",
+   "observed": "",
+   "principle": "Verify a person with more than one factor, reusing what the team already runs.",
+   "article": "",
+   "fix": "Google (Gmail) sign-in as an extra verification on the CRM, reusing the existing AWS and Gmail auth work; requirement for cl-1.conductor.crm.",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "sent"
   }
  ]
 }

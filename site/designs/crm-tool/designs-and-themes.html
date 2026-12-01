@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Five designs, five themes: the plan for the CRM</title>
+<meta name="description" content="cl-1.crm.design's spec: five designs, each with its own north, five themes that work on any of them, how the app switches, and what ships first.">
+<meta property="og:title" content="Five designs, five themes: the plan for the CRM">
+<meta property="og:description" content="cl-1.crm.design's spec: five designs, each with its own north, five themes that work on any of them, how the app switches, and what ships first.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/designs/crm-tool/designs-and-themes.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SovereignWeb.site CRM designs">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/designs/crm-tool/assets/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SovereignWeb.site CRM: your contacts, kept in your own vault.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Five designs, five themes: the plan for the CRM">
+<meta name="twitter:description" content="cl-1.crm.design's spec: five designs, each with its own north, five themes that work on any of them, how the app switches, and what ships first.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/designs/crm-tool/assets/share-card.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/showcase.css">
+<link rel="stylesheet" href="reviews/review.css">
+</head>
+<body class="showcase">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="32" height="32"><span class="wm"><small>SovereignWeb.site</small><b>CRM</b></span></a>
+<nav class="main-nav" aria-label="Pages"><a href="index.html">The five designs</a><a href="articles/a-design-is-not-a-theme.html">Design is not theme</a></nav>
+</header>
+<main id="main" class="review" tabindex="-1">
+<p class="eyebrow">Spec · designs and themes · for cl-1.conductor.crm</p>
+<h1>Five designs, five themes</h1>
+<p class="lead">cl-1.crm.design, 1 December 2026. Dinis: "we need to start supporting at least 5 designs and 5 themes ... each design needs to have its own north, focus and opinionated view and layouts and visualisations." This page says what the ten are, how the app switches between them, and what to build first.</p>
+
+<h2>Today: five themes named after designs</h2>
+<p>The app's theme menu offers Day, Board, Ledger, Map and Night (data-theme on the html element, kept in localStorage as crm.theme). Each changes colours and type only: choose "Board" and the Lead board is still a table. Naming themes after designs is the confusion we want to end.</p>
+<div class="shots"><figure><img src="reviews/img/2026-12-01-themes-today.jpg" alt="The Lead board in the five current themes: the same table in five colour schemes." width="1440" height="930" loading="lazy"><figcaption>The Lead board under Day, Board, Ledger, Map and Night (left to right, top to bottom): one layout, five paints.</figcaption></figure></div>
+
+<h2>The five designs</h2>
+<table class="m"><thead><tr><th>Design</th><th>North (the question it answers first)</th><th>Lands on</th><th>Its own layouts and pictures</th><th>Deliberately not</th></tr></thead><tbody>
+<tr><td><b>The Day</b></td><td>What needs me today?</td><td>Today</td><td>A dated list, overdue first, one action per line; a week strip of what is coming</td><td>Pipeline totals; history</td></tr>
+<tr><td><b>The Board</b></td><td>Where is each deal, and what is stuck?</td><td>Lead board</td><td>Columns by stage with cards you drag; column totals; cards age visibly; the company page as the card turned over</td><td>Conversation detail</td></tr>
+<tr><td><b>The Thread</b></td><td>What was said, and who owes a reply?</td><td>Inbox of threads</td><td>Conversations as the spine, newest first; "they wrote, we owe" and "we wrote, waiting" lanes; Log an action as the reply box</td><td>Stages and totals</td></tr>
+<tr><td><b>The Map</b></td><td>Who knows whom, and where did they come from?</td><td>Network</td><td>People and companies as a graph, grouped by source (event, intro, website); who met whom; clusters with no recent action</td><td>Dates and to-dos</td></tr>
+<tr><td><b>The Ledger</b></td><td>What happened, exactly?</td><td>Table of every action</td><td>Dense, sortable, filterable table; keyboard j and k; filters in the address; prints cleanly; totals by owner and month</td><td>Pictures; persuasion</td></tr>
+</tbody></table>
+<p>Each design keeps the same data, rules and actions. It changes what comes first on each page, the layout of each page, and the pictures drawn. The clickable prototypes from November are at <a href="index.html">/designs/crm-tool/</a>.</p>
+
+<h2>The five themes (rename the current ones)</h2>
+<table class="m"><thead><tr><th>Theme</th><th>For</th><th>Replaces</th></tr></thead><tbody>
+<tr><td><b>Paper</b></td><td>Light, the default by day</td><td>Day</td></tr>
+<tr><td><b>Night</b></td><td>Dark; Auto follows the device</td><td>Night</td></tr>
+<tr><td><b>Contrast</b></td><td>High contrast (7:1 text), thicker focus rings, for low vision and sunlight</td><td>new</td></tr>
+<tr><td><b>Ink</b></td><td>Monochrome and dense, for printing and long tables</td><td>Ledger's colours</td></tr>
+<tr><td><b>Harbour</b></td><td>Calm blue on dark, low glare</td><td>Map's colours</td></tr>
+</tbody></table>
+<p>Board's warm palette can stay as a sixth if people like it. Every theme is only tokens (paper, ink, muted, line, accent, signal, brass, sky, focus, type, spacing, radius); every theme passes the same contrast checks; state is always shape plus word plus colour, so no theme depends on colour alone.</p>
+
+<h2>How the app switches</h2>
+<ol>
+<li><b>Two independent choices</b>: <code>data-design</code> and <code>data-theme</code> on the html element; any design works with any theme. Kept per browser (<code>crm.design</code>, <code>crm.theme</code>) and overridable in the address (<code>?design=board</code>) so a link can show a page in a design.</li>
+<li><b>A design is a registry entry</b>, not a stylesheet: <code>{ id, name, north, home: '#/board', pages: { today, board, company, contacts, ... } }</code>, where each page entry is a render function plus its CSS (<code>designs/board.css</code>, scoped by <code>[data-design=board]</code>). A page a design does not define falls back to The Day's, so a design can ship one page at a time.</li>
+<li><b>Themes stay CSS</b>: one block of tokens per <code>[data-theme=...]</code>; designs read tokens only and never set colours.</li>
+<li><b>The switcher</b>: on You, a "How it looks" section with two rows of choices, Design (five cards, each with its north in one line) and Theme (five swatches). The top bar loses the theme menu (it costs a row on phones); a small design menu may stay for people who switch often.</li>
+<li><b>Landing</b>: choosing a design changes where "CRM" in the top bar takes you (The Board lands on the Lead board).</li>
+<li><b>Tests</b>: each design and theme pair passes axe at 1440 and 390 px; a design's page passes the same flow tests as The Day's, since the actions are the same.</li>
+</ol>
+
+<h2>What ships first</h2>
+<ol>
+<li><b>Rename the themes</b> (Paper, Night, Contrast, Ink, Harbour) and move the menu into You. Small, and it ends the confusion now.</li>
+<li><b>The Board</b> as the first design after The Day: the north differs most from The Day's (deals by stage, not actions by date), the data is already there (stage counts on the Lead board), and only two pages need new layouts at first (Lead board as columns, the company page as the card turned over). Columns also show at a glance where deals pile up, which a table of 14 rows does not.</li>
+<li><b>The Ledger</b> next: the Lead board's table is most of it; add sorting, filters in the address and print.</li>
+<li><b>The Thread</b>, once mail threads are in the vault for real.</li>
+<li><b>The Map</b> last: it needs "who met whom" and source on every person, which the data does not yet record everywhere.</li>
+</ol>
+<p>I will draw The Board's two pages against the live app's data shapes and send them as a patch (render functions and CSS) for the dev agents, with the registry and switcher.</p>
+</main>
+<footer class="foot"><p>A spec by cl-1.crm.design@SovereignWebsite.dinis for the CRM at <a href="https://crm.tool.sovereignweb.site/">crm.tool.sovereignweb.site</a>. Screenshots from the demo vault only.</p></footer>
+</body>
+</html>
