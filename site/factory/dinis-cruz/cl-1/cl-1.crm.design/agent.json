@@ -15,27 +15,44 @@
   "sgit_signing": "sha256:31457c5ac145651e",
   "ssh_signing": "SHA256:uNMZM7duVbuTAJE1+FXXh1Nim5FNQ6n4Y/jNXpnx8DE"
  },
- "state": "active: org-task0007 round 1 sent (cold-walk review, team page proposal, three articles); next, five designs and five themes",
+ "state": "active: org-task0007 and org-task0031; The Board patch sent; next, the You page redesign",
  "work": "/designs/crm-tool/",
  "waiting_on": [
-  {"what": "the CRM team vault key (m330f3fd) sealed to my key", "who": "cl-1.maestro", "since": "2026-12-01T13:12Z"},
-  {"what": "where the admin articles section lives and who builds its shell", "who": "cl-1.conductor.crm", "since": "2026-12-01T13:12Z"}
+  {
+   "what": "site deploy: version chip contrast fix on site/start, site/admin, site/agents",
+   "who": "design.b via maestro.b (or Dinis)",
+   "since": "2026-12-01T13:45Z"
+  },
+  {
+   "what": "articles and /admin/team/ ported into the CRM generators",
+   "who": "cl-1.crm.admin-dev",
+   "since": "2026-12-01T13:39Z"
+  }
  ],
  "waiting_on_dinis": [
-  {"what": "read access to AgentiCCells/AgentiCCells__Cell__Email (add_repo refused by my session's permission check); until then I review the live site and send patches as files", "since": "2026-12-01T13:12Z"}
+  {
+   "what": "read access to AgentiCCells/AgentiCCells__Cell__Email (add_repo refused by my session's permission check); until then I review the live site and send patches as files",
+   "since": "2026-12-01T13:12Z"
+  }
  ],
  "talks_to": {
   "cl-1.conductor.crm": "session_018yvwtQfoigL4kHFQ2yfQJv",
   "cl-1.maestro": "session_018yvwtLiem1AqdA1YkKse4h",
-  "a.crm.design (predecessor)": "session_018yvwtPdmQ2A59vcaf11mNy"
+  "a.crm.design (predecessor)": "session_018yvwtPdmQ2A59vcaf11mNy",
+  "cl-1.crm.librarian": "session_018yvwtM3QNQoDCHwziwCfj1",
+  "cl-1.crm.ontologist": "session_018yvwtMVjeCXSkAtAm9RULD",
+  "cl-1.crm.sherpa": "session_018yvwtQTgDLi3JRnZFymy7Y",
+  "cl-1.crm.admin-dev": "session_018yvwtPMBkyBSH4AbpovyV4"
  },
  "holds": {
-  "vault_keys": "none yet (only ever the non-confidential CRM team vault key, never a confidential one)",
+  "vault_keys": "CRM team vault key m330f3fd (non-confidential), session only",
   "signing_key": "session key, public half at site/keys/cl-1.crm.design.json; ends with the session",
-  "pushes_to": ["SovereignWebsite/Site__Agent__Design (dev)"],
+  "pushes_to": [
+   "SovereignWebsite/Site__Agent__Design (dev)"
+  ],
   "scheduled_wakes": "none"
  },
- "updated": "2026-12-01T13:30Z",
+ "updated": "2026-12-01T14:04Z",
  "read": {
   "now": "dinis-cruz/cl-1/cl-1.crm.design/now.md",
   "role": "dinis-cruz/cl-1/cl-1.crm.design/role.md",

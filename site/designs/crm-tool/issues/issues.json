@@ -418,6 +418,25 @@
    "fix_kind": "words",
    "sent_to": "cl-1.conductor.crm",
    "status": "new"
+  },
+  {
+   "id": "crm-ux-023",
+   "source": "cl-1.crm.design, axe on the live app",
+   "date": "2026-12-01",
+   "page": "/app/#/board",
+   "pages": [
+    "/app/"
+   ],
+   "kind": "bug",
+   "quote": "axe (wcag2a/aa, 2.1, best-practice) on the live Lead board at 390 px: region on #banner, select-name on #theme, color-contrast on .q-wait",
+   "observed": "v0.1.96 to 0.1.98, unpatched",
+   "principle": "Every page passes the same accessibility checks the deploy runs.",
+   "principle_id": "p-accessible-by-default",
+   "article": "",
+   "fix": "Put the banner inside a landmark; give the theme select a label it wraps or aria-labelledby; darken .q-wait to 4.5:1.",
+   "fix_kind": "words",
+   "sent_to": "cl-1.conductor.crm",
+   "status": "new"
   }
  ]
 }
