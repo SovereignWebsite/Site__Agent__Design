@@ -1,6 +1,6 @@
 {
  "about": "design.b ratings of PUBLIC sites only, 0 to 5 per rating.md. round = design rounds sent to the site's agent. First ratings from the 20 Nov 2026 review (reviews-all-sites-2026-11-20.html).",
- "updated": "2026-12-01T14:15Z",
+ "updated": "2026-12-01T14:30Z",
  "sites": {
   "sovereignwebsite.ai": {
    "repo": "SovereignWebsite__Website",
@@ -742,16 +742,16 @@
   },
   "padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel",
-   "commit": "d51f074",
+   "commit": "306220b",
    "rating": 3,
    "five_designs": true,
-   "rounds": 3,
+   "rounds": 4,
    "agent": "b.site.padel",
    "owner": "the Padel UK hub, a sport site (Dinis, via b.maestro)",
    "maturity": "M3",
-   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (1 Dec, 38f527e): five ideas told apart by all five personas, axe clean, under 8,000 px, chooser passes. Not known: no IaC request with a design_brief (M0), so the keeper's page places it below M0; placed from what it shows (never block on the owner); round 2 (1 Dec, 6f8eca7 judged, d49bc74 measured): one serious axe finding (Order of Play dark, 1.59:1), so 1 until fixed, then 3; M3 held; rechecked 5a7d9f6 (14:01): axe clean on 24 views, back to 3; round 3 (1 Dec, d51f074): axe clean, weekly block mostly sourced; holds at 3 (three of five at 4+ for Court, Scoreboard and Order of Play)",
-   "blocking": "two claims past their sources in 'This week' (The Majors' venue; its results link goes to a preview); 'Official programme' unbacked; the five share blocks below the fold; no junior coach published; the IaC request with design_brief",
-   "phone_px": 6543
+   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (1 Dec, 38f527e): five ideas told apart by all five personas, axe clean, under 8,000 px, chooser passes. Not known: no IaC request with a design_brief (M0), so the keeper's page places it below M0; placed from what it shows (never block on the owner); round 2 (1 Dec, 6f8eca7 judged, d49bc74 measured): one serious axe finding (Order of Play dark, 1.59:1), so 1 until fixed, then 3; M3 held; rechecked 5a7d9f6 (14:01): axe clean on 24 views, back to 3; round 3 (1 Dec, d51f074): axe clean, weekly block mostly sourced; holds at 3 (three of five at 4+ for Court, Scoreboard and Order of Play); round 4 (1 Dec, 306220b): axe clean, sources fixed; Court four of five at 4+ for the first time (looks 5,4,4,4,3), one more such run for 4",
+   "blocking": "a second run with Court at four of five 4+; weekly headlines on Court Plan and Brief; low-vision type on Scoreboard and Order of Play; the IaC request with design_brief",
+   "phone_px": 6869
   }
  },
  "kpi": {
