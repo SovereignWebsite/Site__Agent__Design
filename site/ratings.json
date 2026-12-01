@@ -742,16 +742,16 @@
   },
   "padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel",
-   "commit": "051c0ce",
+   "commit": "316107d",
    "rating": 4,
    "five_designs": true,
-   "rounds": 5,
+   "rounds": 6,
    "agent": "b.site.padel",
    "owner": "the Padel UK hub, a sport site (Dinis, via b.maestro)",
    "maturity": "M4",
-   "maturity_note": "registered 1 Dec 2026; M3 at round 1 (38f527e); M4 at round 5 (1 Dec, 9607928): Court four of five looks at 4+ in rounds 4 (5,4,4,4,3) and 5 (5,4,4,3,4), axe clean, under 8,000 px, three of five would show a friend in both; kept under Keeping a 4. Not known: no IaC request with a design_brief (M0) Motion check (1 Dec, 43cac81): Court's and Learn's plays pass WCAG 2.2.2; /studio/designs/arcade/ blinked without end; fixed at 051c0ce (three blinks, a Play/Pause on every animated court); 2.2.2 passes on every page. Learn folded: 6,850 px on a phone.",
-   "blocking": "none for 4. M5 is the owner's yes; round 6 (visual changes, 316107d) queued",
-   "phone_px": 6869
+   "maturity_note": "registered 1 Dec 2026; M3 at round 1 (38f527e); M4 at round 5 (1 Dec, 9607928): Court four of five looks at 4+ in rounds 4 (5,4,4,4,3) and 5 (5,4,4,3,4), axe clean, under 8,000 px, three of five would show a friend in both; kept under Keeping a 4. Not known: no IaC request with a design_brief (M0) Motion check (1 Dec, 43cac81): Court's and Learn's plays pass WCAG 2.2.2; /studio/designs/arcade/ blinked without end; fixed at 051c0ce (three blinks, a Play/Pause on every animated court); 2.2.2 passes on every page. Learn folded: 6,850 px on a phone. Round 6 (316107d): keeps 4 (Court look 4.0); Court Plan all five at 4+; Order of Play scrolls sideways at 390 px (fix before round 7); new play mostly below the first phone screen.",
+   "blocking": "Order of Play scrolls sideways at 390 px (film controls do not wrap): fix before round 7; Esc on both menus; each design's play onto its first phone screen; shared middle restyled across designs; M5 is the owner's yes",
+   "phone_px": 7118
   },
   "oscar.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Oscar",
