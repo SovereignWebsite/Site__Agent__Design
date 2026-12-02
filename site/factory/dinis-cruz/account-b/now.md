@@ -17,7 +17,7 @@ Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html
 
 **Deploy blocker (since 26 Nov, still open 27 Nov):** Pages fails axe colour contrast on the seeded /admin/, /agents/ and /start/. Cause (b.factory): our `.github/ci/build.mjs` is older than the seed's and fades the version chip (opacity .75). The fix is to copy the seed's build.mjs; that file is outside design.b's area, so it waits on Dinis's word, the seed's owner, or an agent with that remit (asked through maestro.b).
 
-**padel.sport.sovereignweb.site (2 Dec):** round 8 (69b2c20): keeps 4, M4 (Court 3.8, four of five at 4). Scoreboard three of five at 4 and the friend pick for three; Court Plan 3.2. Fail: Order of Play's lesson select in dark mode (contrast 1.05:1), to fix before round 9 or the site is rated down. /studio/ Esc passes. M5 is the owner's yes. Brief hosted at briefs/padel.html (M0).
+**padel.sport.sovereignweb.site (2 Dec):** round 8 (69b2c20): keeps 4, M4 (Court 3.8, four of five at 4). Scoreboard three of five at 4 and the friend pick for three; Court Plan 3.2. Order of Play's dark lesson select (1.05:1) fixed at b433d5a, checked live; round 9 queued. /studio/ Esc passes. M5 is the owner's yes. Brief hosted at briefs/padel.html (M0).
 
 **cyber-essentials.standards.sovereignweb.site (2 Dec):** round 2 (d7f175d): rated 4, M4. Field guide held four or more of five at look 4+ for a second run; all round 1 fixes confirmed (doors on the first screen, no 'fork', codes keyed, Esc, counts agree). To improve: Control room's code key and first-screen jargon; Brief's phone table; the nav strip cut on phones; CSP. Polish list live at f7dfdb3 (checked at 390 px); round 3 to measure it. M5 is the cell owner's yes. Brief hosted at briefs/cyber-essentials.html.
 
