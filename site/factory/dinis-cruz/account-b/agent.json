@@ -24,8 +24,7 @@
   "maestro.b (since 2026-11-26T16:05Z): someone with remit, or Dinis's word, to replace .github/ci/build.mjs with the seed's copy; every Pages deploy here fails until then",
   "b.site.oscar (since 2026-12-01T19:50Z): round 1 fixes (CSP, photos on all five, Scoreboard, chooser link), then round 2",
   "Dinis: Oscar's content (who he coaches, levels, juniors, proof, a real line per offer) and his M5 yes",
-  "b.showreel (since 2026-12-02T01:46Z): PrompTugal showreel v0.2 after the v0.1 review (580bf36); a look in motion once HTTPS is live",
-  "design.b.rounds (since 2026-12-02T03:29Z): padel round 18 on f5bcabf (v0.1.125)"
+  "b.showreel (since 2026-12-02T01:46Z): PrompTugal showreel v0.2 after the v0.1 review (580bf36); a look in motion once HTTPS is live"
  ],
  "dinis_can": [
   "look at Car Buyer and say so, which removes its draft notice (also on the hub's case)",
@@ -67,5 +66,5 @@
   "scheduled_wakes": "none (the 20 Nov hourly design loop is disabled)"
  },
  "session": "https://claude.ai/code/session_01Kw9UwDmfLmMC1vktxw9rF1",
- "heartbeat": "2026-12-02T03:28Z"
+ "heartbeat": "2026-12-02T03:36Z"
 }
