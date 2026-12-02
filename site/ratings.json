@@ -768,16 +768,16 @@
   },
   "cyber-essentials.standards.sovereignweb.site": {
    "repo": "Site__Standards__Cyber-Essentials",
-   "commit": "a5a335c",
-   "rating": 3,
+   "commit": "d7f175d",
+   "rating": 4,
    "five_designs": true,
-   "rounds": 1,
+   "rounds": 2,
    "agent": "b.cyber-essentials",
    "owner": "the Cyber Essentials Agile Cell (AgileCell__Security__Cyber-Essentials), for Dinis Cruz; the examples Harbour Lane Studio Ltd and Keystone Managed IT Ltd are fictional",
-   "maturity": "M3",
-   "maturity_note": "registered 1 Dec 2026; round 1 (baseline, a5a335c): rated 3, M3: five ideas told apart, axe clean in 20 views, under 8,000 px, moving content passes (Blueprint's pause), sources honest. Field guide at the 4 bar once (all five at look 4+). Not known: the IaC request's design_brief (brief hosted at briefs/cyber-essentials.html); security.b review open",
-   "blocking": "the doors never on the first screen; 'fork' and control-code jargon for non-experts; Esc on the chooser; unit counts differ across designs; Ledger's scroll boxes by keyboard; CSP not set",
-   "phone_px": 6827
+   "maturity": "M4",
+   "maturity_note": "registered 1 Dec 2026; round 1 (a5a335c): 3, M3. Round 2 (2 Dec, d7f175d): rated 4, M4: Field guide four or more of five at look 4+ in rounds 1 and 2; axe clean; under 8,000 px at 390; motion passes; hand checks pass, Esc included. M5 is the cell owner's recorded yes. Not known: the IaC request's design_brief (brief hosted at briefs/cyber-essentials.html); security.b review open; CSP not set",
+   "blocking": "none for 4. To improve: Control room's code key before the boards and 'QUESTION SET DANZELL' off the first screen; Brief's table on a phone; Field guide's tick rows named; the nav strip cut on phones; CSP; M5 is the owner's yes",
+   "phone_px": 7131
   }
  },
  "kpi": {
