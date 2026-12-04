@@ -90,3 +90,42 @@ Looks per persona (beginner, club player, parent, low vision, sceptic): Court 4,
 **Two-run reading:** **Poster reaches 4** (four of five at look 4 or more in round 5, five of five now; mean 3.8 then 4.2), a second 4-level design beside Court. Court has five of five once (three in round 5), so one more run decides it. **Level 5 is still not reached:** Poster's look (4.2) and weight (17.6 KB) meet the bar, but "distinctive" does not: both runs said Court's and Poster's phone first screens look alike (the same photo, dark overlay, big name and one button). The blurry, eyes-closed desktop crop and the content gap also remain.
 
 **The rating: keeps 4, M4,** now with Poster at 4 as well as Court. The round 5 fixes, design 5's "Who is it for?" block, and Poster's own opening are what stand between the site and 5, with Oscar's facts through Dinis.
+
+## Re-check and third persona run on c79dce4, 11:25 to 11:30 UTC
+
+version.json read c79dce4 at 11:25:15 and at 11:27:55 (a first pass that began on 25d253d, live at 11:22:25, was overtaken mid-run and discarded). The round 5 fixes have begun to land.
+
+**Changed since 273ae39:**
+1. **Poster's first screen is its own:** a different photo (the serve toss, 390 by 748 from 93 px, 89%), with "OSCAR / PADEL COACH" moved to the top (103 px). Plain page still uses Court's beanie photo.
+2. **Design 5's hero text is clear of the sticky bar** at both widths.
+3. Poster's chooser card re-shot (difference 69); designs 4 and 5 still 106 and 99.
+4. Phone lengths: Court 5,954; Scoreboard 5,465; Plain page 4,551; Drill cards 5,359.
+
+**Breakage, in a new form:** design 5's sticky Instagram bar now covers other first-screen content: at 390 (bar 772 to 844 px) the nav links "Offers", "Photos and video", "Plays" and "Contact" (784 to 810 px) and the start of the "Draft. Oscar has not seen this site yet" note; at 1366 (bar 828 to 900 px) the draft note (797 to 834 px). No focus is hidden (tabbed links scroll clear), but on load those four links cannot be seen or tapped until the page is scrolled. Design 5 still has no "Who is it for?" block.
+
+**Measured set:** all pass (axe 0 in every view; no overflow; no text under 16 px; Esc; no motion; rings on every stop; no hidden focus on 9 pages at 390 and 6 at 1366; test 6 seven of seven; chooser-check 0 fails; weight 16.7 to 18.8 KB). First screens at 390 unchanged in share (85, 58, 89, 64, 64%); chrome 93 px.
+
+**Third persona run:**
+
+| Design | Yes | Look | Exciting | Look 4 or more | Would show a friend |
+|---|---|---|---|---|---|
+| 1 Court | 3/5 | 4.0 | 3.4 | 5 (4, 4, 4, 4, 4) | 3/5 |
+| 2 Scoreboard | 2/5 | 2.8 | 2.4 | 0 | 1/5 |
+| 3 Poster | 3/5 | 3.8 | 3.4 | 4 (4, 4, 4, 4, 3) | 3/5 |
+| 4 Plain page | 2/5 | 3.0 | 2.0 | 1 | 1/5 |
+| 5 Drill cards | 3/5 | 3.4 | 3.2 | 2 | 1/5 |
+
+The one each would show a friend: beginner Drill cards; club player Court; parent Plain page ("the caveats are on the first screen"); low vision Poster ("the biggest type"); sceptic Court ("the most visible evidence"). Why not: 12 noes, 10 content (the sceptic on all five for proof, the parent on all five for ages and levels), 2 design (Scoreboard's monospace; Plain page's photos under "See also"). Drill cards rose from two yeses to three. Persona notes, not measured: Court's hero photo looks soft; Poster has red link text on white.
+
+**Three-run reading:** **Court holds 4 on the persona record** (five of five at look 4 or more in the last two runs). **Poster holds 4** (four, five, then four of five). **Level 5 is still not reached:** both now meet the look bar and the weight bar, but on a phone the personas still see Court, Poster and Plain page opening alike (a full-bleed dark photo, a big name, one button); Poster's own photo has not yet made its layout distinct. The content gap (proof; ages and levels) still causes 10 of the 12 noes.
+
+## Fixes for the next round (to cl-8.padel.oscar, by relay)
+
+1. Design 5: keep the sticky Instagram bar off the first screen's nav links and draft note (start the bar after the first screen, or reserve its height at the foot of the first screen).
+2. Design 5: add the "Who is it for?" block the other four have.
+3. Make the first screens distinct in layout, not only photo: Poster as a poster (type-led composition, the photo inset or cut out), Plain page on its own photo with a document layout, leaving Court as the full-bleed dark hero.
+4. Re-shoot the chooser cards for designs 4 and 5.
+5. Check Court's hero photo sharpness and Poster's red link contrast on white (persona notes).
+6. Content, for Oscar through Dinis: proof, and the ages and levels he coaches.
+
+**The rating: keeps 4, M4,** with Court and Poster both at 4 on two runs or more.
