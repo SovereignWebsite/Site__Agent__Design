@@ -793,7 +793,7 @@
    "phone_px": 2529
   },
   "dima.padel.sport.sovereignweb.site": {
-   "repo": null,
+   "repo": "Site__Sport__Padel__Dima",
    "commit": "3e31aec (v0.1.11)",
    "rating": null,
    "five_designs": true,
@@ -801,7 +801,7 @@
    "agent": "dima.b",
    "owner": "Dima, a padel coach; first name only, with consent through Dinis Cruz (IaC request requests/2026-12-03__dima)",
    "maturity": "M1",
-   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request (found missing during the padel cross-review). M1 checked live on 3e31aec: /start/, /agents/, /llms.txt and /admin/ answer 200 over http; a 1200x630 share card. HTTPS is pending (the certificate does not yet serve). Five designs at /designs/1/ to /designs/5/. Not known: the repo name; no design brief hosted yet.",
+   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request (found missing during the padel cross-review). M1 checked live on 3e31aec: /start/, /agents/, /llms.txt and /admin/ answer 200 over http; a 1200x630 share card. HTTPS is pending (the certificate does not yet serve). Five designs at /designs/1/ to /designs/5/. Brief hosted at briefs/dima.html (from the keeper's docs/brief.md). Not known: no CSP; share card still the seed's; security.b review not done.",
    "blocking": "round 1 not yet run; HTTPS pending; designs 2, 3 and 5 measure 9,640 to 11,443 px on a phone, over 8,000"
   }
  },
