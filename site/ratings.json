@@ -794,16 +794,16 @@
   },
   "dima.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Dima",
-   "commit": "35b1244",
-   "rating": 1,
+   "commit": "2b14c68",
+   "rating": 3,
    "five_designs": true,
-   "rounds": 2,
+   "rounds": 3,
    "agent": "dima.b",
    "owner": "Dima, a padel coach; first name only, with consent through Dinis Cruz (IaC request requests/2026-12-03__dima)",
    "maturity": "M1",
-   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request (found missing during the padel cross-review). M1 checked live on 3e31aec: /start/, /agents/, /llms.txt and /admin/ answer 200 over http; a 1200x630 share card. HTTPS is pending (the certificate does not yet serve). Five designs at /designs/1/ to /designs/5/. Brief hosted at briefs/dima.html (from the keeper's docs/brief.md). Not known: no CSP; share card still the seed's; security.b review not done. Cross-review round 1 (4 Dec, 2b1f6be): rated 1 on every design (axe serious: target size on the header GitHub link); Esc, a focus ring, motion under reduced motion and three designs over 8,000 px also fail. Club Poster all five at look 4+ in one run; Night Session is Dinis's reference for the big-photo design 1. Coach round 2 (4 Dec, 35b1244): stays 1 on one fault, no visible focus ring on the 'Dima hitting viboras' video link on designs 2 to 5; target size fixed and axe 0 on all pages; '/' is Night Session, which passes Dinis's tests 1 and 5 as the reference; the design holds across start and plays pages; the floating picker covers the plays controls; the chooser panel lacks 'All five, side by side'.",
-   "blocking": "the focus ring on the 'Dima hitting viboras' video link (designs 2 to 5); the floating picker covering the plays controls and Court in Motion's canvas; the chooser panel ('All five, side by side', two per row); then big photos on Matchday, Club Poster and Court in Motion",
-   "phone_px": 6279
+   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request (found missing during the padel cross-review). M1 checked live on 3e31aec: /start/, /agents/, /llms.txt and /admin/ answer 200 over http; a 1200x630 share card. HTTPS is pending (the certificate does not yet serve). Five designs at /designs/1/ to /designs/5/. Brief hosted at briefs/dima.html (from the keeper's docs/brief.md). Not known: no CSP; share card still the seed's; security.b review not done. Cross-review round 1 (4 Dec, 2b1f6be): rated 1 on every design (axe serious: target size on the header GitHub link); Esc, a focus ring, motion under reduced motion and three designs over 8,000 px also fail. Club Poster all five at look 4+ in one run; Night Session is Dinis's reference for the big-photo design 1. Coach round 2 (4 Dec, 35b1244): stays 1 on one fault, no visible focus ring on the 'Dima hitting viboras' video link on designs 2 to 5; target size fixed and axe 0 on all pages; '/' is Night Session, which passes Dinis's tests 1 and 5 as the reference; the design holds across start and plays pages; the floating picker covers the plays controls; the chooser panel lacks 'All five, side by side'. Coach round 3 (4 Dec, 2b14c68): rated 3; no breakages; every focus ring visible on 16 pages; axe 0 in all views; sticky picker on phones with the full chooser panel; '/', Night Session and Cover Story pass Dinis's big-photo test; chrome 137 px; maturity stays M1 until the sources (M2) and a persona run telling the five apart (M3) are checked.",
+   "blocking": "none for 3. Next: chrome (fold the 61 px design note), the big photo on Club Poster, Court in Motion and Matchday, text under 16 px; then two persona runs (Club Poster and Night Session the candidates for 4), the sources check for M2",
+   "phone_px": 6529
   }
  },
  "kpi": {
