@@ -58,3 +58,5 @@ version.json read d64db14 at 05:11:46 and at 05:14:24; the Studio embed is serve
 - **Measured checks** on the five designs and /plays/, light and dark, 390 and 1366: axe 0, no overflow, no text under 16 px, Esc closes every menu with focus returned. Phone lengths 6,535 to 7,041 (/plays/ 3,226).
 
 **Keeps 4, M4.** Left for the cl-8 keeper: fix 2, the photo towards most of the first screen on Passport, Scouting Report, The Draw and The Ticket; and a public contact route, which only Richard (through Dinis) can give.
+
+**Studio 0b0603c (addendum):** the re-check's embed frames straddled the hub's deploy, so Passport and Tactics Board were re-shot at 390 with the hub on **0b0603c** (built 05:13:03): nothing above the court on either (the canvas at 0 px, "Play" under it at 191 and 205 px). The hub's own embeds keep their toolbar row (Scoreboard, Arcade: 48 px, court from 50 px; /learn/, studio theme: 40 px, court from 42 px). The row is dropped only where a site moves Play below the court.
