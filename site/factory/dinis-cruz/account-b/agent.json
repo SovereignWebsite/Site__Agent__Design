@@ -68,6 +68,6 @@
   "scheduled_wakes": "none (the 20 Nov hourly design loop is disabled)"
  },
  "session": "https://claude.ai/code/session_01Kw9UwDmfLmMC1vktxw9rF1",
- "heartbeat": "2026-12-04T04:45Z",
- "title": "🟢 ⏳ 🛠️ design.b@SovereignWebsite.dinis: coach round 2 complete (4 sites); round 3 capturing (Oscar, Richard)"
+ "heartbeat": "2026-12-04T05:15Z",
+ "title": "🟢 💤 🛠️ design.b@SovereignWebsite.dinis: coach rounds done (Richard 4, Oscar 4, Dima 3, hub 4); hub round 3 waits for cl-8"
 }

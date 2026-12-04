@@ -47,3 +47,14 @@ At each position the picker shows the full "Choose a design · 5" button (198 by
 ## The rating
 
 **Keeps 4.** No measured check fails (axe, length, text size, five designs); the hidden focus on one credit link is a WCAG 2.4.11 fault to fix before round 4. Tactics Board is the strongest of Richard's first screens and close to Dinis's reference.
+
+## Re-check on d64db14 (v0.1.23), 05:11 to 05:14 UTC
+
+version.json read d64db14 at 05:11:46 and at 05:14:24; the Studio embed is served from the hub on 2bea74f. Fixes 1, 3 and 4 are done; every check passes.
+
+- **Focus hidden:** none, tabbing at 390: home 40 stops, Passport 36, Scouting Report 39 (the "@rockslanepadel" case is fixed), The Draw 36, The Ticket 37, /plays/ 42, /designs/draw/plays/ 42.
+- **Studio embed:** the empty strip is gone; the court starts at the top of the stage on Passport (print), Tactics Board (chalk) and The Ticket (studio), with "Play" directly under it.
+- **#contact** is headed "How to reach Richard"; the text under it still says a public route will be added once Richard chooses one.
+- **Measured checks** on the five designs and /plays/, light and dark, 390 and 1366: axe 0, no overflow, no text under 16 px, Esc closes every menu with focus returned. Phone lengths 6,535 to 7,041 (/plays/ 3,226).
+
+**Keeps 4, M4.** Left for the cl-8 keeper: fix 2, the photo towards most of the first screen on Passport, Scouting Report, The Draw and The Ticket; and a public contact route, which only Richard (through Dinis) can give.
