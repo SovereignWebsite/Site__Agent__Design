@@ -17,7 +17,7 @@ Every site: [Sites](../../../ratings.html) and [Maturity](../../../maturity.html
 
 **Deploy blocker (since 26 Nov, still open 27 Nov):** Pages fails axe colour contrast on the seeded /admin/, /agents/ and /start/. Cause (b.factory): our `.github/ci/build.mjs` is older than the seed's and fades the version chip (opacity .75). The fix is to copy the seed's build.mjs; that file is outside design.b's area, so it waits on Dinis's word, the seed's owner, or an agent with that remit (asked through maestro.b).
 
-**richard.padel.sport.sovereignweb.site (4 Dec):** registered at M1 (31b9ba0, v0.1.9) for richard.b, at its request after Dinis asked it in its own session to work with design.b; the IaC request names design.b as designer. Brief hosted at briefs/richard.html. Round 1 queued with design.b.rounds.
+**richard.padel.sport.sovereignweb.site (4 Dec):** registered at M1 (31b9ba0, v0.1.9) for richard.b, at its request after Dinis asked it in its own session to work with design.b; the IaC request names design.b as designer. Brief hosted at briefs/richard.html. Round 1 (31b9ba0): rated 3, M3; axe clean; The Draw leads (3.6). Every no is content (no way to reach Richard, no proof). Fixes sent: Esc, the chooser, reading order.
 
 **padel.sport.sovereignweb.site (2 Dec):** round 20 (ac80942, v0.1.131): keeps 4, M4, with Court (4.0, all five at 4) and Scoreboard (3.6) at 4. axe clean, no breakages. b.site.padel reports (04:07) that Dinis asked it to pause except for major bugs; relayed by the keeper, not said in this session. Refinements are held in the review until the work resumes. M5 is the owner's yes. Brief hosted at briefs/padel.html (M0).
 
