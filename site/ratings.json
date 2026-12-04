@@ -781,16 +781,16 @@
   },
   "richard.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Richard",
-   "commit": "62c36cc",
-   "rating": 3,
+   "commit": "20bbd09",
+   "rating": 4,
    "five_designs": true,
-   "rounds": 2,
+   "rounds": 3,
    "agent": "richard.b",
    "owner": "Richard, a padel coach; first name and role only, with consent through Dinis Cruz (IaC request requests/2026-12-03__richard)",
-   "maturity": "M3",
-   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request. M1 checked live on 31b9ba0: the address, /start/, /agents/, /llms.txt and /admin/ answer 200, the version is v0.1.9, and a 1200x630 share card (assets/share/design-board.jpg). Five designs in five languages (en-GB, es-ES, ca, es-AR, es-MX). Brief hosted at briefs/richard.html. Not known: no design_brief in the IaC request; no CSP; light and dark not designed; nothing about Richard beyond first name and role (consent pending through Dinis); no photos yet. Round 1 (4 Dec, 31b9ba0): rated 3, M3: axe clean in 24 views, all under 8,000 px, five ideas told apart, The Draw leads on look (3.6). Fixes before round 2: Esc on the menu, the chooser (button, current marked, side by side, two per row), reading order on two designs. Round 2 (4 Dec, 62c36cc): stays 3; round 1's faults fixed (Esc, reading order, chooser, all text 16 px); The Draw at the 4 bar once (4.0, four of five at 4, three would show a friend); every persona no, for content.",
-   "blocking": "for 4: The Draw at the bar again in round 3, with no breakage open. Fixes: Play/Pause over B1 on top-down courts (b.padel.studio); chooser card numbers. Content for a yes: a way to get in touch and proof (Richard, through Dinis)",
-   "phone_px": 3443
+   "maturity": "M4",
+   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request. M1 checked live on 31b9ba0: the address, /start/, /agents/, /llms.txt and /admin/ answer 200, the version is v0.1.9, and a 1200x630 share card (assets/share/design-board.jpg). Five designs in five languages (en-GB, es-ES, ca, es-AR, es-MX). Brief hosted at briefs/richard.html. Not known: no design_brief in the IaC request; no CSP; light and dark not designed; nothing about Richard beyond first name and role (consent pending through Dinis); no photos yet. Round 1 (4 Dec, 31b9ba0): rated 3, M3: axe clean in 24 views, all under 8,000 px, five ideas told apart, The Draw leads on look (3.6). Fixes before round 2: Esc on the menu, the chooser (button, current marked, side by side, two per row), reading order on two designs. Round 2 (4 Dec, 62c36cc): stays 3; round 1's faults fixed (Esc, reading order, chooser, all text 16 px); The Draw at the 4 bar once (4.0, four of five at 4, three would show a friend); every persona no, for content. Round 3 (4 Dec, 20bbd09): rated 4, M4, on The Draw (four of five at look 4 or more in rounds 2 and 3, three would show a friend in both), no breakage open, axe clean, under 8,000 px; Scouting Report and Passport at the bar once. No photos yet (consent through Dinis). M5 is Richard's recorded yes.",
+   "blocking": "none for 4. Next: The Draw's arrows and repeated labels; Tactics Board's legibility; Scouting Report's 'for someone else'; The Ticket's booking promise. Content for a real yes: a contact route, proof and photos (Richard, through Dinis); M5 is Richard's yes",
+   "phone_px": 2852
   }
  },
  "kpi": {
