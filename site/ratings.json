@@ -755,15 +755,15 @@
   },
   "oscar.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Oscar",
-   "commit": "4476d82",
+   "commit": "22cd58a",
    "rating": 4,
    "five_designs": true,
-   "rounds": 7,
+   "rounds": 8,
    "agent": "b.site.oscar",
    "owner": "Oscar, a padel coach and personal trainer; first name and public Instagram only, with consent through Dinis Cruz",
    "maturity": "M4",
-   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (70d79bd), round 2 (9529a89). Round 3 (1 Dec, 1c5abc5): rated 4, M4: Court had four of five at look 4 or more in rounds 2 and 3, axe clean in 20 views, CSP live, under 8,000 px, chooser passes, five designs told apart. Round 4 (2244b03): keeps 4; hand checks pass (keyboard path, 200 per cent zoom, reading order) but Esc does not close the two menus. Round 5 (e301b1a): keeps 4 on the line (Court look 3.4); hand checks pass in full, Esc included; Poster at the 4 bar once. Round 6 (6e85095): WCAG 2.2.2 found (endless animation on four designs). Round 7 (4476d82): motion removed, fixed; keeps 4, Court's look 3.8; ten of twelve why-nots are content. M5 is Oscar's recorded yes, through Dinis. Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html",
-   "blocking": "none for 4. Next: content from Oscar (who he coaches, levels, juniors, proof, one real line per offer), which is ten of the twelve why-nots; Court's court strip to read as a court; M5 is Oscar's yes; the IaC request's design_brief",
+   "maturity_note": "registered 1 Dec 2026; M3 at baseline round 1 (70d79bd), round 2 (9529a89). Round 3 (1 Dec, 1c5abc5): rated 4, M4: Court had four of five at look 4 or more in rounds 2 and 3, axe clean in 20 views, CSP live, under 8,000 px, chooser passes, five designs told apart. Round 4 (2244b03): keeps 4; hand checks pass (keyboard path, 200 per cent zoom, reading order) but Esc does not close the two menus. Round 5 (e301b1a): keeps 4 on the line (Court look 3.4); hand checks pass in full, Esc included; Poster at the 4 bar once. Round 6 (6e85095): WCAG 2.2.2 found (endless animation on four designs). Round 7 (4476d82): motion removed, fixed; keeps 4, Court's look 3.8; ten of twelve why-nots are content. M5 is Oscar's recorded yes, through Dinis. Not known: no design_brief in the IaC request (M0); brief hosted at briefs/oscar.html Cross-review round 1 (4 Dec, 22cd58a): keeps 4 with a fix due: design 1 four of five at look 4+, but Esc does not close the new '5 designs' badge menu, and the badge covers the Instagram button on design 1.",
+   "blocking": "Esc on the '5 designs' badge menu (fix before round 2); the badge covering the Instagram button; stale chooser cards for designs 1 and 3; then Dinis's tests (big photo first, design kept across pages)",
    "phone_px": 4688
   },
   "cyber-essentials.standards.sovereignweb.site": {
@@ -781,28 +781,29 @@
   },
   "richard.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Richard",
-   "commit": "c1d283a",
+   "commit": "9973be4",
    "rating": 4,
    "five_designs": true,
-   "rounds": 4,
+   "rounds": 5,
    "agent": "richard.b",
    "owner": "Richard, a padel coach; first name and role only, with consent through Dinis Cruz (IaC request requests/2026-12-03__richard)",
    "maturity": "M4",
-   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request. M1 checked live on 31b9ba0: the address, /start/, /agents/, /llms.txt and /admin/ answer 200, the version is v0.1.9, and a 1200x630 share card (assets/share/design-board.jpg). Five designs in five languages (en-GB, es-ES, ca, es-AR, es-MX). Brief hosted at briefs/richard.html. Not known: no design_brief in the IaC request; no CSP; light and dark not designed; nothing about Richard beyond first name and role (consent pending through Dinis); no photos yet. Round 1 (4 Dec, 31b9ba0): rated 3, M3: axe clean in 24 views, all under 8,000 px, five ideas told apart, The Draw leads on look (3.6). Fixes before round 2: Esc on the menu, the chooser (button, current marked, side by side, two per row), reading order on two designs. Round 2 (4 Dec, 62c36cc): stays 3; round 1's faults fixed (Esc, reading order, chooser, all text 16 px); The Draw at the 4 bar once (4.0, four of five at 4, three would show a friend); every persona no, for content. Round 3 (4 Dec, 20bbd09): rated 4, M4, on The Draw (four of five at look 4 or more in rounds 2 and 3, three would show a friend in both), no breakage open, axe clean, under 8,000 px; Scouting Report and Passport at the bar once. No photos yet (consent through Dinis). M5 is Richard's recorded yes. Round 4 (4 Dec, c1d283a): keeps 4; The Draw all five at 4 (4.2); Scouting Report and Passport reach 4 (rounds 3 and 4); no breakage.",
+   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request. M1 checked live on 31b9ba0: the address, /start/, /agents/, /llms.txt and /admin/ answer 200, the version is v0.1.9, and a 1200x630 share card (assets/share/design-board.jpg). Five designs in five languages (en-GB, es-ES, ca, es-AR, es-MX). Brief hosted at briefs/richard.html. Not known: no design_brief in the IaC request; no CSP; light and dark not designed; nothing about Richard beyond first name and role (consent pending through Dinis); no photos yet. Round 1 (4 Dec, 31b9ba0): rated 3, M3: axe clean in 24 views, all under 8,000 px, five ideas told apart, The Draw leads on look (3.6). Fixes before round 2: Esc on the menu, the chooser (button, current marked, side by side, two per row), reading order on two designs. Round 2 (4 Dec, 62c36cc): stays 3; round 1's faults fixed (Esc, reading order, chooser, all text 16 px); The Draw at the 4 bar once (4.0, four of five at 4, three would show a friend); every persona no, for content. Round 3 (4 Dec, 20bbd09): rated 4, M4, on The Draw (four of five at look 4 or more in rounds 2 and 3, three would show a friend in both), no breakage open, axe clean, under 8,000 px; Scouting Report and Passport at the bar once. No photos yet (consent through Dinis). M5 is Richard's recorded yes. Round 4 (4 Dec, c1d283a): keeps 4; The Draw all five at 4 (4.2); Scouting Report and Passport reach 4 (rounds 3 and 4); no breakage. Cross-review round 1 (4 Dec, 9973be4): keeps 4, The Draw four of five at 4; every check clean; the picker scrolls away (Dinis's test 4).",
    "blocking": "none for 4. Next: Scouting Report's 'two questions' wording; Tactics Board and Passport for low vision; The Ticket's 'Plays' button. The photo-led rebuild waits on the full name and richardbrooks.es material in the IaC request (the photo is covered by b.maestro's public-media rule); M5 is Richard's yes",
    "phone_px": 2529
   },
   "dima.padel.sport.sovereignweb.site": {
    "repo": "Site__Sport__Padel__Dima",
-   "commit": "3e31aec (v0.1.11)",
-   "rating": null,
+   "commit": "2b1f6be",
+   "rating": 1,
    "five_designs": true,
-   "rounds": 0,
+   "rounds": 1,
    "agent": "dima.b",
    "owner": "Dima, a padel coach; first name only, with consent through Dinis Cruz (IaC request requests/2026-12-03__dima)",
    "maturity": "M1",
-   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request (found missing during the padel cross-review). M1 checked live on 3e31aec: /start/, /agents/, /llms.txt and /admin/ answer 200 over http; a 1200x630 share card. HTTPS is pending (the certificate does not yet serve). Five designs at /designs/1/ to /designs/5/. Brief hosted at briefs/dima.html (from the keeper's docs/brief.md). Not known: no CSP; share card still the seed's; security.b review not done.",
-   "blocking": "round 1 not yet run; HTTPS pending; designs 2, 3 and 5 measure 9,640 to 11,443 px on a phone, over 8,000"
+   "maturity_note": "registered 4 Dec 2026 by design.b, named the site's designer in the IaC request (found missing during the padel cross-review). M1 checked live on 3e31aec: /start/, /agents/, /llms.txt and /admin/ answer 200 over http; a 1200x630 share card. HTTPS is pending (the certificate does not yet serve). Five designs at /designs/1/ to /designs/5/. Brief hosted at briefs/dima.html (from the keeper's docs/brief.md). Not known: no CSP; share card still the seed's; security.b review not done. Cross-review round 1 (4 Dec, 2b1f6be): rated 1 on every design (axe serious: target size on the header GitHub link); Esc, a focus ring, motion under reduced motion and three designs over 8,000 px also fail. Club Poster all five at look 4+ in one run; Night Session is Dinis's reference for the big-photo design 1.",
+   "blocking": "the GitHub link's target size (all five); Esc on both menus; focus ring; reduced motion on designs 1 and 5; designs 2, 3, 5 over 8,000 px; chooser label; then Night Session as design 1 (Dinis's test 5)",
+   "phone_px": 11549
   }
  },
  "kpi": {
