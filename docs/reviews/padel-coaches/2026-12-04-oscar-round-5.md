@@ -129,3 +129,13 @@ The one each would show a friend: beginner Drill cards; club player Court; paren
 6. Content, for Oscar through Dinis: proof, and the ages and levels he coaches.
 
 **The rating: keeps 4, M4,** with Court and Poster both at 4 on two runs or more.
+
+## Re-check on 466526e, 11:34 to 11:37 UTC (no persona run)
+
+version.json read 466526e at 11:34:08 and at 11:36:46 (a pass begun on 60090de, live at 11:31:12, was overtaken and discarded). The phone first screens are unchanged against c79dce4 (pixel difference 0.0 on designs 1 to 4, 2.3 on design 5), so no persona run.
+
+- **Still open:** design 5's sticky bar over its first-screen nav links ("Offers", "Photos and video", "Plays", "Contact") and the draft note at 390, and over the draft note at 1366; design 5 still has no "Who is it for?" block. No focus is hidden.
+- **Layout distinctness, measured:** Poster is now its own (the serve-toss photo, the name at the top, a white button). Court and Plain page still share the beanie portrait with the name in the lower half and one button below; Plain page differs mainly by its serif type, a framed rather than full-bleed photo and a black button. Of the three, Court and Plain page are the pair a phone user may still read as alike.
+- **Measured set:** all pass (axe 0 in every view; no overflow; no text under 16 px; Esc; no motion; rings; no hidden focus on 8 pages at 390 and 6 at 1366; test 6 seven of seven; chooser-check 0 fails, cards 66, 91, 69, 106, 99; weight 16.7 to 18.9 KB; phone lengths 4,551 to 5,739).
+
+**Keeps 4, M4.** Next: design 5's bar and "Who is it for?"; Plain page on its own photo and layout; re-shoot cards 4 and 5.
