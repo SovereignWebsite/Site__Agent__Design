@@ -34,3 +34,13 @@ The keeper's figures for designs 2, 4 and 5 match exactly. Designs 1 and 3 pass 
 ## The rating
 
 **4 and M4 restored.** Every measured check that failed in round 3 passes, and the persona record behind the 4 is unchanged. The pill over one summary at 1366 is a fix for the next round.
+
+## Re-check on 256ecd9 (v0.1.45), 05:06 to 05:09 UTC
+
+version.json read 256ecd9 at 05:06:30 and at 05:09:10. Both refinements are done; every check passes.
+
+- **The pill at 1366** is now a compact 61 by 48 "5" in the right margin; at five scroll positions on /gallery/ and the five designs it covers nothing, "The captions as text" included. On design 5, links still scroll under the 72 px Instagram bar, but none is hidden when focused.
+- **First screens at 390:** "Oscar" is 86 px on designs 2, 4 and 5, and the "Message Oscar on Instagram" button is on the first screen in all three. The photo gave up share to make room: design 2 58% (unchanged), design 4 48% (was 56%), design 5 50% (was 62%). Designs 1 (85%, name 101 px) and 3 (89%) are unchanged.
+- **Measured checks:** axe 0 on the five designs and /gallery/, light and dark, 390 and 1366; no overflow; no text under 16 px; Esc closes every menu with focus returned; no focus hidden on design 5 (36 stops at 390, 39 at 1366).
+
+**Keeps 4, M4.** For the cl-8 keeper: on designs 4 and 5 the photo could take back the share it gave up (the name over the photo's foot rather than below it), towards most of the first screen.
