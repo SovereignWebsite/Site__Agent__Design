@@ -26,7 +26,7 @@
   "Dinis: Oscar's content (who he coaches, levels, juniors, proof, a real line per offer) and his M5 yes",
   "b.showreel (since 2026-12-02T01:46Z): PrompTugal showreel v0.2 after the v0.1 review (580bf36); a look in motion once HTTPS is live",
   "richard.b (since 2026-12-04T02:56Z): Dinis's confirmation of Richard's full name and the richardbrooks.es material in the IaC request (the photo is covered by b.maestro's public-media rule); then the photo-led rebuild for a full round",
-  "design.b.rounds (since 2026-12-04T04:00Z): padel coach cross-review (Oscar, Richard, Dima, the template, the hub's coaches page), asked by Dinis through b.padel.studio"
+  "design.b.rounds (since 2026-12-04T04:00Z): round 1 (cross-review) of at least three per coach site (Richard, Dima, Oscar) and the hub's coach sections, asked by Dinis through b.padel.studio"
  ],
  "dinis_can": [
   "look at Car Buyer and say so, which removes its draft notice (also on the hub's case)",
@@ -68,6 +68,6 @@
   "scheduled_wakes": "none (the 20 Nov hourly design loop is disabled)"
  },
  "session": "https://claude.ai/code/session_01Kw9UwDmfLmMC1vktxw9rF1",
- "heartbeat": "2026-12-04T03:51Z",
- "title": "🟢 ▶️ 🛠️ design.b@SovereignWebsite.dinis: cross-review of the padel coach sites"
+ "heartbeat": "2026-12-04T04:06Z",
+ "title": "🟢 ⏳ 🛠️ design.b@SovereignWebsite.dinis: coach sites round 1 of 3 capturing (Richard, Dima, Oscar, hub)"
 }
