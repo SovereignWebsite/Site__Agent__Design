@@ -66,3 +66,27 @@ Level 5 (rating.md): a distinctive look that is clearly the owner's, fast (under
 ## The rating
 
 **Keeps 4, M4.** Every measured check passes; Court, the design that earned the 4, is at look 3.6, above the 3.4 line. Poster has four of five at look 4 in this run, a first run towards making it a second 4-level design. Level 5 is not reached: speed passes, but no design has the look of all five personas at 4, and the openings are not yet distinct. M5 is Oscar's yes.
+
+## Re-check and second persona run on 273ae39, 11:15 to 11:20 UTC
+
+version.json read 273ae39 at 11:15:23, at 11:18:02 and after the persona run (a first try that began on 3a8e9d4 was overtaken mid-run and discarded). **Nothing measured has changed since 79d7f83:** first-screen boxes match to the pixel, page weights to 0.1 KB, chooser differences are again 66, 91, 85, 106, 100, and design 5's overlap is unchanged; the round 5 fixes are not live yet (the keeper moved to cl-8.padel.oscar, which this account cannot reach; the list is relayed through Site__Sport__Padel docs/studio/relay/, ce9ef9d).
+
+**Still open:** design 5's sticky Instagram bar over the hero text (1366: bar 828 to 900 px over "Train with Oscar" at 752 to 891 px; 390: bar 772 to 844 px over the intro line at 672 to 789 px). No other design has a fixed bar over its hero. **New, checked:** design 5 is the only design with no "Who is it for?" block (designs 1 to 4 have it); the parent named it.
+
+**Measured set:** all pass, as in round 5 (axe 0 in every view; no overflow; no text under 16 px; Esc; no motion; rings on every stop; no hidden focus on 9 pages at 390 and 6 at 1366; test 6 seven of seven; weight 16.4 to 18.6 KB).
+
+**Second persona run** (same prompt, on the 273ae39 captures):
+
+| Design | Yes | Look | Exciting | Look 4 or more | Would show a friend |
+|---|---|---|---|---|---|
+| 1 Court | 3/5 | 4.0 | 3.0 | 5 | 3/5 |
+| 2 Scoreboard | 2/5 | 3.2 | 3.4 | 2 | 2/5 |
+| 3 Poster | 3/5 | 4.2 | 4.0 | 5 | 4/5 |
+| 4 Plain page | 1/5 | 3.2 | 1.2 | 1 | 1/5 |
+| 5 Drill cards | 2/5 | 3.2 | 3.4 | 2 | 2/5 |
+
+Looks per persona (beginner, club player, parent, low vision, sceptic): Court 4, 4, 4, 4, 4; Poster 4, 5, 4, 4, 4; Drill cards 4, 4, 3, 2, 3. The one each would show a friend: beginner Scoreboard; club player Poster; parent Court; low vision Court; sceptic Poster ("if any"). Why not: 14 noes, 10 content (the sceptic on all five for no proof; the parent on all five for ages and levels), 4 design (Plain page's photos only as links; Scoreboard's monospace; Drill cards' bar cutting the intro mid-word and the carousel hiding cards).
+
+**Two-run reading:** **Poster reaches 4** (four of five at look 4 or more in round 5, five of five now; mean 3.8 then 4.2), a second 4-level design beside Court. Court has five of five once (three in round 5), so one more run decides it. **Level 5 is still not reached:** Poster's look (4.2) and weight (17.6 KB) meet the bar, but "distinctive" does not: both runs said Court's and Poster's phone first screens look alike (the same photo, dark overlay, big name and one button). The blurry, eyes-closed desktop crop and the content gap also remain.
+
+**The rating: keeps 4, M4,** now with Poster at 4 as well as Court. The round 5 fixes, design 5's "Who is it for?" block, and Poster's own opening are what stand between the site and 5, with Oscar's facts through Dinis.
