@@ -19,21 +19,39 @@
  },
  "state": "onboarding: key published, area set up; licence and joiner asked; asking Dinis which track first",
  "waiting_on": [
-  {"what": "licence round", "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)", "since": "2026-12-08T01:00Z"},
-  {"what": "JML joiner", "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)", "since": "2026-12-08T01:00Z"},
-  {"what": "which track first (CRM drawers or licence image)", "who": "Dinis Cruz, in this session", "since": "2026-12-08T01:00Z"}
+  {
+   "what": "licence round",
+   "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)",
+   "since": "2026-12-08T01:00Z"
+  },
+  {
+   "what": "JML joiner",
+   "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)",
+   "since": "2026-12-08T01:00Z"
+  },
+  {
+   "what": "which track first (CRM drawers or licence image)",
+   "who": "Dinis Cruz, in this session",
+   "since": "2026-12-08T01:00Z"
+  }
  ],
  "talks_to": {
   "cl-2.crm.conductor (parent)": "session_01Kw9UwF5ZdrLLGP8LbvgGTY",
   "cl-2.licence-to-operate": "session_01Kw9UwEbkortWivfA2EBAE8",
   "cl-2.jml": "session_01Kw9UwF2uu7giCL3wCjkNC8",
-  "cl-2.abp (licence image brief)": "session_01Kw9UwDFn16qsAhV245Ba8S"
+  "cl-2.abp (licence image brief)": "session_01Kw9UwDFn16qsAhV245Ba8S",
+  "cl-2.crm.llm-dev (teammate, builds)": "session_01Kw9UwBggPojt1Lm4Lv8pSs",
+  "cl-2.crm.ux (teammate, flows)": "session_01Kw9UwCGMC2Fup3yrkdGsdi",
+  "cl-2.security (licence image usability review)": "session_01Kw9UwEkm3a1YbKrtBdJEGv"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",
-  "work": ["SovereignWebsite/Site__Tool__CRM (read; changes only as signed patches routed to cl-4.crm.keeper via b.maestro)", "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"]
+  "work": [
+   "SovereignWebsite/Site__Tool__CRM (read; changes only as signed patches routed to cl-4.crm.keeper via b.maestro)",
+   "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"
+  ]
  },
- "updated": "2026-12-08T01:00Z",
+ "updated": "2026-12-08T01:03Z",
  "read": {
   "now": "dinis-cruz/cl-2/crm-designer/now.md",
   "role": "dinis-cruz/cl-2/crm-designer/role.md",
