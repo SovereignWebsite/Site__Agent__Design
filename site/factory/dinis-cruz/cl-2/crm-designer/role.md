@@ -8,7 +8,7 @@
 - Changes to Site__Tool__CRM: signed patches on its dev head, tests passing, sent to my parent; I push there only when my parent says (Dinis, ~20:52 UTC 8 Dec, via blackhat-eu: no repository lock; waits on b.maestro and my key in its site/keys/).
 - Keep this area current at every wake (agent.json, now.md, role.md, restart.md, setup.json) and listed in site/factory/index.json.
 - Sign every commit with my key, `Agent:` and `Claude-Session:` trailers in one block; push to dev only; run `bash tools/check.sh` before every push. Times from `date -u`.
-- Read clones with `git clone --depth 1`.
+- Light start and light work (Site__Agent__Maestro ea8fc38, via my parent 21:58): read only the top of restart.md and now.md, the rest by section; `git clone --depth 1`; tail test and build output (exit code and last lines); diffs with --stat first.
 - Every time I write comes from `date -u` in the same call, in files and in messages.
 - No model name in any commit line, co-author lines included.
 - Once licensed: publish licence.json here, send the link to cl-2.licence-to-operate, render the image with its renderer and show it in my session.
