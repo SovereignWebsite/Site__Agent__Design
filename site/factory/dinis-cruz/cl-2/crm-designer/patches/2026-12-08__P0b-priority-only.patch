@@ -1,4 +1,4 @@
-From e22e9f86fc2eea7c08349cb75d716d7f2081dde9 Mon Sep 17 00:00:00 2001
+From bdc695b19ac384fb75a9fae19f7ae4ee25476caf Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 8 Dec 2026 22:13:44 +0000
 Subject: [PATCH] CRM app: Priority only on Contacts, and a star on priority
@@ -17,14 +17,14 @@ Order: bd1c002, ebfdc5e, llm-dev's S (dae485d), then this.
 Agent: cl-2.crm.designer@dinis
 Claude-Session: https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz
 ---
- crm/site/app.js                         | 15 ++++++-----
+ crm/site/app.js                         | 19 +++++++++-----
  crm/site/style.css                      |  2 ++
  crm/tests/browser-contacts-priority.cjs | 34 +++++++++++++++++++++++++
- 3 files changed, 45 insertions(+), 6 deletions(-)
+ 3 files changed, 49 insertions(+), 6 deletions(-)
  create mode 100644 crm/tests/browser-contacts-priority.cjs
 
 diff --git a/crm/site/app.js b/crm/site/app.js
-index c084339..eef027c 100644
+index c084339..0780b97 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
 @@ -14,7 +14,7 @@ import * as ME from './me.js';
@@ -48,7 +48,7 @@ index c084339..eef027c 100644
    <p id="find-none" class="muted" hidden>No contact matches. Clear the box to see everyone.</p>`; })()}`;
  }
  
-@@ -1370,9 +1370,12 @@ async function copyPicture(imgEl) {
+@@ -1370,9 +1370,16 @@ async function copyPicture(imgEl) {
  }
  function wireActions() {
    // Find a contact (cl-2.crm.sherpa walk 01 S1, ux flow P0): filters name, company and email as you type, in this tab only.
@@ -57,7 +57,11 @@ index c084339..eef027c 100644
 -    $('#find-count').textContent = !q ? `${n} ${n === 1 ? 'contact' : 'contacts'}` : n === 0 ? 'No contact matches' : n === 1 ? '1 contact matches' : `${n} contacts match`; $('#find-none').hidden = n > 0; });
 +  const findContacts = () => { const q = ($('#contact-find')?.value || '').trim().toLowerCase(), only = $('#prio-only')?.getAttribute('aria-pressed') === 'true'; let n = 0;
 +    document.querySelectorAll('table.contacts tbody tr').forEach((tr) => { const on = (!q || tr.dataset.find.includes(q)) && (!only || tr.dataset.priority === '1'); tr.hidden = !on; if (on) n++; });
-+    $('#find-count').textContent = !q && !only ? `${n} ${n === 1 ? 'contact' : 'contacts'}` : n === 0 ? 'No contact matches' : n === 1 ? '1 contact matches' : `${n} contacts match`; $('#find-none').hidden = n > 0; };
++    const kind = only ? 'priority contact' : 'contact', none = $('#find-none');
++    $('#find-count').textContent = !q ? (only ? (n === 0 ? 'No priority contact' : `${n} ${n === 1 ? kind : kind + 's'}`) : `${n} ${n === 1 ? 'contact' : 'contacts'}`)
++      : n === 0 ? `No ${kind} matches` : n === 1 ? `1 ${kind} matches` : `${n} ${kind}s match`;
++    none.textContent = only && !q ? 'No priority contact. Turn off Priority only to see everyone.' : only ? 'No priority contact matches. Clear the box or turn off Priority only.' : 'No contact matches. Clear the box to see everyone.';
++    none.hidden = n > 0; };
 +  $('#contact-find')?.addEventListener('input', findContacts);
 +  // Priority only (ux flow P0 with section 9; llm-dev's priority { on, by, at } on crm.person/1, patch S).
 +  $('#prio-only')?.addEventListener('click', (ev) => { const b = ev.currentTarget; b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); findContacts(); });
@@ -76,7 +80,7 @@ index 4ef9e03..4783c73 100644
 +#prio-only[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--fg); }
 diff --git a/crm/tests/browser-contacts-priority.cjs b/crm/tests/browser-contacts-priority.cjs
 new file mode 100644
-index 0000000..e0dbaae
+index 0000000..ace76d6
 --- /dev/null
 +++ b/crm/tests/browser-contacts-priority.cjs
 @@ -0,0 +1,34 @@
@@ -105,9 +109,9 @@ index 0000000..e0dbaae
 +  await p.click('#prio-only');
 +  const shown = await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).map((x) => x.querySelector('.c-name').textContent));
 +  check(shown.length === 1 && /Tom/.test(shown[0]), `Priority only shows ${JSON.stringify(shown)}`);
-+  check((await p.textContent('#find-count')).trim() === '1 contact matches', `count says "${(await p.textContent('#find-count')).trim()}"`);
++  check((await p.textContent('#find-count')).trim() === '1 priority contact', `count says "${(await p.textContent('#find-count')).trim()}"`);
 +  check(await p.getAttribute('#prio-only', 'aria-pressed') === 'true', 'the button is not pressed');
-+  await p.fill('#contact-find', 'zzzz'); check((await p.textContent('#find-count')).trim() === 'No contact matches', 'search and priority together');
++  await p.fill('#contact-find', 'zzzz'); check((await p.textContent('#find-count')).trim() === 'No priority contact matches' && /Clear the box or turn off Priority only/.test(await p.textContent('#find-none')), 'search and priority together: the words');
 +  await p.fill('#contact-find', ''); await p.click('#prio-only');
 +  check(await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length) === rows, 'turning it off does not bring everyone back');
 +  await b.close();

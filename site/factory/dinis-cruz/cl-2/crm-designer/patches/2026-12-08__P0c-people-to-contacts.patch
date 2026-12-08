@@ -1,4 +1,4 @@
-From 7787e617690fba145a3363465b185210f2d5f976 Mon Sep 17 00:00:00 2001
+From a4d3f43c231e1d178ffd0406f2fe98ddefa36d8c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 8 Dec 2026 22:24:56 +0000
 Subject: [PATCH] CRM app: People goes straight to Contacts when it holds only
@@ -21,7 +21,7 @@ Claude-Session: https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz
  2 files changed, 9 insertions(+), 8 deletions(-)
 
 diff --git a/crm/site/app.js b/crm/site/app.js
-index eef027c..081e0ad 100644
+index 0780b97..4c09c7a 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
 @@ -508,6 +508,9 @@ async function forYouNote() {
@@ -34,7 +34,7 @@ index eef027c..081e0ad 100644
  function peoplePage() {
    const g = peopleByType(V), last = (p) => p.last ? `${esc(String(p.last.at).slice(0, 10))}: ${esc(p.last.summary.slice(0, 60))}${p.last.simulated ? ' <span class="badge">simulated</span>' : ''}` : '<span class="muted small">none</span>';
    const table = (rows, sim) => rows.length ? `<div class="scroll"><table class="grid people"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Twin inbox</th><th>Last action</th><th></th></tr></thead><tbody>
-@@ -1927,7 +1930,7 @@ function dashboardPanel() {
+@@ -1931,7 +1934,7 @@ function dashboardPanel() {
      ${tile(s.followUps, 'waiting on a reply', '#/board?waiting=1')}
      ${tile(s.drafts, 'drafts to review', '#/board?draft=draft')}
      ${tile(s.mine, me() ? 'yours' : 'yours (set your name)', me() ? '#/board?owner=' + encodeURIComponent(me()) : '#/board')}
@@ -43,7 +43,7 @@ index eef027c..081e0ad 100644
      ${tile(s.actionsWeek, 'actions this week', '#/board')}
    </ul>
    <div class="dash-cols">
-@@ -2048,6 +2051,7 @@ async function route() {
+@@ -2052,6 +2055,7 @@ async function route() {
    const [path0, query] = (location.hash.slice(1) || '/today').split('?');
    const [path, part] = path0.split('#');
    const [, page, id] = path.split('/');
