@@ -1,0 +1,329 @@
+From 41dd6c5dec49dacaa6a3bd7e5f7550628387dd64 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 02:44:36 +0000
+Subject: [PATCH] crm/site: What's new and the version at the top (R10, R11)
+
+Dinis Cruz, ~02:11 UTC 8 Dec 2026 (relayed verbatim by cl-2.crm.conductor): "another section called
+what's new ... like mini articles with every major release ... that version should be quite high up at
+the top ... and should come to a page that should explain what's the latest version".
+
+- The version chip, right after the mark: the newest release's name (2026.12.08), a dot until its page
+  has been opened in this browser (one localStorage key), the build commit in its title; it opens
+  #/whats-new/<release>.
+- #/whats-new: every release, newest first; #/whats-new/<release>: its article, one section per change,
+  naming who made it. crm/site/whatsnew.mjs (pure, escaped), crm/site/releases.json (data).
+- A release is each batch cl-4.crm.keeper merges to the live site: the team's default until Dinis says
+  otherwise. Whoever merges writes its entry, only from its commits, and fills in "to". The first entry
+  is this batch (patches A to G).
+- The bar stays one row from 641 px with the owner's eight pages (cl-2.crm.ux measured a wrap below
+  800 px): 641 to 999 px the current page's name becomes a tip and the name button leaves the bar (the
+  name is asked whenever it is needed); 641 to 799 px the chip drops the year and the vault button
+  shortens; under 700 px the icon links tighten. Swept 641 to 1500 px in steps of 20: one 65 px row.
+
+Applies after A, B, C (cl-2.crm.llm-dev), D (cl-2.crm.ux), E (icon nav, cl-2.crm.designer) and
+F (cl-2.crm.ux density) on df1c97d. Tests: node --test crm/tests/*.test.mjs 369 pass (4 new in
+whatsnew.test.mjs); browser ux, feedback, design-fixes, demo-member, ask, hot, coldwalk, firstvisit,
+actions, outbox, decision, drafts, invite, foryou-index, app-path pass.
+
+Agent: cl-2.crm.designer@dinis
+Claude-Session: https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ crm/site/app.js             | 27 ++++++++++++++++--
+ crm/site/firstvisit.mjs     |  2 +-
+ crm/site/index.html         |  1 +
+ crm/site/releases.json      | 23 ++++++++++++++++
+ crm/site/style.css          | 35 +++++++++++++++++++++++
+ crm/site/whatsnew.mjs       | 55 +++++++++++++++++++++++++++++++++++++
+ crm/tests/whatsnew.test.mjs | 55 +++++++++++++++++++++++++++++++++++++
+ 7 files changed, 194 insertions(+), 4 deletions(-)
+ create mode 100644 crm/site/releases.json
+ create mode 100644 crm/site/whatsnew.mjs
+ create mode 100644 crm/tests/whatsnew.test.mjs
+
+diff --git a/crm/site/app.js b/crm/site/app.js
+index 278af9d..3d51cc4 100644
+--- a/crm/site/app.js
++++ b/crm/site/app.js
+@@ -29,6 +29,7 @@ import * as NT from './notify.mjs';
+ import * as TK from './token.mjs'; // the access token: asked once, then kept sealed to this browser (Dinis, 8 Dec)
+ import * as CRUD from './crud.mjs'; // create, edit, delete (a tombstone) and restore on task and initiative pages (slice 2)
+ import qrcode from './vendor/qrcode-generator/2.0.4/qrcode.mjs'; // a shared vault's picture at level L when M is too small (create.mjs) // make a vault, then share it: #/create (org-task0081)
++import * as WN from './whatsnew.mjs'; // What's new and the version chip (R10, R11; cl-2.crm.designer)
+ import * as FU from './followup.mjs'; // the lead follow-up screens: comments, initiatives, taking a task, Tagged you (org-task0025)
+ 
+ const $ = (s) => document.querySelector(s);
+@@ -2060,7 +2061,7 @@ async function agentView(page, query, kind) {
+ const agentViewLinks = (page) => ((VIEW_PAGES.includes(page) || AGENT_ONLY(page)) && !NO_HUMAN_PAGE.includes(page) ? `<p class="agent-view-links muted small">For agents: this page as <a href="#/${page}?view=agent">JSON</a> or <a href="#/${page}?view=md">Markdown</a>.</p>` : '');
+ 
+ // The pages a route can name; anything else is "That page is not here", never a silent Lead board.
+-const KNOWN_PAGES = ['', 'today', 'open', 'welcome', 'decisions', 'company', 'decision', 'task', 'create', 'initiatives', 'initiative', 'draft', 'threads', 'import', 'me', 'follow-ups', 'contacts', 'people', 'hot', 'outbox', 'for', 'board'];
++const KNOWN_PAGES = ['', 'whats-new', 'today', 'open', 'welcome', 'decisions', 'company', 'decision', 'task', 'create', 'initiatives', 'initiative', 'draft', 'threads', 'import', 'me', 'follow-ups', 'contacts', 'people', 'hot', 'outbox', 'for', 'board'];
+ const knownPage = (page) => KNOWN_PAGES.includes(page || '') || AV.AGENT_PAGES.includes(page) || NO_HUMAN_PAGE.includes(page);
+ const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 39) + '…' : path;
+   return `<h1>That page is not here</h1>
+@@ -2069,12 +2070,32 @@ const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 3
+ // Each move to another page starts at its top, with the focus on its heading (for a screen reader); a redraw of the same
+ // page (after Write it, a filter) keeps where you were.
+ let LAST_PATH = null;
++// What's new (R10) and the version chip (R11): releases.json and version.json, read once; the chip is drawn on every route.
++let WN_LIST = null, WN_COMMIT = '';
++async function wnLoad() {
++  if (WN_LIST) return WN_LIST;
++  const [r, v] = await Promise.all([fetch('releases.json', { cache: 'no-store' }).then((x) => x.json()).catch(() => null), fetch('/version.json', { cache: 'no-store' }).then((x) => x.json()).catch(() => null)]);
++  WN_COMMIT = /^[A-Za-z0-9._-]{1,32}$/.test(v?.commit || '') ? v.commit : '';
++  return (WN_LIST = WN.releases(r));
++}
++async function drawVersionChip() {
++  const a = $('#ver'); if (!a) return;
++  const rel = (await wnLoad())[0];
++  if (!rel) { a.hidden = true; return; }
++  a.innerHTML = WN.chipHtml(rel, { esc, fresh: WN.unseen(localStorage, rel.name) });
++  a.href = `#/whats-new/${encodeURIComponent(rel.name)}`; a.title = WN.chipTitle(rel, WN_COMMIT); a.hidden = false;
++}
++async function whatsNewPage(name) {
++  const list = await wnLoad(), current = list[0]?.name || '', want = decodeURIComponent(name || '');
++  if (want && want === current) { WN.markSeen(localStorage, current); drawVersionChip(); }
++  return WN.pageHtml(list, { esc, name: want, current });
++}
+ async function route() {
+   // A second # in the route names a part of the page (#/open#create): the page is what comes before it.
+   const [path0, query] = (location.hash.slice(1) || '/today').split('?');
+   const [path, part] = path0.split('#');
+   const [, page, id] = path.split('/');
+-  noteDemoMember(query); drawDemoBand(); showName(); // the demo as a member, across pages (org-task0085)
++  noteDemoMember(query); drawDemoBand(); showName(); drawVersionChip(); // the demo as a member, across pages (org-task0085)
+   applyUxLook(); // the person's design and theme, unless this browser chose one (org-task0044)
+   const viewKind = new URLSearchParams(query || '').get('view') || (NO_HUMAN_PAGE.includes(page) ? 'md' : null);
+   // The role decides what may appear, menu and route alike (cl-1.crm.design after walk 17): a member's barred page is an
+@@ -2092,7 +2113,7 @@ async function route() {
+   if (page && demoMemberOn()) { const st = dmStore(); if (st && page !== 'me') FV.noteSeen(st, DM_SEEN, 'visited', '#' + path); }
+   else if (page && !(page === 'me' && demoMember(query))) FV.noteSeen(store(), VAULT_ID, 'visited', '#' + path); // for done_when visited (Next for you); never from the demo member's You
+   if (!page || page === 'today' || page === 'welcome') SEEN_VAULT_CREATED = (await ME.vaults().catch(() => [])).some((x) => x.role === 'crm' || x.role === 'personal');
+-  const body = barred ? notHerePage(path) : page === 'open' ? await openPage() : page === 'welcome' ? welcomePage() : page === 'decisions' ? decisionsPage() : page === 'company' ? companyPage(id) : page === 'decision' ? decisionPage(id) : page === 'task' ? taskPage(id) : page === 'create' ? await createPage(query) : page === 'initiatives' ? FU.initiativesPage(V, { canEdit: canEdit(), me: me() }) + CRUD.deletedSection(V) : page === 'initiative' ? initiativePageCrud(id) : page === 'draft' ? draftPage(decodeURIComponent(id || '')) : page === 'today' ? todayPage(query) : page === 'threads' ? threadsPage() : page === 'import' ? importPage() : page === 'me' ? await mePage(query) : page === 'follow-ups' ? followUpsPage() : page === 'contacts' ? contactsPage() : page === 'people' ? peoplePage() : page === 'hot' ? hotPage(query) : page === 'outbox' ? outboxPage() : page === 'for' ? await forYouPage() : knownPage(page) ? board() : notHerePage(path);
++  const body = barred ? notHerePage(path) : page === 'open' ? await openPage() : page === 'welcome' ? welcomePage() : page === 'decisions' ? decisionsPage() : page === 'company' ? companyPage(id) : page === 'decision' ? decisionPage(id) : page === 'task' ? taskPage(id) : page === 'create' ? await createPage(query) : page === 'initiatives' ? FU.initiativesPage(V, { canEdit: canEdit(), me: me() }) + CRUD.deletedSection(V) : page === 'initiative' ? initiativePageCrud(id) : page === 'draft' ? draftPage(decodeURIComponent(id || '')) : page === 'today' ? todayPage(query) : page === 'threads' ? threadsPage() : page === 'import' ? importPage() : page === 'me' ? await mePage(query) : page === 'follow-ups' ? followUpsPage() : page === 'contacts' ? contactsPage() : page === 'people' ? peoplePage() : page === 'hot' ? hotPage(query) : page === 'outbox' ? outboxPage() : page === 'for' ? await forYouPage() : page === 'whats-new' ? await whatsNewPage(id) : knownPage(page) ? board() : notHerePage(path);
+   $('#main').innerHTML = newKeyPanel() + pendingPanel() + body + (knownPage(page) ? agentViewLinks(page || 'today') : '');
+   if (PENDING && !$('#pending')) ($('#main h1') ? $('#main h1').insertAdjacentHTML('afterend', pendingAway()) : $('#main').insertAdjacentHTML('afterbegin', pendingAway()));
+   // Coming back to the change's own page, the Log form holds its draft again, once (cl-4.crm.design, 3 Dec 2026).
+diff --git a/crm/site/firstvisit.mjs b/crm/site/firstvisit.mjs
+index 5cafbc7..6c95294 100644
+--- a/crm/site/firstvisit.mjs
++++ b/crm/site/firstvisit.mjs
+@@ -190,7 +190,7 @@ export function uxLine(ux, profile, { designs = [], themes = [], labels = {} } =
+ }
+ 
+ // Pages at the top of the menu have no trail of where you have been (crm-ux-034).
+-export const TOP_PAGES = new Set(['today', 'decisions', 'board', 'people', 'welcome', 'me', 'hot', 'follow-ups', 'contacts', 'outbox', 'import', 'threads', 'for', 'open']);
++export const TOP_PAGES = new Set(['today', 'whats-new', 'decisions', 'board', 'people', 'welcome', 'me', 'hot', 'follow-ups', 'contacts', 'outbox', 'import', 'threads', 'for', 'open']);
+ export const isTopPage = (page) => TOP_PAGES.has(page || 'today');
+ 
+ // The first open of a vault in this browser goes to #/welcome (crm-ux-030); later opens go to the person's home. A flag
+diff --git a/crm/site/index.html b/crm/site/index.html
+index 5ae0cfd..52b80e2 100644
+--- a/crm/site/index.html
++++ b/crm/site/index.html
+@@ -31,6 +31,7 @@
+ </svg>
+ <header class="bar">
+   <strong>CRM</strong>
++  <a id="ver" class="ver" href="#/whats-new" hidden>What's new</a>
+   <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Menu">Menu</button>
+   <nav class="main-nav">
+     <a href="#/today">Today</a>
+diff --git a/crm/site/releases.json b/crm/site/releases.json
+new file mode 100644
+index 0000000..5301c10
+--- /dev/null
++++ b/crm/site/releases.json
+@@ -0,0 +1,23 @@
++{
++ "about": "What's new (R10): one entry per release, newest first. A release is each batch cl-4.crm.keeper merges to the live site (the team's default until Dinis Cruz says otherwise). Whoever merges it writes its entry, only from its commits, and fills in to: the merged head. No back-filling by guess.",
++ "releases": [
++  {
++   "name": "2026.12.08",
++   "date": "8 Dec 2026",
++   "from": "df1c97d",
++   "to": "",
++   "title": "fewer questions, clearer saves, more room",
++   "summary": "Changes from Dinis Cruz's walk of the CRM on 8 Dec 2026: the access token is kept, every write says whether it went through, every decision takes your own answer, and the bar has room for the pages you use.",
++   "tags": ["Vault", "Writes", "Decisions", "Navigation", "What's new"],
++   "sections": [
++    { "title": "The access token is asked once", "text": "Give the access token once; it is kept in this browser, sealed to the browser's own key, and not asked again on each write.", "by": "cl-2.crm.llm-dev, patch A" },
++    { "title": "Every write says whether it went through", "text": "\"Saved to the vault at HH:MM\", or \"Not saved\" with the reason and \"Nothing was written\", next to the button you pressed. For you says when an answer was sent.", "by": "cl-2.crm.llm-dev, patch B; cl-2.crm.ux" },
++    { "title": "Your requests as data", "text": "The requests you have made of the team are read as data, for the Admin section and for Ask.", "by": "cl-2.crm.llm-dev, patch C" },
++    { "title": "An \"Other\" answer on every decision", "text": "Every decision can be answered in your own words, not only with the options it offers.", "by": "cl-2.crm.ux, patch D" },
++    { "title": "Pages are icons", "text": "The menu is a row of icons; the page you are on keeps its name and the others show theirs on hover and keyboard focus, so the bar fits one row.", "by": "cl-2.crm.designer, patch E" },
++    { "title": "More pages on the bar, smaller decision buttons", "text": "Hot list, Follow-ups, Contacts and Outbox sit on the owner's bar; More keeps Import and Unlinked threads. Decision buttons are smaller, two to a row on wider screens.", "by": "cl-2.crm.ux, patch F" },
++    { "title": "What's new and the version at the top", "text": "The version sits beside the mark at the top, with a dot until you have read what changed; it opens this page.", "by": "cl-2.crm.designer, patch G" }
++   ]
++  }
++ ]
++}
+diff --git a/crm/site/style.css b/crm/site/style.css
+index 4f79f4a..57908d4 100644
+--- a/crm/site/style.css
++++ b/crm/site/style.css
+@@ -755,3 +755,38 @@ svg.i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor;
+   .bar nav > a, .bar .nav-more-btn, .bar .ask-btn, .bar .fb-btn { padding-inline: 6px; }
+   button.mode, #mode { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+ }
++
++/* What's new and the version chip (R10, R11; cl-2.crm.designer, 8 Dec 2026). The chip sits right after the mark: the
++   release's name, a dot until its page has been opened in this browser. Mock-up and plan:
++   design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/whats-new/ */
++.ver { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 2px 10px; border-radius: 999px; background: var(--chip); color: var(--fg); font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
++.ver[hidden] { display: none; }
++.ver:hover { background: var(--accent-soft); color: var(--accent); }
++.ver:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
++.ver-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; }
++.wn-list { list-style: none; padding: 0; margin: 12px 0; border-left: 2px solid var(--line); max-width: 760px; }
++.wn-list > li { position: relative; padding: 0 0 20px 20px; }
++.wn-list > li::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
++.wn-list > li.now::before { background: var(--accent); }
++h2.wn-t { margin: 0; font-size: 17px; } h2.wn-t a { color: var(--fg); text-decoration: none; } h2.wn-t a:hover { text-decoration: underline; }
++.wn-meta { font-size: 13px; color: var(--muted); margin: 2px 0 6px; font-variant-numeric: tabular-nums; }
++.wn-tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 0; padding: 0; list-style: none; }
++.wn-tags li { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--chip); }
++.wn-art { max-width: 680px; } .wn-art h2 { font-size: 17px; margin: 20px 0 4px; } .wn-lede { font-size: 17px; }
++/* 641 to 999 px, with the owner's eight pages (cl-2.crm.ux measured the wrap below 800 px): the current page is shown by
++   its fill and underline alone, its name a tip like the others, and the name button leaves the bar (the name is asked
++   whenever it is needed, and You shows it). 641 to 799 px: the chip drops the year and the vault button shortens (whole
++   name on hover), so the bar stays one row. */
++@media (min-width: 641px) and (max-width: 999px) {
++  .bar nav > a[aria-current="page"] .lbl { position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); padding: 2px 8px; border-radius: 6px;
++    background: var(--fg); color: var(--bg); font-size: 12px; font-weight: 600; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .1s; z-index: 40; }
++  .bar nav > a[aria-current="page"]:is(:hover, :focus-visible) .lbl { opacity: 1; }
++  #me { display: none; }
++}
++@media (min-width: 641px) and (max-width: 799px) {
++  .bar { gap: 2px; }
++  .ver { padding: 2px 8px; }
++  .ver-y { display: none; }
++  button.mode, #mode { max-width: 7.5rem; }
++}
++@media (min-width: 641px) and (max-width: 699px) { .bar nav > a, .bar .nav-more-btn, .bar .ask-btn, .bar .fb-btn { padding-inline: 4px; } }
+diff --git a/crm/site/whatsnew.mjs b/crm/site/whatsnew.mjs
+new file mode 100644
+index 0000000..1012ec0
+--- /dev/null
++++ b/crm/site/whatsnew.mjs
+@@ -0,0 +1,55 @@
++// What's new (R10) and the version chip (R11). cl-2.crm.designer, 8 Dec 2026. Dinis Cruz, ~02:11 UTC 8 Dec 2026 (relayed
++// verbatim by cl-2.crm.conductor): "another section called what's new ... see everything that changed, like mini articles
++// with every major release ... that version should be quite high up at the top ... and should come to a page that should
++// explain what's the latest version". A release is each batch cl-4.crm.keeper merges to the live site (the team's default
++// until Dinis says otherwise); its entry in releases.json is written by whoever merges it, only from its commits.
++// Pure functions: the data in, escaped markup out; storage is passed in, so the tests need no browser.
++
++const NAME = /^\d{4}\.\d{2}\.\d{2}(\.\d{1,2})?$/; // 2026.12.08, or 2026.12.08.2 for a second release that day
++const SHORT = /^[0-9a-f]{7,40}$/;
++const txt = (x, max = 400) => String(x ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, max);
++
++// releases.json -> the releases it can show, newest first; anything malformed is left out, never guessed.
++export function releases(data) {
++  const list = Array.isArray(data?.releases) ? data.releases : [];
++  return list.filter((r) => NAME.test(r?.name || '') && txt(r.title)).map((r) => ({
++    name: r.name, date: txt(r.date, 10), title: txt(r.title, 120), summary: txt(r.summary, 400),
++    from: SHORT.test(r.from || '') ? r.from : '', to: SHORT.test(r.to || '') ? r.to : '',
++    tags: (Array.isArray(r.tags) ? r.tags : []).map((t) => txt(t, 24)).filter(Boolean).slice(0, 6),
++    sections: (Array.isArray(r.sections) ? r.sections : []).map((s) => ({ title: txt(s?.title, 120), text: txt(s?.text, 1200), by: txt(s?.by, 60) })).filter((s) => s.title && s.text),
++  })).sort((a, b) => (a.name < b.name ? 1 : a.name > b.name ? -1 : 0));
++}
++
++// The chip's seen flag: one key in this browser, never sent anywhere. Storage that throws counts as seen.
++export const SEEN_KEY = 'crm.whatsnew.seen';
++export function unseen(storage, name) { try { return !!name && storage.getItem(SEEN_KEY) !== name; } catch { return false; } }
++export function markSeen(storage, name) { try { if (name) storage.setItem(SEEN_KEY, name); } catch {} }
++
++// The chip (R11): the newest release's name, a dot until its page has been opened here, the commit as its title.
++export function chipHtml(rel, { esc, fresh = false }) {
++  if (!rel) return '';
++  return `${fresh ? '<span class="ver-dot" aria-hidden="true"></span>' : ''}<span class="ver-name"><span class="ver-y">${esc(rel.name.slice(0, 5))}</span>${esc(rel.name.slice(5))}</span>${fresh ? '<span class="vh">, new: not opened yet</span>' : ''}`;
++}
++export const chipTitle = (rel, commit = '') => (rel ? `What's new in ${rel.name}` + (SHORT.test(commit) ? ` (build ${commit})` : '') : '');
++
++const range = (r) => (r.from && r.to ? ` · ${r.from} to ${r.to}` : r.from ? ` · from ${r.from}` : '');
++
++// The page (R10): #/whats-new lists every release; #/whats-new/<name> is that release's article.
++export function pageHtml(list, { esc, name = '', current = '' }) {
++  const one = name ? list.find((r) => r.name === name) : null;
++  if (name && !one) return `<h1>What's new</h1><p>No release called ${esc(name)} here. <a href="#/whats-new">All releases</a>.</p>`;
++  if (one) {
++    return `<p class="small"><a href="#/whats-new">All releases</a></p><article class="wn-art" aria-labelledby="wn-h">`
++      + `<h1 id="wn-h">${esc(one.name)}: ${esc(one.title)}</h1>`
++      + `<p class="wn-meta">${esc(one.date)}${esc(range(one))}${one.name === current ? ' · the version you are on' : ''}</p>`
++      + (one.summary ? `<p class="wn-lede">${esc(one.summary)}</p>` : '')
++      + one.sections.map((s) => `<h2>${esc(s.title)}</h2><p>${esc(s.text)}${s.by ? ` <span class="muted">(${esc(s.by)})</span>` : ''}</p>`).join('')
++      + `</article>`;
++  }
++  const items = list.map((r) => `<li${r.name === current ? ' class="now"' : ''}><h2 class="wn-t"><a href="#/whats-new/${esc(r.name)}">${esc(r.name)}: ${esc(r.title)}</a></h2>`
++    + `<p class="wn-meta">${esc(r.date)}${esc(range(r))}${r.name === current ? ' · the version you are on' : ''}</p>`
++    + (r.summary ? `<p>${esc(r.summary)}</p>` : '')
++    + (r.tags.length ? `<ul class="wn-tags">${r.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '') + `</li>`).join('');
++  return `<h1>What's new</h1><p class="muted">One entry per release, newest first. A release is each batch merged to this site; its entry is written from its commits.</p>`
++    + (list.length ? `<ol class="wn-list">${items}</ol>` : `<p>No release notes yet.</p>`);
++}
+diff --git a/crm/tests/whatsnew.test.mjs b/crm/tests/whatsnew.test.mjs
+new file mode 100644
+index 0000000..6993d33
+--- /dev/null
++++ b/crm/tests/whatsnew.test.mjs
+@@ -0,0 +1,55 @@
++// What's new and the version chip (R10, R11). Made-up release data only. cl-2.crm.designer, 8 Dec 2026. Apache-2.0.
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { readFileSync } from 'node:fs';
++import * as WN from '../site/whatsnew.mjs';
++
++const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
++const mem = () => { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) }; };
++const DATA = { releases: [
++  { name: '2026.01.02', date: '2 Jan', title: 'Older', sections: [{ title: 'A', text: 'a' }] },
++  { name: '2026.01.05', date: '5 Jan', from: 'abc1234', to: 'def5678', title: 'Newer <b>', summary: 's', tags: ['T'], sections: [{ title: 'One', text: 'x', by: 'someone' }, { title: '', text: 'dropped' }] },
++  { name: 'not-a-date', title: 'Bad' }, { name: '2026.01.09' }, null] };
++
++test('releases: newest first; malformed entries and empty sections left out; bad commits dropped', () => {
++  const l = WN.releases(DATA);
++  assert.deepEqual(l.map((r) => r.name), ['2026.01.05', '2026.01.02']);
++  assert.equal(l[0].sections.length, 1);
++  assert.equal(WN.releases({ releases: [{ name: '2026.01.01', title: 't', from: 'x; rm' }] })[0].from, '');
++  assert.deepEqual(WN.releases(null), []);
++});
++
++test('chip: a dot and hidden words until the release page is opened; the title names the build', () => {
++  const [rel] = WN.releases(DATA), st = mem();
++  assert.equal(WN.unseen(st, rel.name), true);
++  assert.match(WN.chipHtml(rel, { esc, fresh: true }), /ver-dot.*<span class="ver-y">2026\.<\/span>01\.05.*not opened yet/);
++  WN.markSeen(st, rel.name);
++  assert.equal(WN.unseen(st, rel.name), false);
++  assert.doesNotMatch(WN.chipHtml(rel, { esc, fresh: false }), /ver-dot|not opened/);
++  assert.equal(WN.chipTitle(rel, 'abc1234'), "What's new in 2026.01.05 (build abc1234)");
++  assert.equal(WN.chipTitle(rel, '<x>'), "What's new in 2026.01.05");
++  const broken = { getItem() { throw new Error('no'); }, setItem() { throw new Error('no'); } };
++  assert.equal(WN.unseen(broken, rel.name), false); WN.markSeen(broken, rel.name);
++  assert.equal(WN.chipHtml(null, { esc }), '');
++});
++
++test('page: the list marks the current release; an article per release; an unknown name says so; all escaped', () => {
++  const l = WN.releases(DATA);
++  const list = WN.pageHtml(l, { esc, current: '2026.01.05' });
++  assert.match(list, /<li class="now"><h2 class="wn-t"><a href="#\/whats-new\/2026\.01\.05">2026\.01\.05: Newer &lt;b&gt;<\/a>/);
++  assert.match(list, /abc1234 to def5678 · the version you are on/);
++  assert.doesNotMatch(list, /<b>/);
++  const art = WN.pageHtml(l, { esc, name: '2026.01.05', current: '2026.01.05' });
++  assert.match(art, /<h1 id="wn-h">2026\.01\.05: Newer &lt;b&gt;<\/h1>/);
++  assert.match(art, /<h2>One<\/h2><p>x <span class="muted">\(someone\)<\/span><\/p>/);
++  assert.match(WN.pageHtml(l, { esc, name: '<script>' }), /No release called &lt;script&gt;/);
++  assert.match(WN.pageHtml([], { esc }), /No release notes yet/);
++});
++
++test('releases.json: the site ships at least one valid release, newest first', () => {
++  const data = JSON.parse(readFileSync(new URL('../site/releases.json', import.meta.url), 'utf8'));
++  const l = WN.releases(data);
++  assert.ok(l.length >= 1);
++  assert.equal(l.length, data.releases.length, 'every entry in releases.json is valid');
++  assert.ok(l.every((r) => r.sections.length > 0));
++});
+-- 
+2.43.0
+
