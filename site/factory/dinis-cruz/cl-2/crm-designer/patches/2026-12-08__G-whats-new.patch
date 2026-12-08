@@ -1,4 +1,4 @@
-From 41dd6c5dec49dacaa6a3bd7e5f7550628387dd64 Mon Sep 17 00:00:00 2001
+From e9857cbab96f876d2260cce1d1c16675f9e67868 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 8 Dec 2026 02:44:36 +0000
 Subject: [PATCH] crm/site: What's new and the version at the top (R10, R11)
@@ -11,14 +11,17 @@ the top ... and should come to a page that should explain what's the latest vers
   has been opened in this browser (one localStorage key), the build commit in its title; it opens
   #/whats-new/<release>.
 - #/whats-new: every release, newest first; #/whats-new/<release>: its article, one section per change,
-  naming who made it. crm/site/whatsnew.mjs (pure, escaped), crm/site/releases.json (data).
+  naming who made it. crm/site/whatsnew.mjs (pure, escaped), crm/site/releases.json (data); no trail
+  on it (TOP_PAGES).
 - A release is each batch cl-4.crm.keeper merges to the live site: the team's default until Dinis says
   otherwise. Whoever merges writes its entry, only from its commits, and fills in "to". The first entry
   is this batch (patches A to G).
 - The bar stays one row from 641 px with the owner's eight pages (cl-2.crm.ux measured a wrap below
-  800 px): 641 to 999 px the current page's name becomes a tip and the name button leaves the bar (the
-  name is asked whenever it is needed); 641 to 799 px the chip drops the year and the vault button
-  shortens; under 700 px the icon links tighten. Swept 641 to 1500 px in steps of 20: one 65 px row.
+  800 px): 641 to 999 px the current page's name becomes a tip and the name button leaves the bar;
+  641 to 799 px the chip drops the year and the vault button shortens; under 700 px the icon links
+  tighten. Swept 641 to 1500 px in steps of 20: one 65 px row.
+- So nothing points at a button that is gone (cl-2.crm.ux): answering a decision with no name asks for
+  it there and goes on; "top right" becomes "on You" in the two places it appeared.
 
 Applies after A, B, C (cl-2.crm.llm-dev), D (cl-2.crm.ux), E (icon nav, cl-2.crm.designer) and
 F (cl-2.crm.ux density) on df1c97d. Tests: node --test crm/tests/*.test.mjs 369 pass (4 new in
@@ -29,20 +32,20 @@ Agent: cl-2.crm.designer@dinis
 Claude-Session: https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 ---
- crm/site/app.js             | 27 ++++++++++++++++--
+ crm/site/app.js             | 34 +++++++++++++++++++----
  crm/site/firstvisit.mjs     |  2 +-
  crm/site/index.html         |  1 +
  crm/site/releases.json      | 23 ++++++++++++++++
  crm/site/style.css          | 35 +++++++++++++++++++++++
  crm/site/whatsnew.mjs       | 55 +++++++++++++++++++++++++++++++++++++
  crm/tests/whatsnew.test.mjs | 55 +++++++++++++++++++++++++++++++++++++
- 7 files changed, 194 insertions(+), 4 deletions(-)
+ 7 files changed, 198 insertions(+), 7 deletions(-)
  create mode 100644 crm/site/releases.json
  create mode 100644 crm/site/whatsnew.mjs
  create mode 100644 crm/tests/whatsnew.test.mjs
 
 diff --git a/crm/site/app.js b/crm/site/app.js
-index 278af9d..3d51cc4 100644
+index 278af9d..0abc451 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
 @@ -29,6 +29,7 @@ import * as NT from './notify.mjs';
@@ -53,7 +56,30 @@ index 278af9d..3d51cc4 100644
  import * as FU from './followup.mjs'; // the lead follow-up screens: comments, initiatives, taking a task, Tagged you (org-task0025)
  
  const $ = (s) => document.querySelector(s);
-@@ -2060,7 +2061,7 @@ async function agentView(page, query, kind) {
+@@ -1221,10 +1222,11 @@ const NOT_A_CODE = () => `That is not a link or code from ${inviter()}. Copy the
+ 
+ // Answer a decision: the files are prepared and shown in a plain summary; only Write it records them.
+ function askAnswer(org, option, note) {
+-  // Who answers is the name this browser was given (You, top right), never a fallback: not 'unnamed', and not the vault's
++  // Who answers is the name this browser was given (asked here if not yet given; You shows it), never a fallback: not 'unnamed', and not the vault's
+   // owner just because nobody said who is at the keyboard (cl-1.crm.decisions, 1 Dec 2026). The demo keeps Owner A.
++  if (!myName() && MODE !== 'demo') askName(); // one step, then the answer goes on (cl-2.crm.ux, 8 Dec: the name button is not in the bar under 1000 px)
+   const by = myName() || (MODE === 'demo' ? 'Owner A' : '');
+-  if (!by) { const e = $('#d-error'); if (e) e.textContent = 'Say who you are first (your name, top right); an answer is recorded with it.'; else alert('Say who you are first (your name, top right); an answer is recorded with it.'); return; }
++  if (!by) { const e = $('#d-error'); if (e) e.textContent = 'Say who you are first (your name, on You); an answer is recorded with it.'; else alert('Say who you are first (your name, on You); an answer is recorded with it.'); return; }
+   const d = decisionFor(V, org), lead = V.leads.find((l) => l.org === org);
+   const o = (d?.options || []).find((x) => x.id === option) || (option === OTHER_OPTION ? { id: OTHER_OPTION, label: 'Other' } : null), other = o && !(d?.options || []).includes(o);
+   let files = null, err = null;
+@@ -1944,7 +1946,7 @@ function dashboardPanel() {
+   return `<section class="dash" aria-label="Dashboard">
+   <div class="dash-you">
+     <h2>${me() ? `Needs you, ${esc(me())}` : 'Needs you'}${d.needsYou.length ? ` <span class="count">${d.needsYou.length}</span>` : ''}</h2>
+-    ${!me() ? `<p class="muted">Set your name (top right) to see what is yours.</p>` : !d.needsYou.length && all ? '<p class="muted">Everything that needs you is in Next for you, above.</p>' : d.needsYou.length ? `<ol class="need">${d.needsYou.map((r) => `<li class="need-${esc(r.why[0])}"><span class="badge">${esc(WHY_TEXT[r.why[0]])}</span> <a href="#/company/${esc(r.org)}">${esc(r.name)}</a>${r.next_step ? `<span class="muted"> · ${esc(r.next_step)}</span>` : ''}${r.next_step_due ? ` <span class="small ${r.overdue ? 'warn' : 'muted'}">(${r.overdue ? 'overdue since' : 'due'} ${shortDay(r.next_step_due)})</span>` : ''}</li>`).join('')}</ol>` : `<p class="muted">Nothing of yours needs anything now.</p>`}
++    ${!me() ? `<p class="muted">Set your name (<a href="#/me">on You</a>) to see what is yours.</p>` : !d.needsYou.length && all ? '<p class="muted">Everything that needs you is in Next for you, above.</p>' : d.needsYou.length ? `<ol class="need">${d.needsYou.map((r) => `<li class="need-${esc(r.why[0])}"><span class="badge">${esc(WHY_TEXT[r.why[0]])}</span> <a href="#/company/${esc(r.org)}">${esc(r.name)}</a>${r.next_step ? `<span class="muted"> · ${esc(r.next_step)}</span>` : ''}${r.next_step_due ? ` <span class="small ${r.overdue ? 'warn' : 'muted'}">(${r.overdue ? 'overdue since' : 'due'} ${shortDay(r.next_step_due)})</span>` : ''}</li>`).join('')}</ol>` : `<p class="muted">Nothing of yours needs anything now.</p>`}
+   </div>
+   <ul class="tiles" aria-label="This vault in numbers">
+     ${tile(s.open, 'open leads', '#/board')}
+@@ -2060,7 +2062,7 @@ async function agentView(page, query, kind) {
  const agentViewLinks = (page) => ((VIEW_PAGES.includes(page) || AGENT_ONLY(page)) && !NO_HUMAN_PAGE.includes(page) ? `<p class="agent-view-links muted small">For agents: this page as <a href="#/${page}?view=agent">JSON</a> or <a href="#/${page}?view=md">Markdown</a>.</p>` : '');
  
  // The pages a route can name; anything else is "That page is not here", never a silent Lead board.
@@ -62,7 +88,7 @@ index 278af9d..3d51cc4 100644
  const knownPage = (page) => KNOWN_PAGES.includes(page || '') || AV.AGENT_PAGES.includes(page) || NO_HUMAN_PAGE.includes(page);
  const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 39) + '…' : path;
    return `<h1>That page is not here</h1>
-@@ -2069,12 +2070,32 @@ const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 3
+@@ -2069,12 +2071,32 @@ const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 3
  // Each move to another page starts at its top, with the focus on its heading (for a screen reader); a redraw of the same
  // page (after Write it, a filter) keeps where you were.
  let LAST_PATH = null;
@@ -96,7 +122,7 @@ index 278af9d..3d51cc4 100644
    applyUxLook(); // the person's design and theme, unless this browser chose one (org-task0044)
    const viewKind = new URLSearchParams(query || '').get('view') || (NO_HUMAN_PAGE.includes(page) ? 'md' : null);
    // The role decides what may appear, menu and route alike (cl-1.crm.design after walk 17): a member's barred page is an
-@@ -2092,7 +2113,7 @@ async function route() {
+@@ -2092,7 +2114,7 @@ async function route() {
    if (page && demoMemberOn()) { const st = dmStore(); if (st && page !== 'me') FV.noteSeen(st, DM_SEEN, 'visited', '#' + path); }
    else if (page && !(page === 'me' && demoMember(query))) FV.noteSeen(store(), VAULT_ID, 'visited', '#' + path); // for done_when visited (Next for you); never from the demo member's You
    if (!page || page === 'today' || page === 'welcome') SEEN_VAULT_CREATED = (await ME.vaults().catch(() => [])).some((x) => x.role === 'crm' || x.role === 'personal');
