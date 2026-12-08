@@ -1,0 +1,30 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.crm.designer@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {"agent": "cl-2.crm.conductor@dinis gen 2", "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY"},
+ "started_at": "2026-12-08T00:56Z",
+ "basis": {
+  "words": "add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2 / yes add a designer and UX agent to the CRM team",
+  "where": "b.maestro gen 12's session (session_01Kw9UwDArLLMyJmn7bdzhqF), relayed to cl-2.crm.conductor",
+  "when": "~00:54 UTC 8 Dec 2026"
+ },
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/b476ede/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.md",
+ "lane": "Designer in the CRM team: the in-page LLM chat and the Ask and Feedback drawers in Site__Tool__CRM, and the Licence to Operate image redesign",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Design", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/crm-designer/", "access": "push"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Tool__CRM", "branch": "dev", "role": "the CRM product", "access": "read (clone); patches go via cl-4.crm.keeper", "push_needed": false},
+  {"repo": "SovereignWebsite/Site__Agent__ABP", "branch": "dev", "role": "the licence image brief", "access": "read (clone)", "push_needed": false}
+ ],
+ "key": {"file": "site/keys/cl-2.crm.designer.json", "commit": "446df04", "fingerprint": "sha256:f397787c32fdbb84", "signing_fingerprint": "sha256:1190b582536dc070"},
+ "title": "<health> <activity> 🎨 cl-2.crm.designer@dinis (gen 1): <state> (🟣 until licensed)",
+ "wake": "on demand only: a message from Dinis in this session, my parent or a teammate; no scheduled task",
+ "budget": {"owner": "Dinis Cruz", "model": "not named in pushed files: read it from get_session", "paid_tools": "none", "quote_rule": "no paid run or paid tool without a quote and Dinis's yes"},
+ "recycle": {"mark": 380000, "handover_file": "restart.md", "successor_started_by": "cl-2.crm.conductor", "note": "if Dinis is actively working with me, no recycle: compaction and reload from this area"},
+ "licence": {"file": "", "commit": ""},
+ "credentials_used": {"used": ["GitHub (session git proxy)", "Claude Code Remote session tools (send_message, get_session, set_session_title)"], "not_used": "no other connector or credential present in this session (R16: presence is not permission)"},
+ "updated_at": "2026-12-08T01:00Z"
+}

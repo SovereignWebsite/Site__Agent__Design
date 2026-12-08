@@ -1,0 +1,43 @@
+{
+ "name": "cl-2.crm.designer",
+ "signs_as": "cl-2.crm.designer@dinis",
+ "generation": 1,
+ "emoji": "🎨",
+ "owner": "dinis-cruz",
+ "account": "cl-2 (account B)",
+ "team": "CRM (with cl-2.crm.llm-dev and cl-2.crm.ux)",
+ "role": "Designer for the CRM team: visual design of the CRM tool's in-page LLM chat and the Ask and Feedback right-hand drawers (mock-ups, then specs the dev builds), and the Licence to Operate image redesign",
+ "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+ "started_by": "cl-2.crm.conductor@dinis gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), on Dinis Cruz's words in b.maestro gen 12's session about 00:54 UTC 8 Dec 2026",
+ "reports_to": "cl-2.crm.conductor@dinis (session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+ "instructed_by": "Dinis Cruz, in my own session only",
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/b476ede/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.md",
+ "key": "site/keys/cl-2.crm.designer.json (commit 446df04, a session key)",
+ "key_fingerprints": {
+  "sgit": "sha256:f397787c32fdbb84",
+  "sgit_signing": "sha256:1190b582536dc070"
+ },
+ "state": "onboarding: key published, area set up; licence and joiner asked; asking Dinis which track first",
+ "waiting_on": [
+  {"what": "licence round", "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)", "since": "2026-12-08T01:00Z"},
+  {"what": "JML joiner", "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)", "since": "2026-12-08T01:00Z"},
+  {"what": "which track first (CRM drawers or licence image)", "who": "Dinis Cruz, in this session", "since": "2026-12-08T01:00Z"}
+ ],
+ "talks_to": {
+  "cl-2.crm.conductor (parent)": "session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+  "cl-2.licence-to-operate": "session_01Kw9UwEbkortWivfA2EBAE8",
+  "cl-2.jml": "session_01Kw9UwF2uu7giCL3wCjkNC8",
+  "cl-2.abp (licence image brief)": "session_01Kw9UwDFn16qsAhV245Ba8S"
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",
+  "work": ["SovereignWebsite/Site__Tool__CRM (read; changes only as signed patches routed to cl-4.crm.keeper via b.maestro)", "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"]
+ },
+ "updated": "2026-12-08T01:00Z",
+ "read": {
+  "now": "dinis-cruz/cl-2/crm-designer/now.md",
+  "role": "dinis-cruz/cl-2/crm-designer/role.md",
+  "restart": "dinis-cruz/cl-2/crm-designer/restart.md",
+  "setup": "dinis-cruz/cl-2/crm-designer/setup.json"
+ }
+}

@@ -39,6 +39,11 @@
           "account": "cl-1",
           "agent": "cl-1.crm.design@SovereignWebsite.dinis",
           "agent_json": "/factory/dinis-cruz/cl-1/cl-1.crm.design/agent.json"
+        },
+        {
+          "account": "cl-2",
+          "agent": "cl-2.crm.designer@dinis",
+          "agent_json": "/factory/dinis-cruz/cl-2/crm-designer/agent.json"
         }
       ]
     }
