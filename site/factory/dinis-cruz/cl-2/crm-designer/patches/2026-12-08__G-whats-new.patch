@@ -1,4 +1,4 @@
-From e9857cbab96f876d2260cce1d1c16675f9e67868 Mon Sep 17 00:00:00 2001
+From 45a143cd3936d92072e76be531b2fb6c4221dbc1 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 8 Dec 2026 02:44:36 +0000
 Subject: [PATCH] crm/site: What's new and the version at the top (R10, R11)
@@ -24,7 +24,7 @@ the top ... and should come to a page that should explain what's the latest vers
   it there and goes on; "top right" becomes "on You" in the two places it appeared.
 
 Applies after A, B, C (cl-2.crm.llm-dev), D (cl-2.crm.ux), E (icon nav, cl-2.crm.designer) and
-F (cl-2.crm.ux density) on df1c97d. Tests: node --test crm/tests/*.test.mjs 369 pass (4 new in
+F (cl-2.crm.ux density) and H (cl-2.crm.ux R8 person page) on df1c97d. Tests: node --test crm/tests/*.test.mjs 369 pass (4 new in
 whatsnew.test.mjs); browser ux, feedback, design-fixes, demo-member, ask, hot, coldwalk, firstvisit,
 actions, outbox, decision, drafts, invite, foryou-index, app-path pass.
 
@@ -45,7 +45,7 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
  create mode 100644 crm/tests/whatsnew.test.mjs
 
 diff --git a/crm/site/app.js b/crm/site/app.js
-index 278af9d..0abc451 100644
+index b33f9b9..f4423ce 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
 @@ -29,6 +29,7 @@ import * as NT from './notify.mjs';
@@ -56,7 +56,7 @@ index 278af9d..0abc451 100644
  import * as FU from './followup.mjs'; // the lead follow-up screens: comments, initiatives, taking a task, Tagged you (org-task0025)
  
  const $ = (s) => document.querySelector(s);
-@@ -1221,10 +1222,11 @@ const NOT_A_CODE = () => `That is not a link or code from ${inviter()}. Copy the
+@@ -1238,10 +1239,11 @@ const NOT_A_CODE = () => `That is not a link or code from ${inviter()}. Copy the
  
  // Answer a decision: the files are prepared and shown in a plain summary; only Write it records them.
  function askAnswer(org, option, note) {
@@ -70,7 +70,7 @@ index 278af9d..0abc451 100644
    const d = decisionFor(V, org), lead = V.leads.find((l) => l.org === org);
    const o = (d?.options || []).find((x) => x.id === option) || (option === OTHER_OPTION ? { id: OTHER_OPTION, label: 'Other' } : null), other = o && !(d?.options || []).includes(o);
    let files = null, err = null;
-@@ -1944,7 +1946,7 @@ function dashboardPanel() {
+@@ -1962,7 +1964,7 @@ function dashboardPanel() {
    return `<section class="dash" aria-label="Dashboard">
    <div class="dash-you">
      <h2>${me() ? `Needs you, ${esc(me())}` : 'Needs you'}${d.needsYou.length ? ` <span class="count">${d.needsYou.length}</span>` : ''}</h2>
@@ -79,16 +79,16 @@ index 278af9d..0abc451 100644
    </div>
    <ul class="tiles" aria-label="This vault in numbers">
      ${tile(s.open, 'open leads', '#/board')}
-@@ -2060,7 +2062,7 @@ async function agentView(page, query, kind) {
+@@ -2082,7 +2084,7 @@ async function agentView(page, query, kind) {
  const agentViewLinks = (page) => ((VIEW_PAGES.includes(page) || AGENT_ONLY(page)) && !NO_HUMAN_PAGE.includes(page) ? `<p class="agent-view-links muted small">For agents: this page as <a href="#/${page}?view=agent">JSON</a> or <a href="#/${page}?view=md">Markdown</a>.</p>` : '');
  
  // The pages a route can name; anything else is "That page is not here", never a silent Lead board.
--const KNOWN_PAGES = ['', 'today', 'open', 'welcome', 'decisions', 'company', 'decision', 'task', 'create', 'initiatives', 'initiative', 'draft', 'threads', 'import', 'me', 'follow-ups', 'contacts', 'people', 'hot', 'outbox', 'for', 'board'];
-+const KNOWN_PAGES = ['', 'whats-new', 'today', 'open', 'welcome', 'decisions', 'company', 'decision', 'task', 'create', 'initiatives', 'initiative', 'draft', 'threads', 'import', 'me', 'follow-ups', 'contacts', 'people', 'hot', 'outbox', 'for', 'board'];
+-const KNOWN_PAGES = ['', 'today', 'open', 'welcome', 'decisions', 'company', 'person', 'decision', 'task', 'create', 'initiatives', 'initiative', 'draft', 'threads', 'import', 'me', 'follow-ups', 'contacts', 'people', 'hot', 'outbox', 'for', 'board'];
++const KNOWN_PAGES = ['', 'whats-new', 'today', 'open', 'welcome', 'decisions', 'company', 'person', 'decision', 'task', 'create', 'initiatives', 'initiative', 'draft', 'threads', 'import', 'me', 'follow-ups', 'contacts', 'people', 'hot', 'outbox', 'for', 'board'];
  const knownPage = (page) => KNOWN_PAGES.includes(page || '') || AV.AGENT_PAGES.includes(page) || NO_HUMAN_PAGE.includes(page);
  const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 39) + '…' : path;
    return `<h1>That page is not here</h1>
-@@ -2069,12 +2071,32 @@ const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 3
+@@ -2091,12 +2093,32 @@ const notHerePage = (path) => { const shown = path.length > 40 ? path.slice(0, 3
  // Each move to another page starts at its top, with the focus on its heading (for a screen reader); a redraw of the same
  // page (after Write it, a filter) keeps where you were.
  let LAST_PATH = null;
@@ -122,12 +122,12 @@ index 278af9d..0abc451 100644
    applyUxLook(); // the person's design and theme, unless this browser chose one (org-task0044)
    const viewKind = new URLSearchParams(query || '').get('view') || (NO_HUMAN_PAGE.includes(page) ? 'md' : null);
    // The role decides what may appear, menu and route alike (cl-1.crm.design after walk 17): a member's barred page is an
-@@ -2092,7 +2114,7 @@ async function route() {
+@@ -2114,7 +2136,7 @@ async function route() {
    if (page && demoMemberOn()) { const st = dmStore(); if (st && page !== 'me') FV.noteSeen(st, DM_SEEN, 'visited', '#' + path); }
    else if (page && !(page === 'me' && demoMember(query))) FV.noteSeen(store(), VAULT_ID, 'visited', '#' + path); // for done_when visited (Next for you); never from the demo member's You
    if (!page || page === 'today' || page === 'welcome') SEEN_VAULT_CREATED = (await ME.vaults().catch(() => [])).some((x) => x.role === 'crm' || x.role === 'personal');
--  const body = barred ? notHerePage(path) : page === 'open' ? await openPage() : page === 'welcome' ? welcomePage() : page === 'decisions' ? decisionsPage() : page === 'company' ? companyPage(id) : page === 'decision' ? decisionPage(id) : page === 'task' ? taskPage(id) : page === 'create' ? await createPage(query) : page === 'initiatives' ? FU.initiativesPage(V, { canEdit: canEdit(), me: me() }) + CRUD.deletedSection(V) : page === 'initiative' ? initiativePageCrud(id) : page === 'draft' ? draftPage(decodeURIComponent(id || '')) : page === 'today' ? todayPage(query) : page === 'threads' ? threadsPage() : page === 'import' ? importPage() : page === 'me' ? await mePage(query) : page === 'follow-ups' ? followUpsPage() : page === 'contacts' ? contactsPage() : page === 'people' ? peoplePage() : page === 'hot' ? hotPage(query) : page === 'outbox' ? outboxPage() : page === 'for' ? await forYouPage() : knownPage(page) ? board() : notHerePage(path);
-+  const body = barred ? notHerePage(path) : page === 'open' ? await openPage() : page === 'welcome' ? welcomePage() : page === 'decisions' ? decisionsPage() : page === 'company' ? companyPage(id) : page === 'decision' ? decisionPage(id) : page === 'task' ? taskPage(id) : page === 'create' ? await createPage(query) : page === 'initiatives' ? FU.initiativesPage(V, { canEdit: canEdit(), me: me() }) + CRUD.deletedSection(V) : page === 'initiative' ? initiativePageCrud(id) : page === 'draft' ? draftPage(decodeURIComponent(id || '')) : page === 'today' ? todayPage(query) : page === 'threads' ? threadsPage() : page === 'import' ? importPage() : page === 'me' ? await mePage(query) : page === 'follow-ups' ? followUpsPage() : page === 'contacts' ? contactsPage() : page === 'people' ? peoplePage() : page === 'hot' ? hotPage(query) : page === 'outbox' ? outboxPage() : page === 'for' ? await forYouPage() : page === 'whats-new' ? await whatsNewPage(id) : knownPage(page) ? board() : notHerePage(path);
+-  const body = barred ? notHerePage(path) : page === 'open' ? await openPage() : page === 'welcome' ? welcomePage() : page === 'decisions' ? decisionsPage() : page === 'company' ? companyPage(id) : page === 'person' ? personPage(id) : page === 'decision' ? decisionPage(id) : page === 'task' ? taskPage(id) : page === 'create' ? await createPage(query) : page === 'initiatives' ? FU.initiativesPage(V, { canEdit: canEdit(), me: me() }) + CRUD.deletedSection(V) : page === 'initiative' ? initiativePageCrud(id) : page === 'draft' ? draftPage(decodeURIComponent(id || '')) : page === 'today' ? todayPage(query) : page === 'threads' ? threadsPage() : page === 'import' ? importPage() : page === 'me' ? await mePage(query) : page === 'follow-ups' ? followUpsPage() : page === 'contacts' ? contactsPage() : page === 'people' ? peoplePage() : page === 'hot' ? hotPage(query) : page === 'outbox' ? outboxPage() : page === 'for' ? await forYouPage() : knownPage(page) ? board() : notHerePage(path);
++  const body = barred ? notHerePage(path) : page === 'open' ? await openPage() : page === 'welcome' ? welcomePage() : page === 'decisions' ? decisionsPage() : page === 'company' ? companyPage(id) : page === 'person' ? personPage(id) : page === 'decision' ? decisionPage(id) : page === 'task' ? taskPage(id) : page === 'create' ? await createPage(query) : page === 'initiatives' ? FU.initiativesPage(V, { canEdit: canEdit(), me: me() }) + CRUD.deletedSection(V) : page === 'initiative' ? initiativePageCrud(id) : page === 'draft' ? draftPage(decodeURIComponent(id || '')) : page === 'today' ? todayPage(query) : page === 'threads' ? threadsPage() : page === 'import' ? importPage() : page === 'me' ? await mePage(query) : page === 'follow-ups' ? followUpsPage() : page === 'contacts' ? contactsPage() : page === 'people' ? peoplePage() : page === 'hot' ? hotPage(query) : page === 'outbox' ? outboxPage() : page === 'for' ? await forYouPage() : page === 'whats-new' ? await whatsNewPage(id) : knownPage(page) ? board() : notHerePage(path);
    $('#main').innerHTML = newKeyPanel() + pendingPanel() + body + (knownPage(page) ? agentViewLinks(page || 'today') : '');
    if (PENDING && !$('#pending')) ($('#main h1') ? $('#main h1').insertAdjacentHTML('afterend', pendingAway()) : $('#main').insertAdjacentHTML('afterbegin', pendingAway()));
    // Coming back to the change's own page, the Log form holds its draft again, once (cl-4.crm.design, 3 Dec 2026).
@@ -186,13 +186,13 @@ index 0000000..5301c10
 + ]
 +}
 diff --git a/crm/site/style.css b/crm/site/style.css
-index 4f79f4a..57908d4 100644
+index 230ec96..725c3f1 100644
 --- a/crm/site/style.css
 +++ b/crm/site/style.css
-@@ -755,3 +755,38 @@ svg.i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor;
-   .bar nav > a, .bar .nav-more-btn, .bar .ask-btn, .bar .fb-btn { padding-inline: 6px; }
-   button.mode, #mode { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@@ -757,3 +757,38 @@ svg.i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor;
  }
+ /* Contacts (R8, cl-2.crm.ux, 8 Dec 2026: "columns wrap to three lines"): one line per cell from 641 px; phones keep wrapping, so a 320 px page never scrolls sideways. */
+ @media (min-width: 641px) { table.grid.contacts td, table.grid.contacts th { white-space: nowrap; } }
 +
 +/* What's new and the version chip (R10, R11; cl-2.crm.designer, 8 Dec 2026). The chip sits right after the mark: the
 +   release's name, a dot until its page has been opened in this browser. Mock-up and plan:

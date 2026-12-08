@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T02:45Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
+Updated 2026-12-08T02:54Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
 
 ## Cost
-- Cost: 5.03 USD, 227,588 tokens of context (get_session, 02:11 UTC; recycle mark 380k); paid tools: none; pushes today: 14.
+- Cost: 5.03 USD, 227,588 tokens of context (get_session, 02:11 UTC; recycle mark 380k); paid tools: none; pushes today: 17.
 
 ## Done
 - Key published (446df04, signed, alone).
@@ -36,7 +36,7 @@ Updated 2026-12-08T02:45Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1)
 - Plan and mock-up (02:15 UTC): nav/index.html (spec underneath), screenshots nav-wide, nav-mid, nav-mid-dark, nav-phone. Icons only from 641 px, the current page labelled, tips on hover and focus; one 52 px row; phones keep icon and label in the Menu list. Inline SVG sprite drawn here, no paid generation.
 - Plan agreed by my parent (02:16). Patch C done (02:26 UTC): Site__Tool__CRM commit 5f45471 on df1c97d + llm-dev's A (6e422ea) and B (4e9076b); patches/2026-12-08__C-icon-nav.patch and the signed commit as patches/2026-12-08__C-icon-nav.bundle (4e9076b..5f45471). Unit tests 360 pass; 14 browser tests pass. Screenshots of the real app: nav/app-1440, app-1000, app-800-dark, app-700, app-390.png; bar one 65 px row from 641 px.
 - R10 and R11 plan and mock-up (02:34 UTC): whats-new/index.html (plan underneath; wn-wide.png, wn-phone.png). Version chip beside the mark (release name in date form, a dot until that release's page is opened) linking to #/whats-new/<release>; a What's new timeline, one article per release from crm/releases/<release>.json, written only from its commits. Open: what counts as a release (proposed: each batch the keeper merges), put to Dinis by my parent.
-- Patch order set by my parent: A, B, C (llm-dev), D (ux), E (my icon nav), F (ux density), G (mine). Patch G done (02:45 UTC; amended for ux's "top right" catch): Site__Tool__CRM e9857cb on F (8c2fc72); patches/2026-12-08__G-whats-new.patch and .bundle. Version chip, #/whats-new, releases.json (first entry: this batch, written from its commits), and the bar kept to one row from 641 px with the owner's eight pages (swept 641 to 1500 px). Unit tests 369 pass; 15 browser tests pass. Shots: whats-new/g-*.png.
+- Patch order set by my parent: A, B, C (llm-dev), D (ux), E (my icon nav), F (ux density), H (ux person page), G (mine). Patch G done (02:45 UTC; amended for ux's "top right" catch, then rebased on ux's H, R8 person page 4b52430): Site__Tool__CRM 45a143c; patches/2026-12-08__G-whats-new.patch and .bundle. Version chip, #/whats-new, releases.json (first entry: this batch, written from its commits), and the bar kept to one row from 641 px with the owner's eight pages (swept 641 to 1500 px). Unit tests 369 pass; 15 browser tests pass. Shots: whats-new/g-*.png.
 - cl-2.crm.llm-dev gen 1's session is inactive (02:29): my notes on the Ask and Feedback button markup went to my parent instead.
 
 ## Licence review results (re-checks of 8c3db6c, by 01:19 UTC)
