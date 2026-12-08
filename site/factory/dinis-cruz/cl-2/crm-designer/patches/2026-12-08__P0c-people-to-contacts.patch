@@ -1,4 +1,4 @@
-From a4d3f43c231e1d178ffd0406f2fe98ddefa36d8c Mon Sep 17 00:00:00 2001
+From 82126aa86a3fb086d96cacef8aa1b815afedd018 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 8 Dec 2026 22:24:56 +0000
 Subject: [PATCH] CRM app: People goes straight to Contacts when it holds only
@@ -7,21 +7,24 @@ Subject: [PATCH] CRM app: People goes straight to Contacts when it holds only
 With no team, agents or synthetic users, #/people opens Contacts (location.replace,
 so Back does not bounce) and Today's people tile links to #/contacts. Replaces
 org-task0068's one-line stub with an Open Contacts button, which cost a tap every
-time. With a team, agents or synthetic users (the demo), People is unchanged.
-browser-firstvisit.cjs now checks the straight route instead of the stub.
+time. The demo is such a vault, so the demo's People opens Contacts too; with a
+team, agents or synthetic users, People is unchanged. In that case Contacts' lead
+says "People opens this list until you add a team, agents or synthetic users."
+(ux gen 4's word point). browser-firstvisit.cjs now checks the straight route and
+either lead.
 354 unit tests, firstvisit, ask, coldwalk, contacts-find, contacts-priority,
 invite-firstscreen, design-fixes, demo-member, hot, actions, drafts, invite and
-tools/check.sh pass. Order: bd1c002, ebfdc5e, S (dae485d), e22e9f8, this.
+tools/check.sh pass. Order: bd1c002, ebfdc5e, S (dae485d), bdc695b, this.
 
 Agent: cl-2.crm.designer@dinis
 Claude-Session: https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz
 ---
- crm/site/app.js                  |  6 +++++-
- crm/tests/browser-firstvisit.cjs | 11 ++++-------
- 2 files changed, 9 insertions(+), 8 deletions(-)
+ crm/site/app.js                  |  8 ++++++--
+ crm/tests/browser-firstvisit.cjs | 13 +++++--------
+ 2 files changed, 11 insertions(+), 10 deletions(-)
 
 diff --git a/crm/site/app.js b/crm/site/app.js
-index 0780b97..4c09c7a 100644
+index 0780b97..3c61c31 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
 @@ -508,6 +508,9 @@ async function forYouNote() {
@@ -34,6 +37,15 @@ index 0780b97..4c09c7a 100644
  function peoplePage() {
    const g = peopleByType(V), last = (p) => p.last ? `${esc(String(p.last.at).slice(0, 10))}: ${esc(p.last.summary.slice(0, 60))}${p.last.simulated ? ' <span class="badge">simulated</span>' : ''}` : '<span class="muted small">none</span>';
    const table = (rows, sim) => rows.length ? `<div class="scroll"><table class="grid people"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Twin inbox</th><th>Last action</th><th></th></tr></thead><tbody>
+@@ -532,7 +535,7 @@ function peoplePage() {
+ function contactsPage() {
+   // One line on what Contacts is, beside People (cl-1.crm.design, 21:45 UTC, before the member's walk).
+   return `<h1>Contacts</h1>
+-  <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. People shows the team, our agents and synthetic users.</p>
++  <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. ${peopleOnlyContacts() ? 'People opens this list until you add a team, agents or synthetic users.' : 'People shows the team, our agents and synthetic users.'}</p>
+   ${canEdit() ? CV_.personForm(CV().orgs.map((o) => o.name).sort((a, b) => a.localeCompare(b))) : ''}
+   ${(() => { const list = contacts(V), prio = new Set(V.people.filter(isPriorityPerson).map((x) => x.id)); return `<p class="find-contact"><label for="contact-find">Find a contact</label> <input type="search" id="contact-find" autocomplete="off" spellcheck="false" placeholder="Name, company or email"> <button type="button" id="prio-only" class="quiet small" aria-pressed="false"${prio.size ? '' : ' disabled title="No one is marked priority yet"'}>&#9733; Priority only (${prio.size})</button> <span id="find-count" class="muted small" role="status">${list.length} ${list.length === 1 ? 'contact' : 'contacts'}</span></p>
+   <div class="scroll"><table class="grid contacts"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Key</th><th>Threads</th><th>Last contact</th></tr></thead>
 @@ -1931,7 +1934,7 @@ function dashboardPanel() {
      ${tile(s.followUps, 'waiting on a reply', '#/board?waiting=1')}
      ${tile(s.drafts, 'drafts to review', '#/board?draft=draft')}
@@ -52,10 +64,10 @@ index 0780b97..4c09c7a 100644
    applyUxLook(); // the person's design and theme, unless this browser chose one (org-task0044)
    const viewKind = new URLSearchParams(query || '').get('view') || (NO_HUMAN_PAGE.includes(page) ? 'md' : null);
 diff --git a/crm/tests/browser-firstvisit.cjs b/crm/tests/browser-firstvisit.cjs
-index 02aff42..c8e4d43 100644
+index 02aff42..88b73ab 100644
 --- a/crm/tests/browser-firstvisit.cjs
 +++ b/crm/tests/browser-firstvisit.cjs
-@@ -114,14 +114,11 @@ const task = (id, title, done_when) => JSON.stringify({ schema: 'crm.task/1', id
+@@ -114,16 +114,13 @@ const task = (id, title, done_when) => JSON.stringify({ schema: 'crm.task/1', id
      nfy = await deepText(p, '.next-for-you');
      check(!/Read the four rules/.test(nfy), `${width} Next for you: still shows the task marked done`);
  
@@ -72,8 +84,11 @@ index 02aff42..c8e4d43 100644
 +    await p.waitForFunction(() => document.querySelector('main h1')?.textContent.trim() === 'Contacts', null, { timeout: 10000 }).catch(() => {});
 +    check(p.url().endsWith('#/contacts') && (await p.textContent('main h1')).trim() === 'Contacts', `${width} People: went to ${p.url()}, not straight to Contacts`);
      // What Contacts is, beside People, in one line (cl-1.crm.design, 21:45 UTC).
-     check(/^Everyone in this vault, with their company, email threads and when we were last in touch\. People shows the team, our agents and synthetic users\.$/.test(((await p.textContent('main h1 + p.muted').catch(() => '')) || '').trim()), `${width} Contacts: no line on what it is`);
+-    check(/^Everyone in this vault, with their company, email threads and when we were last in touch\. People shows the team, our agents and synthetic users\.$/.test(((await p.textContent('main h1 + p.muted').catch(() => '')) || '').trim()), `${width} Contacts: no line on what it is`);
++    check(/^Everyone in this vault, with their company, email threads and when we were last in touch\. (People shows the team, our agents and synthetic users|People opens this list until you add a team, agents or synthetic users)\.$/.test(((await p.textContent('main h1 + p.muted').catch(() => '')) || '').trim()), `${width} Contacts: no line on what it is`);
  
+     // The theme lives on You.
+     await go(p, BASE + '#/me');
 -- 
 2.43.0
 
