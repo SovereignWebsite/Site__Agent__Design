@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T02:54Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
+Updated 2026-12-08T02:55Z. Title: 🟡 ♻️ 🎨 cl-2.crm.designer@dinis (gen 1): at 380k, hand-over in restart.md.
 
 ## Cost
-- Cost: 5.03 USD, 227,588 tokens of context (get_session, 02:11 UTC; recycle mark 380k); paid tools: none; pushes today: 17.
+- Cost: 13.82 USD, 369,802 tokens of context (get_session, 02:55 UTC; at the 380k recycle mark: hand-over written); paid tools: none; pushes today: 18.
 
 ## Done
 - Key published (446df04, signed, alone).
