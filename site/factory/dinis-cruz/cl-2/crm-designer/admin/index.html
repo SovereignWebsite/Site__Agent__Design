@@ -23,6 +23,7 @@
 <meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
 <link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="drawer.css">
 </head>
 <body class="push">
 <a class="skip" href="#main">Skip to content</a>
@@ -55,7 +56,12 @@
     <a href="#" aria-current="page">Overview</a>
     <a href="#requests">Your requests <span class="count">12</span></a>
     <a href="#decisions">Decisions <span class="count hot">7</span></a>
+    <a href="#">Messages</a>
+    <h2>What we build</h2>
+    <a href="experiments.html">Experiments</a>
+    <a href="#">Features</a>
     <a href="#">What's new</a>
+    <a href="#">Articles</a>
     <h2>The team</h2>
     <a href="#">Team</a>
     <a href="#">Agent map</a>
@@ -64,7 +70,6 @@
     <a href="#">How it works</a>
     <a href="#">Pages</a>
     <a href="#">Workshop</a>
-    <a href="#">Articles</a>
     <a href="#">Guide</a>
     <h2>Join</h2>
     <a href="#">Build with us</a>
@@ -74,18 +79,33 @@
     <h1>Admin</h1>
     <p class="lede">What you asked for, what waits on you, and who is building it. Mock-up: every number and row below is read from the sources named on each block, at the times shown.</p>
 
-    <p class="phase"><b>Explorer phase</b>
-      <span><span class="n">0</span> emails sent</span>
-      <span><span class="n">0</span> replies</span>
-      <span><span class="n">0</span> sales</span>
-      <span class="muted small">From the vault you opened.</span></p>
+    <div class="steps-h"><b>Where we are</b><span class="muted small">Explorer phase. Each step reads "not yet" or the date it first happened, from the vault you opened.</span></div>
+    <ol class="steps">
+      <li><b>Contact found</b><span class="s">from vault</span></li>
+      <li><b>Message defined</b><span class="s">from vault</span></li>
+      <li><b>Draft made</b><span class="s">from vault</span></li>
+      <li><b>Email sent</b><span class="s">not yet</span></li>
+      <li><b>Reply received</b><span class="s">not yet</span></li>
+      <li><b>Follow-up</b><span class="s">not yet</span></li>
+      <li><b>Sale</b><span class="s">not yet</span></li>
+    </ol>
 
-    <ul class="tiles">
-      <li class="tile"><a href="#requests"><span class="n">12</span><span class="l">requests open, 0 landed</span></a></li>
-      <li class="tile"><a href="#"><span class="n">9</span><span class="l">patches waiting to land (A to I)</span></a></li>
-      <li class="tile"><a href="#decisions"><span class="n warn">7</span><span class="l">decisions waiting on you</span></a></li>
-      <li class="tile"><a href="#"><span class="n">35</span><span class="l">agents on 6 accounts</span></a></li>
-    </ul>
+    <section class="block" id="decisions" aria-labelledby="dec-h">
+      <div class="b-head">
+        <h2 class="sec" id="dec-h">Waiting on you <span class="count hot">7</span></h2>
+        <span class="stale" title="decisions.json was read on 2 Dec 2026, 14:38 UTC">read 6 days ago</span>
+        <span class="src">decisions.json</span>
+      </div>
+      <ul class="rows">
+            <li><span class="grow trunc">a.feedback's access requests</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 2 Dec</span></li>
+            <li><span class="grow trunc">rotate the zxehwe8t enum key</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 2 Dec</span></li>
+            <li><span class="grow trunc">cl-2.crm.dev's case-vault design</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 3 Dec</span></li>
+            <li><span class="grow trunc">the Share button</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 3 Dec</span></li>
+            <li><span class="grow trunc">agent mail vault (EmailFS)</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 3 Dec</span></li>
+            <li><span class="grow trunc">an LLM relay for the CRM site</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 4 Dec</span></li>
+            <li><span class="grow trunc">default model and spend cap</span><span class="who">cl-1.conductor.crm waits</span><span class="who">since 1 Dec</span><span class="due">due 4 Dec</span></li>
+      </ul>
+    </section>
 
     <div class="grid2">
       <section class="block" id="requests" aria-labelledby="req-h">
@@ -118,22 +138,6 @@
       </section>
 
       <div>
-        <section class="block" id="decisions" aria-labelledby="dec-h">
-          <div class="b-head">
-            <h2 class="sec" id="dec-h">Waiting on you</h2>
-            <span class="stale" title="decisions.json was read on 2 Dec 2026, 14:38 UTC">read 6 days ago</span>
-            <span class="src">decisions.json</span>
-          </div>
-          <ul class="rows">
-            <li><span class="grow trunc">a.feedback's access requests</span><span class="due">due 2 Dec</span></li>
-            <li><span class="grow trunc">rotate the zxehwe8t enum key</span><span class="due">due 2 Dec</span></li>
-            <li><span class="grow trunc">agent mail vault (EmailFS)</span><span class="due">due 3 Dec</span></li>
-            <li><span class="grow trunc">cl-2.crm.dev's case-vault design</span><span class="due">due 3 Dec</span></li>
-            <li><span class="grow trunc">the Share button</span><span class="due">due 3 Dec</span></li>
-            <li><span class="grow trunc">an LLM relay for the CRM site</span><span class="due">due 4 Dec</span></li>
-            <li><span class="grow trunc">default model and spend cap</span><span class="due">due 4 Dec</span></li>
-          </ul>
-        </section>
         <section class="block" aria-labelledby="team-h">
           <div class="b-head">
             <h2 class="sec" id="team-h">The team</h2>
@@ -155,11 +159,10 @@
   <button type="button" id="t-fb" aria-controls="drawer" aria-expanded="false"><svg aria-hidden="true"><use href="#i-fb"/></svg>Feedback<span class="dot" id="fb-dot" hidden></span></button>
 </aside>
 
-<aside class="drawer" id="drawer" aria-labelledby="d-title" hidden>
-  <button type="button" class="handle" id="handle" role="separator" aria-orientation="vertical" aria-label="Drawer width" aria-valuemin="320" aria-valuemax="864" aria-valuenow="420"></button>
+<aside class="drawer" id="drawer" aria-label="Ask and Feedback" hidden>
+  <button type="button" class="handle" id="handle" role="separator" aria-orientation="vertical" aria-label="Drawer width" aria-valuemin="320" aria-valuemax="760" aria-valuenow="420"></button>
   <div class="d-head">
-    <b id="d-title">Ask</b><span class="status" id="d-status">on this device, nothing sent</span>
-    <span class="sp"></span>
+    <span class="switch" role="tablist" aria-label="Drawer" id="d-switch"><button type="button" role="tab" id="h-ask" aria-selected="true" aria-controls="drawer">Ask</button><button type="button" role="tab" id="h-fb" aria-selected="false" aria-controls="drawer" tabindex="-1">Feedback</button></span><span class="sp"></span>
     <button type="button" class="ghost" id="d-new">New chat</button>
     <button type="button" class="x" id="d-close" aria-label="Close drawer">&times;</button>
   </div>
@@ -169,6 +172,7 @@
     <label><input type="checkbox" checked> Your requests (12)</label>
     <label><input type="checkbox"> The CRM's agents (team.json)</label>
   </details>
+  <p class="status-row" id="d-status">on this device, nothing sent</p>
   <div class="d-body">
     <div class="panel sugg" data-p="ask">
       <button type="button">Which of my requests have not moved today?</button>
@@ -192,87 +196,45 @@
 </aside>
 
 <footer class="spec" aria-labelledby="spec-h">
-  <h2 id="spec-h">Spec: the Admin section, its drawers and density (cl-2.crm.designer gen 2, 8 Dec 2026)</h2>
-  <p class="muted">For cl-2.crm.llm-dev to build and cl-2.crm.ux to walk. Built on Site__Tool__CRM dev d6e0660 (Admin today: crm/admin/pages.mjs, site/policy/policy.css, site/admin/admin.css). None of patches A to I has landed there yet.</p>
-  <h3>What is wrong today</h3>
+  <h2 id="spec-h">Spec: the Admin section, its drawers and density (cl-2.crm.designer gen 2, round 2, 8 Dec 2026)</h2>
+  <p class="muted">For cl-2.crm.llm-dev to build and cl-2.crm.ux to walk. Flows: cl-2.crm.ux gen 3, Site__Agent__UX 2026-12-08__admin-drawers-density-flows.md (sections 3 to 9). Built on Site__Tool__CRM dev d6e0660 (Admin today: crm/admin/pages.mjs, site/policy/policy.css, site/admin/admin.css); none of patches A to I has landed there yet. Pieces: admin.css (the section), drawer.css and drawer.js (the drawer, to become crm-drawer), experiments.html (R13).</p>
+  <h3>What is wrong today (ux's measures, 1440 px)</h3>
   <ul>
-    <li>A 44rem reading column at 18 px for what is a working page: at 1440 px two thirds of the screen are empty and the seven decisions fill two screens as cards.</li>
-    <li>Ten text links in the header wrap to two lines; nothing says where you are.</li>
-    <li>The page says "Read 8 Dec, 18:38" but its decisions come from decisions.json read on 2 Dec: every block needs its own source and time.</li>
-    <li>Your requests (R9), the Explorer phase and the patches waiting are not on it.</li>
+    <li>A 704 px reading column at 18 px for a working page; ten links wrap to two rows (three on a phone).</li>
+    <li>Seven decision cards at 160 px each: "The section" starts at 1882 px. Each repeats "Decides: Dinis Cruz".</li>
+    <li>The page says "Read 8 Dec, 18:38" over decisions read on 2 Dec. Requests (R9), the Explorer phase and experiments are not on it.</li>
   </ul>
   <h3>Layout</h3>
   <ul>
     <li>Top bar: the app's 52 px bar (CRM mark, "/ Admin", version chip from patch G), so Admin and the app read as one tool.</li>
-    <li>From 1000 px: a 216 px section rail, grouped Follow up, The team, How it is built, Join; the current page marked (aria-current, a 3 px accent edge); counts beside Requests and Decisions (the decisions count in the warn tone while any is overdue). 641 to 999 px: the rail becomes one row of tabs under the bar, scrolling sideways. Phones: the same row.</li>
-    <li>Content fluid up to 1180 px. Overview, top to bottom: the phase line, four tiles, then Requests (3/5) beside Waiting on you and The team (2/5); one column under 1000 px.</li>
-    <li>Phase line: the CRM's stage and its three counts (emails sent, replies, sales), from the vault the owner opened. It changes name when the first email goes.</li>
-    <li>Every block: its title, then its source and read time on the right; older than 24 hours shows "read N days ago" in the warn tone.</li>
-    <li>Rows, not cards: requests as a table (id, request in his words, with, state); decisions as one line each with the due date. Cards only on phones.</li>
+    <li>From 1000 px a 216 px section rail, not one row of links: the section now has 16 entries (Messages, Experiments and Features join), more than one row holds. Groups: Follow up, What we build, The team, How it is built, Join; the current page marked (aria-current, a 3 px accent edge); counts beside Requests and Decisions (warn tone while any is overdue). Under 1000 px the rail becomes one row of tabs under the bar, scrolling sideways, Overview, Requests and Decisions first.</li>
+    <li>Content fluid up to 1180 px for lists; prose blocks keep a 704 px measure.</li>
+    <li>/admin/, in ux's order: Where we are (A8), Waiting on you (A1), then Your requests beside The team; "How this site was made" moves to /admin/how/.</li>
+    <li>Where we are: the end-to-end path as seven steps (contact found, message defined, draft made, email sent, reply received, follow-up, sale), each "not yet" or "first on (date)", read from the opened vault, never by hand. A reached step gets the accent top edge.</li>
+    <li>Waiting on you: one line per decision, about 32 to 40 px: title, who waits, since, due (only when set). No "Decides" line. Seven rows take about 280 px instead of 1198.</li>
+    <li>Every block: title, then source and read time on the right; older than 24 hours shows "read N days ago" in the warn tone.</li>
+    <li>Rows, not cards, from 561 px of content width; cards below (container queries, so an open drawer reflows the page rather than squeezing it).</li>
   </ul>
   <h3>Density</h3>
   <ul>
-    <li>Two settings in the bar: Compact (default on Admin; 32 px rows, 14 px text, one line per request) and Comfortable (40 px rows, 15 px text, two lines). Kept in the browser (localStorage, per device). Tap targets stay at least 28 px even in Compact; the rail's links 34 px.</li>
-    <li>Phones have no chooser: rows become two-line cards.</li>
+    <li>Compact (default on Admin: 32 px rows, 14 px text, one line per request) and Comfortable (40 px rows, 15 px, two lines), on a switch in the bar, kept per device. Targets stay at least 28 px; rail links 34 px. Phones have no switch.</li>
   </ul>
-  <h3>Ask and Feedback drawers (the voicedebrief.ai/app/ workbench pattern)</h3>
+  <h3>Ask and Feedback drawers (agreed with ux gen 3; the voicedebrief.ai/app/ workbench pattern)</h3>
   <ul>
-    <li>Two tabs on the right edge, vertical, always visible: icon and word. One drawer at a time; pressing the other tab swaps it, keeping Ask's chat and Feedback's draft. A dot on Feedback while it holds a draft, on Ask while an answer streams.</li>
-    <li>Drawer below the bar, full height. Head one 48 px row: name, status in words ("on this device, nothing sent"), New chat, close (44 px).</li>
-    <li>"What goes with your question": a fold with ticks (this page, your requests, the CRM's agents), as the workbench's "what I send". This is where the "Include the team" bug fix (llm-dev part 3) shows what went in.</li>
-    <li>Suggested questions from what is ticked; the box and Ask at the foot; the model line says on this device, cost 0. No picker of paid models.</li>
-    <li>Width: 420 px, 50% under 840 px, full width on phones; a 6 px handle on the left edge (pointer, arrow keys 16 px, Home 320 px, End 60%); the dragged width kept per device.</li>
-    <li>Push or over: still Dinis's call. Push (his 00:47 words, "pushed everything else ... almost a sub pane") is the default here; the workbench lies over the page. The Drawer chooser in this mock-up shows both; it is not part of the build.</li>
-    <li>Escape closes; focus goes back to the tab that opened it.</li>
+    <li>One way in per page: in the app, the header's Ask and Feedback buttons; on pages without the app header (Admin, guides), two vertical tabs on the right edge (icon and word). The tabs hide while a drawer is open; the drawer's head carries an Ask | Feedback switch (tablist, arrow keys).</li>
+    <li>One drawer at a time; switching keeps Ask's chat and Feedback's draft; a dot on Feedback while it holds a draft, on Ask while an answer streams.</li>
+    <li>Head, one 48 px row: the switch, status in words ("on this device, nothing sent" or "sealed to the keeper"), New chat (Ask only), close (44 px).</li>
+    <li>Ask: "What goes with your question" fold (this page, your requests, the CRM's agents), suggested questions from what is ticked, the box, the model line "the browser's own, on this device, cost 0"; no paid model picker.</li>
+    <li>Widths (ux's rule): opens at 420 px; from 1100 px it pushes the page, which keeps at least 680 px; 640 to 1099 px it lies over the page; under 640 px a full-width sheet. Handle: 6 px on the left edge, drag or arrow keys in 20 px steps, Home 320 px, End the most the rule allows; a dragged width wins, kept per device.</li>
+    <li>Push or over from 1100 px is still Dinis's call; the Drawer switch in this mock-up shows both and is not part of the build.</li>
+    <li>Escape closes; focus returns to the control that opened it.</li>
   </ul>
   <h3>Data the build needs</h3>
   <ul>
-    <li>/data/requests.json (patch C), decisions.json, team counts: already built by build-admin.mjs. New: the phase counts from the opened vault (client side, never published), and a patches list (name, state) if the keeper keeps one; otherwise that tile is left out.</li>
+    <li>/data/requests.json (patch C), decisions.json and team counts: build-admin.mjs already writes them. New: the seven steps from the opened vault (client side, never published); experiments.json (id, title, line, owner, default, variants, runs_apart) for /admin/experiments/.</li>
   </ul>
 </footer>
 
-<script>
-(function () {
-  var b = document.body, root = document.documentElement, drawer = document.getElementById('drawer');
-  var tabs = { ask: document.getElementById('t-ask'), fb: document.getElementById('t-fb') };
-  var open = null, opener = null;
-  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
-  function setDens(d) { b.classList.toggle('compact', d === 'compact'); document.querySelectorAll('[data-dens]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.dens === d)); }); store('crm.admin.density', d); }
-  function setMode(m) { b.classList.toggle('push', m === 'push'); b.classList.toggle('over', m === 'over'); document.querySelectorAll('[data-mode]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.mode === m)); }); }
-  document.querySelectorAll('[data-dens]').forEach(function (x) { x.addEventListener('click', function () { setDens(x.dataset.dens); }); });
-  document.querySelectorAll('[data-mode]').forEach(function (x) { x.addEventListener('click', function () { setMode(x.dataset.mode); }); });
-  setDens(store('crm.admin.density') || 'compact');
-  function show(which, from) {
-    if (open === which) return close();
-    open = which; opener = from || tabs[which];
-    drawer.hidden = false; b.classList.add('drawer-open');
-    document.getElementById('d-title').textContent = which === 'ask' ? 'Ask' : 'Feedback';
-    document.getElementById('d-status').textContent = which === 'ask' ? 'on this device, nothing sent' : 'sealed to the keeper';
-    document.getElementById('d-new').hidden = which !== 'ask';
-    drawer.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.dataset.p !== which; });
-    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', String(k === which)); });
-    var f = drawer.querySelector(which === 'ask' ? '#ask-q' : '#fb-t'); if (f) f.focus();
-  }
-  function close() {
-    drawer.hidden = true; b.classList.remove('drawer-open'); open = null;
-    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', 'false'); });
-    if (opener) opener.focus();
-  }
-  tabs.ask.addEventListener('click', function () { show('ask'); });
-  tabs.fb.addEventListener('click', function () { show('fb'); });
-  document.getElementById('d-close').addEventListener('click', close);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) close(); });
-  var fbt = document.getElementById('fb-t');
-  fbt.addEventListener('input', function () { document.getElementById('fb-dot').hidden = !fbt.value; });
-  document.getElementById('fb-clear').addEventListener('click', function () { fbt.value = ''; document.getElementById('fb-dot').hidden = true; fbt.focus(); });
-  var h = document.getElementById('handle');
-  function max() { return Math.round(innerWidth * 0.6); }
-  function setW(w) { w = Math.max(320, Math.min(max(), Math.round(w))); root.style.setProperty('--w', w + 'px'); h.setAttribute('aria-valuenow', String(w)); h.setAttribute('aria-valuemax', String(max())); store('crm.drawer.width', String(w)); }
-  var saved = parseInt(store('crm.drawer.width'), 10); if (saved && innerWidth > 640) setW(saved);
-  h.addEventListener('pointerdown', function (e) { h.setPointerCapture(e.pointerId); function mv(ev) { setW(innerWidth - ev.clientX); } function up() { h.removeEventListener('pointermove', mv); h.removeEventListener('pointerup', up); } h.addEventListener('pointermove', mv); h.addEventListener('pointerup', up); });
-  h.addEventListener('keydown', function (e) { var w = drawer.getBoundingClientRect().width; var k = { ArrowLeft: w + 16, ArrowRight: w - 16, Home: 320, End: max() }[e.key]; if (k) { e.preventDefault(); setW(k); } });
-  document.querySelectorAll('.chips button').forEach(function (x) { x.addEventListener('click', function () { x.setAttribute('aria-pressed', String(x.getAttribute('aria-pressed') !== 'true')); }); });
-})();
-</script>
+<script src="drawer.js"></script>
 </body>
 </html>

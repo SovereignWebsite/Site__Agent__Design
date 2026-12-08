@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM Admin Experiments mock-up, cl-2.crm.designer</title>
+<meta name="description" content="Experiments in the CRM's Admin section: features to switch on for yourself, try in two or three variants, and ask to promote to the main view.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta property="og:title" content="CRM Admin Experiments mock-up, cl-2.crm.designer">
+<meta property="og:description" content="Experiments in the CRM's Admin section: features to switch on for yourself, try in two or three variants, and ask to promote to the main view.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/admin/experiments.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="design.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="design.b: Five designs, always. Guidelines, ratings and reviews for every site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRM Admin Experiments mock-up, cl-2.crm.designer">
+<meta name="twitter:description" content="Experiments in the CRM's Admin section: features to switch on for yourself, try in two or three variants, and ask to promote to the main view.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="drawer.css">
+</head>
+<body class="push">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" class="vh" aria-hidden="true">
+  <symbol id="i-ask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4h16v12H4zM4 16l4 4M20 16l-4 4M8 9h8M8 12h5"/></symbol>
+</svg>
+
+<header class="bar">
+  <a class="mark" href="#"><span class="sq" aria-hidden="true"></span>CRM</a>
+  <span class="crumb">/ Admin / Experiments</span>
+  <a class="ver" href="#" title="What's new in this release (patch G)">2026-12-08</a>
+  <div class="end">
+    <span class="seg-label dens" id="dens-l">Density</span>
+    <span class="seg dens" role="group" aria-labelledby="dens-l">
+      <button type="button" data-dens="comfy" aria-pressed="false">Comfortable</button>
+      <button type="button" data-dens="compact" aria-pressed="true">Compact</button>
+    </span>
+    <span class="seg-label mode" id="mode-l">Drawer</span>
+    <span class="seg mode" role="group" aria-labelledby="mode-l" title="Mock-up only: Dinis's call, push or over">
+      <button type="button" data-mode="push" aria-pressed="true">Push</button>
+      <button type="button" data-mode="over" aria-pressed="false">Over</button>
+    </span>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail" aria-label="Admin sections">
+    <h2>Follow up</h2>
+    <a href="index.html">Overview</a>
+    <a href="#requests">Your requests <span class="count">12</span></a>
+    <a href="#decisions">Decisions <span class="count hot">7</span></a>
+    <a href="#">Messages</a>
+    <h2>What we build</h2>
+    <a href="experiments.html" aria-current="page">Experiments <span class="count">4</span></a>
+    <a href="#">Features</a>
+    <a href="#">What's new</a>
+    <a href="#">Articles</a>
+    <h2>The team</h2>
+    <a href="#">Team</a>
+    <a href="#">Agent map</a>
+    <a href="#">Repositories</a>
+    <h2>How it is built</h2>
+    <a href="#">How it works</a>
+    <a href="#">Pages</a>
+    <a href="#">Workshop</a>
+    <a href="#">Guide</a>
+    <h2>Join</h2>
+    <a href="#">Build with us</a>
+  </nav>
+
+  <main class="content" id="main">
+    <h1>Experiments</h1>
+    <p class="lede">Proofs of concept you can switch on for yourself, in this browser only. Good ones are promoted to the main view. Nothing here writes to a vault unless the same write exists outside it.</p>
+    <p class="note">Mock-up: these four rows are candidates named in your requests (R1, R13, R15, A6), not built experiments. The real list is experiments.json, which the build and this page share.</p>
+    <section class="block" aria-labelledby="ex-h">
+      <div class="b-head">
+        <h2 class="sec" id="ex-h">Experiments <span class="count">4</span></h2>
+        <span class="chips" role="group" aria-label="Show">
+          <button type="button" aria-pressed="true">Off 3</button>
+          <button type="button" aria-pressed="true">On for me 1</button>
+          <button type="button" aria-pressed="false">Promoted 0</button>
+        </span>
+        <span class="src">experiments.json</span>
+      </div>
+      <table class="t">
+        <thead><tr><th scope="col">Experiment</th><th scope="col">Variant</th><th scope="col">Where it runs</th><th scope="col">Builds it</th><th scope="col">State</th><th scope="col"><span class="vh">Promote</span></th></tr></thead>
+        <tbody>
+            <tr><td class="req"><b>Contact card, licence-image style</b><br><span class="muted small">One card per person drawn from the CRM schema (R15).</span></td><td><select class="var" aria-label="Variant of Contact card, licence-image style"><option>A: card</option><option>B: card + timeline</option><option>C: one page</option></select></td><td><span class="apart">repository code</span></td><td class="who">designer, ux</td><td><button type="button" class="sw" aria-pressed="true">On for me</button></td><td><button type="button" class="ghost">Ask to promote</button></td></tr>
+            <tr><td class="req"><b>Record a debrief</b><br><span class="muted small">A voice note next to Write a message, into the vault (R15).</span></td><td><span class="muted small">one variant</span></td><td><span class="apart">repository code</span></td><td class="who">llm-dev</td><td><button type="button" class="sw" aria-pressed="false">On for me</button></td><td><button type="button" class="ghost">Ask to promote</button></td></tr>
+            <tr><td class="req"><b>Messages to the team</b><br><span class="muted small">An append lane in a vault as messaging, from Admin (A6).</span></td><td><span class="muted small">one variant</span></td><td><span class="apart">runs apart from your vault keys</span></td><td class="who">llm-dev</td><td><button type="button" class="sw" aria-pressed="false">On for me</button></td><td><button type="button" class="ghost">Ask to promote</button></td></tr>
+            <tr><td class="req"><b>Ask drawer as a side pane</b><br><span class="muted small">Ask and Feedback in one resizable drawer (R1).</span></td><td><select class="var" aria-label="Variant of Ask drawer as a side pane"><option>Push</option><option>Over</option></select></td><td><span class="apart">repository code</span></td><td class="who">llm-dev, designer</td><td><button type="button" class="sw" aria-pressed="false">On for me</button></td><td><button type="button" class="ghost">Ask to promote</button></td></tr>
+        </tbody>
+      </table>
+      <p class="foot muted">"Ask to promote" sends a Feedback item naming the experiment and its variant; it then shows in Your requests until the keeper merges it as default on.</p>
+    </section>
+    <section class="block" aria-labelledby="tag-h">
+      <div class="b-head"><h2 class="sec" id="tag-h">How a switched-on experiment shows in the app</h2></div>
+      <p class="foot">Where it appears, a small tag beside its title: <span class="tag-exp">Experiment</span> with "Turn off" next to it. Code loaded from a vault opens in a sandboxed frame with its own origin and says so: <span class="tag-exp">Experiment</span> <span class="apart">runs apart from your vault keys</span>.</p>
+    </section>
+  </main>
+</div>
+
+<aside class="edge" aria-label="Drawer tabs">
+  <button type="button" id="t-ask" aria-controls="drawer" aria-expanded="false"><svg aria-hidden="true"><use href="#i-ask"/></svg>Ask<span class="dot" hidden></span></button>
+  <button type="button" id="t-fb" aria-controls="drawer" aria-expanded="false"><svg aria-hidden="true"><use href="#i-fb"/></svg>Feedback<span class="dot" id="fb-dot" hidden></span></button>
+</aside>
+
+<aside class="drawer" id="drawer" aria-label="Ask and Feedback" hidden>
+  <button type="button" class="handle" id="handle" role="separator" aria-orientation="vertical" aria-label="Drawer width" aria-valuemin="320" aria-valuemax="760" aria-valuenow="420"></button>
+  <div class="d-head">
+    <span class="switch" role="tablist" aria-label="Drawer" id="d-switch"><button type="button" role="tab" id="h-ask" aria-selected="true" aria-controls="drawer">Ask</button><button type="button" role="tab" id="h-fb" aria-selected="false" aria-controls="drawer" tabindex="-1">Feedback</button></span><span class="sp"></span>
+    <button type="button" class="ghost" id="d-new">New chat</button>
+    <button type="button" class="x" id="d-close" aria-label="Close drawer">&times;</button>
+  </div>
+  <details class="send panel" data-p="ask">
+    <summary>What goes with your question (2 ticked)</summary>
+    <label><input type="checkbox" checked> This page (Admin overview)</label>
+    <label><input type="checkbox" checked> Your requests (12)</label>
+    <label><input type="checkbox"> The CRM's agents (team.json)</label>
+  </details>
+  <p class="status-row" id="d-status">on this device, nothing sent</p>
+  <div class="d-body">
+    <div class="panel sugg" data-p="ask">
+      <button type="button">Which of my requests have not moved today?</button>
+      <button type="button">What is blocking the patches A to I?</button>
+      <button type="button">Which decisions are overdue, oldest first?</button>
+    </div>
+    <div class="panel" data-p="fb" hidden>
+      <label class="blk" for="fb-t">What should change on this page?</label>
+      <textarea id="fb-t" rows="6"></textarea>
+      <p class="muted small">Signed and sealed to the keeper. Paste a screenshot with Ctrl+V. Closing keeps your draft.</p>
+    </div>
+  </div>
+  <div class="d-foot panel" data-p="ask">
+    <label class="vh" for="ask-q">Your question</label>
+    <textarea id="ask-q" placeholder="Ask about your requests, decisions or the team"></textarea>
+    <div class="r"><span class="model">Model: the browser's own, on this device, cost 0</span><button type="button" class="primary">Ask</button></div>
+  </div>
+  <div class="d-foot panel" data-p="fb" hidden>
+    <div class="r"><button type="button" class="ghost" id="fb-clear">Clear</button><button type="button" class="primary">Send feedback</button></div>
+  </div>
+</aside>
+
+<footer class="spec" aria-labelledby="spec-h">
+  <h2 id="spec-h">Spec: /admin/experiments/ (R13; flows E1 to E4, ux gen 3 sections 8 and 9)</h2>
+  <ul>
+    <li>Owner only. One row per experiment: name and one line, variant picker (two or three variants, his words "2 or 3 views"), where it runs, who builds it, a switch "On for me" (aria-pressed, kept in this browser), "Ask to promote".</li>
+    <li>Filter chips: Off, On for me, Promoted; the address keeps them.</li>
+    <li>Rows from 561 px of content width, cards below. Density follows the section's switch.</li>
+    <li>In the app: a dashed "Experiment" tag beside the feature's title, with "Turn off". Vault-loaded code: a sandboxed frame without allow-same-origin, never on the origin that holds keys or tokens (cl-2.security F-B1); the tag says "runs apart from your vault keys".</li>
+    <li>Promoted: only as signed, versioned files in the repository, reviewed like any change; the row moves under Promoted and the tag goes.</li>
+    <li>Source: experiments.json (id, title, line, owner, default, variants, runs_apart); a test checks every toggle in the code has a row.</li>
+  </ul>
+</footer>
+
+<script src="drawer.js"></script>
+</body>
+</html>

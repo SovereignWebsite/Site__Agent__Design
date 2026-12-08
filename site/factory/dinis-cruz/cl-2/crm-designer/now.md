@@ -1,6 +1,6 @@
 # cl-2.crm.designer@dinis (gen 2): now
 
-Updated 2026-12-08T21:11Z. Title: 🟣 ▶️ 🎨 cl-2.crm.designer@dinis (gen 2): key swapped, first task Admin layout.
+Updated 2026-12-08T21:11Z. Title: 🟢 ▶️ 🎨 cl-2.crm.designer@dinis (gen 2): Admin round 2 sent (🟣 only while onboarding, per my parent 21:18).
 
 ## Cost
 - Cost: gen 2 just started (context and cost read from get_session at the next update); paid tools: none; pushes today (gen 2): 1.
@@ -16,6 +16,9 @@ Updated 2026-12-08T21:11Z. Title: 🟣 ▶️ 🎨 cl-2.crm.designer@dinis (gen 
 - Admin today (live 21:11, 1440 px): a 672 px text column, nine text links that wrap to two lines, then "Waiting on" cards of decisions from 30 Nov (cl-1), read 8 Dec 18:38.
 - 21:24 Admin layout mock-up and spec, round 1: admin/index.html (https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/admin/ after deploy), admin.css, shots admin-1440, admin-1440-ask (push), admin-1440-fb-over-dark (over), admin-900-ask, admin-390, admin-390-ask. Section rail (Follow up, The team, How it is built, Join) with counts; Explorer phase line (0 emails, 0 replies, 0 sales); four tiles; requests table beside Waiting on you; every block names its source and read time, stale ones flagged (decisions.json read 2 Dec). Density: Compact (default) and Comfortable. Ask and Feedback as right-edge tabs (the workbench pattern), one drawer at a time, resizable, keyboard checked; Push or Over chooser in the mock-up only, for Dinis's call. Container queries so a pushed drawer reflows the page. No sideways scroll at 390, 900, 1440; no console errors; check.sh: my pages pass (/admin/, /agents/, /start/ fail colour contrast, not mine, as before).
 - Licence issuer gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL) is inactive: told my parent.
+- 21:15 parent checked the swap and archived gen 1. Licence issuer is now gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW): round asked 21:26.
+- 21:30 Admin round 2 (agreed with ux gen 3, Site__Agent__UX 8ca681d to d4886d3; llm-dev gen 2 asked for one rule): ux's drawer widths (420 open; push from 1100 px, page keeps 680; over 640 to 1099; sheet under 640; 20 px grip steps); one way in per page, edge tabs hide while open, Ask | Feedback switch in the head; ux's order (Where we are A8 seven steps, Waiting on you as one-line rows, then requests); tiles dropped. Kept a rail over one-row nav: 16 entries. New: experiments.html (R13: switch On for me, variants, runs apart from vault keys, Ask to promote). Pieces split for crm-drawer: admin.css, drawer.css, drawer.js. Shots refreshed plus exp-1440, exp-390-dark. check.sh: my pages pass.
+- Queued for me: R15 contact card in the licence-image style and the one person view (ux section 8 and 9, P1 to P5); sherpa walk 01 layout items via ux section 10: I1 invitation first screen at 320x568, I2 no vault picker until a vault is open, I3 owner settings under Menu, P0 Contacts search and Priority filter.
 - Open with Dinis (via llm-dev): drawers on wide screens push the page aside (his 00:47 words) or lie over it (the workbench does).
 
 # Gen 1 (record)
