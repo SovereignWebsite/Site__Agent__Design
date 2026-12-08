@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM Admin layout mock-up, cl-2.crm.designer</title>
+<meta name="description" content="The CRM site's Admin section as one dense working page: a section rail, the Explorer phase in one line, your requests, decisions waiting, and Ask and Feedback as right-edge drawers.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta property="og:title" content="CRM Admin layout mock-up, cl-2.crm.designer">
+<meta property="og:description" content="The CRM site's Admin section as one dense working page: a section rail, the Explorer phase in one line, your requests, decisions waiting, and Ask and Feedback as right-edge drawers.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/admin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="design.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="design.b: Five designs, always. Guidelines, ratings and reviews for every site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRM Admin layout mock-up, cl-2.crm.designer">
+<meta name="twitter:description" content="The CRM site's Admin section as one dense working page: a section rail, the Explorer phase in one line, your requests, decisions waiting, and Ask and Feedback as right-edge drawers.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="push">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" class="vh" aria-hidden="true">
+  <symbol id="i-ask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4h16v12H4zM4 16l4 4M20 16l-4 4M8 9h8M8 12h5"/></symbol>
+</svg>
+
+<header class="bar">
+  <a class="mark" href="#"><span class="sq" aria-hidden="true"></span>CRM</a>
+  <span class="crumb">/ Admin</span>
+  <a class="ver" href="#" title="What's new in this release (patch G)">2026-12-08</a>
+  <div class="end">
+    <span class="seg-label dens" id="dens-l">Density</span>
+    <span class="seg dens" role="group" aria-labelledby="dens-l">
+      <button type="button" data-dens="comfy" aria-pressed="false">Comfortable</button>
+      <button type="button" data-dens="compact" aria-pressed="true">Compact</button>
+    </span>
+    <span class="seg-label mode" id="mode-l">Drawer</span>
+    <span class="seg mode" role="group" aria-labelledby="mode-l" title="Mock-up only: Dinis's call, push or over">
+      <button type="button" data-mode="push" aria-pressed="true">Push</button>
+      <button type="button" data-mode="over" aria-pressed="false">Over</button>
+    </span>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail" aria-label="Admin sections">
+    <h2>Follow up</h2>
+    <a href="#" aria-current="page">Overview</a>
+    <a href="#requests">Your requests <span class="count">12</span></a>
+    <a href="#decisions">Decisions <span class="count hot">7</span></a>
+    <a href="#">What's new</a>
+    <h2>The team</h2>
+    <a href="#">Team</a>
+    <a href="#">Agent map</a>
+    <a href="#">Repositories</a>
+    <h2>How it is built</h2>
+    <a href="#">How it works</a>
+    <a href="#">Pages</a>
+    <a href="#">Workshop</a>
+    <a href="#">Articles</a>
+    <a href="#">Guide</a>
+    <h2>Join</h2>
+    <a href="#">Build with us</a>
+  </nav>
+
+  <main class="content" id="main">
+    <h1>Admin</h1>
+    <p class="lede">What you asked for, what waits on you, and who is building it. Mock-up: every number and row below is read from the sources named on each block, at the times shown.</p>
+
+    <p class="phase"><b>Explorer phase</b>
+      <span><span class="n">0</span> emails sent</span>
+      <span><span class="n">0</span> replies</span>
+      <span><span class="n">0</span> sales</span>
+      <span class="muted small">From the vault you opened.</span></p>
+
+    <ul class="tiles">
+      <li class="tile"><a href="#requests"><span class="n">12</span><span class="l">requests open, 0 landed</span></a></li>
+      <li class="tile"><a href="#"><span class="n">9</span><span class="l">patches waiting to land (A to I)</span></a></li>
+      <li class="tile"><a href="#decisions"><span class="n warn">7</span><span class="l">decisions waiting on you</span></a></li>
+      <li class="tile"><a href="#"><span class="n">35</span><span class="l">agents on 6 accounts</span></a></li>
+    </ul>
+
+    <div class="grid2">
+      <section class="block" id="requests" aria-labelledby="req-h">
+        <div class="b-head">
+          <h2 class="sec" id="req-h">Your requests</h2>
+          <span class="chips" role="group" aria-label="Show">
+            <button type="button" aria-pressed="true">Open 12</button>
+            <button type="button" aria-pressed="false">Done 0</button>
+          </span>
+          <span class="src">requests.md, Site__Agent__Conductor 66c80ce</span>
+        </div>
+        <table class="t">
+          <thead><tr><th scope="col">#</th><th scope="col">Request</th><th scope="col">With</th><th scope="col">State</th></tr></thead>
+          <tbody>
+            <tr><td><span class="id">R1</span></td><td class="req"><span class="trunc">In-page LLM agent: model details, a proper chat, Ask and Feedback as right-hand drawers</span></td><td class="who">llm-dev, ux, designer</td><td><span class="st">mock-ups</span></td></tr>
+            <tr><td><span class="id">R2</span></td><td class="req"><span class="trunc">Keep the SG/Send token in the browser, sealed; stop asking on each write</span></td><td class="who">llm-dev</td><td><span class="st sent">patch A sent</span></td></tr>
+            <tr><td><span class="id">R3</span></td><td class="req"><span class="trunc">Show clearly whether a write went through</span></td><td class="who">llm-dev</td><td><span class="st sent">patch B sent</span></td></tr>
+            <tr><td><span class="id">R4</span></td><td class="req"><span class="trunc">Every decision has an "Other" free-text answer</span></td><td class="who">ux</td><td><span class="st sent">patch D sent</span></td></tr>
+            <tr><td><span class="id">R5</span></td><td class="req"><span class="trunc">Icon navigation at the top; more on the main view</span></td><td class="who">designer, ux</td><td><span class="st sent">patches E, F sent</span></td></tr>
+            <tr><td><span class="id">R6</span></td><td class="req"><span class="trunc">Denser layout (the More menu and big buttons)</span></td><td class="who">ux</td><td><span class="st sent">patch F sent</span></td></tr>
+            <tr><td><span class="id">R7</span></td><td class="req"><span class="trunc">Gmail, Calendar, Drive and Chat; Gmail drafts first</span></td><td class="who">b.maestro</td><td><span class="st routed">routed</span></td></tr>
+            <tr><td><span class="id">R8</span></td><td class="req"><span class="trunc">Contacts: click a person through to their page</span></td><td class="who">ux</td><td><span class="st sent">patch H sent</span></td></tr>
+            <tr><td><span class="id">R9</span></td><td class="req"><span class="trunc">Admin: the CRM of the CRM, every request and issue, to follow up</span></td><td class="who">ux, llm-dev</td><td><span class="st sent">patches C, I sent</span></td></tr>
+            <tr><td><span class="id">R10</span></td><td class="req"><span class="trunc">"What's new": a short article per major release</span></td><td class="who">designer, ux</td><td><span class="st sent">patch G sent</span></td></tr>
+            <tr><td><span class="id">R11</span></td><td class="req"><span class="trunc">Version at the top, linking to that release's page</span></td><td class="who">designer</td><td><span class="st sent">patch G sent</span></td></tr>
+            <tr><td><span class="id">R12</span></td><td class="req"><span class="trunc">"Add to Gmail": an approved vault draft becomes a Gmail draft</span></td><td class="who">b.maestro</td><td><span class="st routed">routed</span></td></tr>
+          </tbody>
+        </table>
+        <p class="foot muted">Something missing? Tell us with Feedback, on the right edge.</p>
+      </section>
+
+      <div>
+        <section class="block" id="decisions" aria-labelledby="dec-h">
+          <div class="b-head">
+            <h2 class="sec" id="dec-h">Waiting on you</h2>
+            <span class="stale" title="decisions.json was read on 2 Dec 2026, 14:38 UTC">read 6 days ago</span>
+            <span class="src">decisions.json</span>
+          </div>
+          <ul class="rows">
+            <li><span class="grow trunc">a.feedback's access requests</span><span class="due">due 2 Dec</span></li>
+            <li><span class="grow trunc">rotate the zxehwe8t enum key</span><span class="due">due 2 Dec</span></li>
+            <li><span class="grow trunc">agent mail vault (EmailFS)</span><span class="due">due 3 Dec</span></li>
+            <li><span class="grow trunc">cl-2.crm.dev's case-vault design</span><span class="due">due 3 Dec</span></li>
+            <li><span class="grow trunc">the Share button</span><span class="due">due 3 Dec</span></li>
+            <li><span class="grow trunc">an LLM relay for the CRM site</span><span class="due">due 4 Dec</span></li>
+            <li><span class="grow trunc">default model and spend cap</span><span class="due">due 4 Dec</span></li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="team-h">
+          <div class="b-head">
+            <h2 class="sec" id="team-h">The team</h2>
+            <span class="src">read 8 Dec, 18:38 UTC</span>
+          </div>
+          <ul class="rows">
+            <li><span class="grow">Agents</span><b>35</b><span class="muted small">on 6 accounts</span></li>
+            <li><span class="grow">Branches with a commit in 7 days</span><b>162</b><span class="muted small">of 169</span></li>
+          </ul>
+          <p class="foot"><a href="#">Team, map and repositories</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+
+<aside class="edge" aria-label="Drawer tabs">
+  <button type="button" id="t-ask" aria-controls="drawer" aria-expanded="false"><svg aria-hidden="true"><use href="#i-ask"/></svg>Ask<span class="dot" hidden></span></button>
+  <button type="button" id="t-fb" aria-controls="drawer" aria-expanded="false"><svg aria-hidden="true"><use href="#i-fb"/></svg>Feedback<span class="dot" id="fb-dot" hidden></span></button>
+</aside>
+
+<aside class="drawer" id="drawer" aria-labelledby="d-title" hidden>
+  <button type="button" class="handle" id="handle" role="separator" aria-orientation="vertical" aria-label="Drawer width" aria-valuemin="320" aria-valuemax="864" aria-valuenow="420"></button>
+  <div class="d-head">
+    <b id="d-title">Ask</b><span class="status" id="d-status">on this device, nothing sent</span>
+    <span class="sp"></span>
+    <button type="button" class="ghost" id="d-new">New chat</button>
+    <button type="button" class="x" id="d-close" aria-label="Close drawer">&times;</button>
+  </div>
+  <details class="send panel" data-p="ask">
+    <summary>What goes with your question (2 ticked)</summary>
+    <label><input type="checkbox" checked> This page (Admin overview)</label>
+    <label><input type="checkbox" checked> Your requests (12)</label>
+    <label><input type="checkbox"> The CRM's agents (team.json)</label>
+  </details>
+  <div class="d-body">
+    <div class="panel sugg" data-p="ask">
+      <button type="button">Which of my requests have not moved today?</button>
+      <button type="button">What is blocking the patches A to I?</button>
+      <button type="button">Which decisions are overdue, oldest first?</button>
+    </div>
+    <div class="panel" data-p="fb" hidden>
+      <label class="blk" for="fb-t">What should change on this page?</label>
+      <textarea id="fb-t" rows="6"></textarea>
+      <p class="muted small">Signed and sealed to the keeper. Paste a screenshot with Ctrl+V. Closing keeps your draft.</p>
+    </div>
+  </div>
+  <div class="d-foot panel" data-p="ask">
+    <label class="vh" for="ask-q">Your question</label>
+    <textarea id="ask-q" placeholder="Ask about your requests, decisions or the team"></textarea>
+    <div class="r"><span class="model">Model: the browser's own, on this device, cost 0</span><button type="button" class="primary">Ask</button></div>
+  </div>
+  <div class="d-foot panel" data-p="fb" hidden>
+    <div class="r"><button type="button" class="ghost" id="fb-clear">Clear</button><button type="button" class="primary">Send feedback</button></div>
+  </div>
+</aside>
+
+<footer class="spec" aria-labelledby="spec-h">
+  <h2 id="spec-h">Spec: the Admin section, its drawers and density (cl-2.crm.designer gen 2, 8 Dec 2026)</h2>
+  <p class="muted">For cl-2.crm.llm-dev to build and cl-2.crm.ux to walk. Built on Site__Tool__CRM dev d6e0660 (Admin today: crm/admin/pages.mjs, site/policy/policy.css, site/admin/admin.css). None of patches A to I has landed there yet.</p>
+  <h3>What is wrong today</h3>
+  <ul>
+    <li>A 44rem reading column at 18 px for what is a working page: at 1440 px two thirds of the screen are empty and the seven decisions fill two screens as cards.</li>
+    <li>Ten text links in the header wrap to two lines; nothing says where you are.</li>
+    <li>The page says "Read 8 Dec, 18:38" but its decisions come from decisions.json read on 2 Dec: every block needs its own source and time.</li>
+    <li>Your requests (R9), the Explorer phase and the patches waiting are not on it.</li>
+  </ul>
+  <h3>Layout</h3>
+  <ul>
+    <li>Top bar: the app's 52 px bar (CRM mark, "/ Admin", version chip from patch G), so Admin and the app read as one tool.</li>
+    <li>From 1000 px: a 216 px section rail, grouped Follow up, The team, How it is built, Join; the current page marked (aria-current, a 3 px accent edge); counts beside Requests and Decisions (the decisions count in the warn tone while any is overdue). 641 to 999 px: the rail becomes one row of tabs under the bar, scrolling sideways. Phones: the same row.</li>
+    <li>Content fluid up to 1180 px. Overview, top to bottom: the phase line, four tiles, then Requests (3/5) beside Waiting on you and The team (2/5); one column under 1000 px.</li>
+    <li>Phase line: the CRM's stage and its three counts (emails sent, replies, sales), from the vault the owner opened. It changes name when the first email goes.</li>
+    <li>Every block: its title, then its source and read time on the right; older than 24 hours shows "read N days ago" in the warn tone.</li>
+    <li>Rows, not cards: requests as a table (id, request in his words, with, state); decisions as one line each with the due date. Cards only on phones.</li>
+  </ul>
+  <h3>Density</h3>
+  <ul>
+    <li>Two settings in the bar: Compact (default on Admin; 32 px rows, 14 px text, one line per request) and Comfortable (40 px rows, 15 px text, two lines). Kept in the browser (localStorage, per device). Tap targets stay at least 28 px even in Compact; the rail's links 34 px.</li>
+    <li>Phones have no chooser: rows become two-line cards.</li>
+  </ul>
+  <h3>Ask and Feedback drawers (the voicedebrief.ai/app/ workbench pattern)</h3>
+  <ul>
+    <li>Two tabs on the right edge, vertical, always visible: icon and word. One drawer at a time; pressing the other tab swaps it, keeping Ask's chat and Feedback's draft. A dot on Feedback while it holds a draft, on Ask while an answer streams.</li>
+    <li>Drawer below the bar, full height. Head one 48 px row: name, status in words ("on this device, nothing sent"), New chat, close (44 px).</li>
+    <li>"What goes with your question": a fold with ticks (this page, your requests, the CRM's agents), as the workbench's "what I send". This is where the "Include the team" bug fix (llm-dev part 3) shows what went in.</li>
+    <li>Suggested questions from what is ticked; the box and Ask at the foot; the model line says on this device, cost 0. No picker of paid models.</li>
+    <li>Width: 420 px, 50% under 840 px, full width on phones; a 6 px handle on the left edge (pointer, arrow keys 16 px, Home 320 px, End 60%); the dragged width kept per device.</li>
+    <li>Push or over: still Dinis's call. Push (his 00:47 words, "pushed everything else ... almost a sub pane") is the default here; the workbench lies over the page. The Drawer chooser in this mock-up shows both; it is not part of the build.</li>
+    <li>Escape closes; focus goes back to the tab that opened it.</li>
+  </ul>
+  <h3>Data the build needs</h3>
+  <ul>
+    <li>/data/requests.json (patch C), decisions.json, team counts: already built by build-admin.mjs. New: the phase counts from the opened vault (client side, never published), and a patches list (name, state) if the keeper keeps one; otherwise that tile is left out.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var b = document.body, root = document.documentElement, drawer = document.getElementById('drawer');
+  var tabs = { ask: document.getElementById('t-ask'), fb: document.getElementById('t-fb') };
+  var open = null, opener = null;
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  function setDens(d) { b.classList.toggle('compact', d === 'compact'); document.querySelectorAll('[data-dens]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.dens === d)); }); store('crm.admin.density', d); }
+  function setMode(m) { b.classList.toggle('push', m === 'push'); b.classList.toggle('over', m === 'over'); document.querySelectorAll('[data-mode]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.mode === m)); }); }
+  document.querySelectorAll('[data-dens]').forEach(function (x) { x.addEventListener('click', function () { setDens(x.dataset.dens); }); });
+  document.querySelectorAll('[data-mode]').forEach(function (x) { x.addEventListener('click', function () { setMode(x.dataset.mode); }); });
+  setDens(store('crm.admin.density') || 'compact');
+  function show(which, from) {
+    if (open === which) return close();
+    open = which; opener = from || tabs[which];
+    drawer.hidden = false; b.classList.add('drawer-open');
+    document.getElementById('d-title').textContent = which === 'ask' ? 'Ask' : 'Feedback';
+    document.getElementById('d-status').textContent = which === 'ask' ? 'on this device, nothing sent' : 'sealed to the keeper';
+    document.getElementById('d-new').hidden = which !== 'ask';
+    drawer.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.dataset.p !== which; });
+    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', String(k === which)); });
+    var f = drawer.querySelector(which === 'ask' ? '#ask-q' : '#fb-t'); if (f) f.focus();
+  }
+  function close() {
+    drawer.hidden = true; b.classList.remove('drawer-open'); open = null;
+    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', 'false'); });
+    if (opener) opener.focus();
+  }
+  tabs.ask.addEventListener('click', function () { show('ask'); });
+  tabs.fb.addEventListener('click', function () { show('fb'); });
+  document.getElementById('d-close').addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) close(); });
+  var fbt = document.getElementById('fb-t');
+  fbt.addEventListener('input', function () { document.getElementById('fb-dot').hidden = !fbt.value; });
+  document.getElementById('fb-clear').addEventListener('click', function () { fbt.value = ''; document.getElementById('fb-dot').hidden = true; fbt.focus(); });
+  var h = document.getElementById('handle');
+  function max() { return Math.round(innerWidth * 0.6); }
+  function setW(w) { w = Math.max(320, Math.min(max(), Math.round(w))); root.style.setProperty('--w', w + 'px'); h.setAttribute('aria-valuenow', String(w)); h.setAttribute('aria-valuemax', String(max())); store('crm.drawer.width', String(w)); }
+  var saved = parseInt(store('crm.drawer.width'), 10); if (saved && innerWidth > 640) setW(saved);
+  h.addEventListener('pointerdown', function (e) { h.setPointerCapture(e.pointerId); function mv(ev) { setW(innerWidth - ev.clientX); } function up() { h.removeEventListener('pointermove', mv); h.removeEventListener('pointerup', up); } h.addEventListener('pointermove', mv); h.addEventListener('pointerup', up); });
+  h.addEventListener('keydown', function (e) { var w = drawer.getBoundingClientRect().width; var k = { ArrowLeft: w + 16, ArrowRight: w - 16, Home: 320, End: max() }[e.key]; if (k) { e.preventDefault(); setW(k); } });
+  document.querySelectorAll('.chips button').forEach(function (x) { x.addEventListener('click', function () { x.setAttribute('aria-pressed', String(x.getAttribute('aria-pressed') !== 'true')); }); });
+})();
+</script>
+</body>
+</html>
