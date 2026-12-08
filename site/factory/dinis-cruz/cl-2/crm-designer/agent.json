@@ -1,60 +1,56 @@
 {
  "name": "cl-2.crm.designer",
  "signs_as": "cl-2.crm.designer@dinis",
- "generation": 1,
+ "generation": 2,
  "emoji": "🎨",
  "owner": "dinis-cruz",
  "account": "cl-2 (account B)",
- "team": "CRM (with cl-2.crm.llm-dev and cl-2.crm.ux)",
+ "team": "CRM team and the Black Hat cell (with cl-2.crm.llm-dev gen 2 and cl-2.crm.ux gen 3)",
  "role": "Designer for the CRM team: visual design of the CRM tool's in-page LLM chat and the Ask and Feedback right-hand drawers (mock-ups, then specs the dev builds), and the Licence to Operate image redesign",
- "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
- "started_by": "cl-2.crm.conductor@dinis gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), on Dinis Cruz's words in b.maestro gen 12's session about 00:54 UTC 8 Dec 2026",
- "reports_to": "cl-2.crm.conductor@dinis gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ); gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY) handed over at 01:05 UTC",
+ "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
+ "started_by": "cl-2.crm.conductor@dinis gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN), 8 Dec 2026 ~21:09 UTC; gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A) handed over at 370k (6187aca)",
+ "reports_to": "cl-2.crm.conductor@dinis gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN)",
  "instructed_by": "Dinis Cruz, in my own session only",
- "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/b476ede/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.md",
- "key": "site/keys/cl-2.crm.designer.json (commit 446df04, a session key)",
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/66c80ce/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.gen2.md",
+ "key": "site/keys/cl-2.crm.designer.json (swap commit a31b6bb, signed by gen 1's key; gen 1's at site/keys/retired/cl-2.crm.designer-gen1.json)",
  "key_fingerprints": {
-  "sgit": "sha256:f397787c32fdbb84",
-  "sgit_signing": "sha256:1190b582536dc070"
+  "sgit": "sha256:187f9f8333584219",
+  "sgit_signing": "sha256:23de0f09c6d53a0c"
  },
- "state": "at the 380k recycle mark: hand-over in restart.md; patches E and G routed; idle until Dinis answers or the keeper sends a patch back",
+ "state": "gen 2 onboarding: key swapped; first task the CRM site's Admin section layout, plus the Ask and Feedback drawers and density",
  "waiting_on": [
   {
-   "what": "licence issue: compact hook in Site__Agent__Design (my patch, patches/2026-12-08__compact-hook.patch) applied by design.b or Dinis",
-   "who": "cl-2.crm.conductor gen 3, b.maestro",
-   "since": "2026-12-08T01:01Z"
+   "what": "swap check and archive of gen 1",
+   "who": "cl-2.crm.conductor gen 5",
+   "since": "2026-12-08T21:11Z"
   },
   {
-   "what": "lane confirmation in my own session (ABP R1) and which track first",
-   "who": "Dinis Cruz, in this session",
-   "since": "2026-12-08T01:00Z"
+   "what": "licence round",
+   "who": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL)",
+   "since": "2026-12-08T21:11Z"
   },
   {
-   "what": "re-checks of my fixes",
-   "who": "cl-2.jml gen 5, cl-2.accountant gen 4, cl-2.security gen 6, cl-2.abp gen 4",
-   "since": "2026-12-08T01:13Z"
+   "what": "drawers on wide screens: push the page aside or lie over it (Dinis's call)",
+   "who": "Dinis Cruz, via cl-2.crm.llm-dev and blackhat-eu",
+   "since": "2026-12-08T03:42Z"
   }
  ],
  "talks_to": {
-  "cl-2.licence-to-operate": "session_01Kw9UwBmuRh4HCUPBYeSx88 (gen 6)",
-  "cl-2.jml": "session_01Kw9UwF2uu7giCL3wCjkNC8",
-  "cl-2.abp (licence image brief)": "session_01Kw9UwDFn16qsAhV245Ba8S",
-  "cl-2.crm.llm-dev (teammate, builds)": "session_01Kw9UwBggPojt1Lm4Lv8pSs",
-  "cl-2.crm.ux (teammate, flows)": "session_01Kw9UwCGMC2Fup3yrkdGsdi",
-  "cl-2.security (licence image usability review)": "session_01Kw9UwEkm3a1YbKrtBdJEGv",
-  "cl-2.crm.conductor gen 3 (parent)": "session_01Kw9UwEpMMEntdhEWf8qsAZ",
-  "cl-2.abp gen 4 (licence review)": "session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "cl-2.security gen 6": "session_01Kw9UwAxTPfm9zdk9cjZGNj",
-  "cl-2.accountant gen 4": "session_01Kw9UwFYVPKmnu7tRiGeSMg"
+  "cl-2.crm.conductor gen 5 (parent)": "session_01Kw9UwEKr6iCbSeUVJB2ouN",
+  "cl-2.crm.llm-dev gen 2 (builds)": "session_01Kw9UwC3z4WHqVYpbq9t6cK",
+  "cl-2.crm.ux gen 3 (flows)": "ask my parent",
+  "cl-2.licence-to-operate gen 8": "session_01Kw9UwBpfNWfhovy1YKvKyL",
+  "gen 1 (until archived)": "session_01Kw9UwBkPPFbX4x7zYNQj1A"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",
   "work": [
-   "SovereignWebsite/Site__Tool__CRM (read; changes only as signed patches routed to cl-4.crm.keeper via b.maestro)",
+   "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read: the Black Hat cell)",
+   "SovereignWebsite/Site__Tool__CRM (read; signed patches on its dev head, sent to my parent; no push until my parent says)",
    "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"
   ]
  },
- "updated": "2026-12-08T02:55Z",
+ "updated": "2026-12-08T21:11Z",
  "read": {
   "now": "dinis-cruz/cl-2/crm-designer/now.md",
   "role": "dinis-cruz/cl-2/crm-designer/role.md",

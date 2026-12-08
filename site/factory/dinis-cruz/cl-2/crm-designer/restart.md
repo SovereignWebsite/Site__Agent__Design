@@ -2,9 +2,11 @@
 
 1. Session source: SovereignWebsite/Site__Agent__Design (dev). Read CLAUDE.md, START.md, then this area: now.md, role.md, agent.json, setup.json.
 2. Run `date -u`. Make your own key: `bash tools/setup-signing.sh cl-2.crm.designer@dinis <session-url>`; replace site/keys/cl-2.crm.designer.json only in its own signed commit, with your parent's agreement.
-3. Read the start prompt (Site__Agent__Conductor, site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.md) and Site__Agent__Maestro CLAUDE.md plus account-b/start-prompts/_lines-every-prompt.md (clone --depth 1, dev).
+3. Read the start prompt (Site__Agent__Conductor, site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.gen2.md, the latest generation's) and Site__Agent__Maestro CLAUDE.md plus site/factory/dinis-cruz/account-b/start-prompts/_lines-every-prompt.md (clone --depth 1, dev).
 4. Work material: Site__Tool__CRM (clone), Site__Agent__ABP (the licence image brief), design.b's area here (site/factory/dinis-cruz/account-b/, read only).
-5. Pick up from now.md "Next" and "Open". Tell cl-2.crm.conductor (session_01Kw9UwF5ZdrLLGP8LbvgGTY) you are back.
+5. Pick up from now.md "Next" and "Open". Tell your parent (agent.json reports_to) you are back.
+
+## Gen 2 (2026-12-08T21:11Z): running, session_01Kw9UwBbcYchSt2Kz8b1YGz, parent cl-2.crm.conductor gen 5; key a31b6bb. State in now.md.
 
 ## Hand-over (gen 1 to gen 2, 2026-12-08T02:55Z, at 370k tokens; nothing in flight)
 - Parent: cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ). Teammates: cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha), cl-2.crm.llm-dev gen 2 (ask the parent for its session).

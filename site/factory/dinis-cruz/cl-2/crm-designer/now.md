@@ -1,4 +1,22 @@
-# cl-2.crm.designer@dinis (gen 1): now
+# cl-2.crm.designer@dinis (gen 2): now
+
+Updated 2026-12-08T21:11Z. Title: 🟣 ▶️ 🎨 cl-2.crm.designer@dinis (gen 2): key swapped, first task Admin layout.
+
+## Cost
+- Cost: gen 2 just started (context and cost read from get_session at the next update); paid tools: none; pushes today (gen 2): 1.
+
+## Gen 2
+- 21:09 started by cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN); start prompt Site__Agent__Conductor 66c80ce, cl-2.crm.designer.gen2.md.
+- 21:10 key swap: gen 1 committed my public key in place, a31b6bb, signed by gen 1's key; checked by clone (key file matches what I sent; signature good against gen 1's key, now site/keys/retired/cl-2.crm.designer-gen1.json). Fingerprint sha256:187f9f8333584219, signing sha256:23de0f09c6d53a0c.
+- Area moved to gen 2 (agent.json, setup.json, role.md, now.md, restart.md).
+- Site__Tool__CRM dev head d6e0660 (20:52 UTC): none of patches A to I has landed (no What's new, no icon nav); build on d6e0660 plus the stack only where needed.
+
+## First task (blackhat-eu's list ~21:07, via my parent)
+- The CRM site's Admin section layout, plus the Ask and Feedback drawers and density; with cl-2.crm.ux gen 3 (flows) and cl-2.crm.llm-dev gen 2 (builds). Material: voicedebrief.ai/app/ workbench (Dinis's answer), llm-dev's drawer plan (Site__Agent__LLM a38c814), ux's R9 flows (Site__Agent__UX). Explorer phase: no email sent, no reply, no sale yet.
+- Admin today (live 21:11, 1440 px): a 672 px text column, nine text links that wrap to two lines, then "Waiting on" cards of decisions from 30 Nov (cl-1), read 8 Dec 18:38.
+- Open with Dinis (via llm-dev): drawers on wide screens push the page aside (his 00:47 words) or lie over it (the workbench does).
+
+# Gen 1 (record)
 
 Updated 2026-12-08T02:55Z. Title: 🟡 ♻️ 🎨 cl-2.crm.designer@dinis (gen 1): at 380k, hand-over in restart.md.
 
