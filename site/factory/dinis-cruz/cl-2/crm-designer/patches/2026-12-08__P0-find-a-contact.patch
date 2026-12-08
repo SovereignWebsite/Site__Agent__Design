@@ -1,4 +1,4 @@
-From d99e41cea0684398f028914f72026ffc1d45851b Mon Sep 17 00:00:00 2001
+From ebfdc5ec796c22e179502300ad655389c2e656fc Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 8 Dec 2026 22:00:16 +0000
 Subject: [PATCH] CRM app: Find a contact on Contacts, and one compact card per
@@ -24,7 +24,7 @@ Claude-Session: https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz
  create mode 100644 crm/tests/browser-contacts-find.cjs
 
 diff --git a/crm/site/app.js b/crm/site/app.js
-index ae470c9..4247200 100644
+index ae470c9..c084339 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
 @@ -533,8 +533,11 @@ function contactsPage() {
@@ -48,7 +48,7 @@ index ae470c9..4247200 100644
 +  // Find a contact (cl-2.crm.sherpa walk 01 S1, ux flow P0): filters name, company and email as you type, in this tab only.
 +  $('#contact-find')?.addEventListener('input', (ev) => { const q = ev.target.value.trim().toLowerCase(); let n = 0;
 +    document.querySelectorAll('table.contacts tbody tr').forEach((tr) => { const on = !q || tr.dataset.find.includes(q); tr.hidden = !on; if (on) n++; });
-+    $('#find-count').textContent = `${n} ${n === 1 ? 'contact' : 'contacts'}${q ? ' match' : ''}`; $('#find-none').hidden = n > 0; });
++    $('#find-count').textContent = !q ? `${n} ${n === 1 ? 'contact' : 'contacts'}` : n === 0 ? 'No contact matches' : n === 1 ? '1 contact matches' : `${n} contacts match`; $('#find-none').hidden = n > 0; });
    if ($('.give img.qr')) OBS.record('key-shown', { page: 'me' });
    document.querySelectorAll('.send-key a').forEach((a) => a.addEventListener('click', () => { OBS.record('share-opened', { page: 'me' }); try { localStorage.setItem(SENT_KEY, '1'); } catch {} setTimeout(route, 300); }));
    wireBoard();
@@ -81,7 +81,7 @@ index d55d0dc..4ef9e03 100644
 +}
 diff --git a/crm/tests/browser-contacts-find.cjs b/crm/tests/browser-contacts-find.cjs
 new file mode 100644
-index 0000000..2605dd7
+index 0000000..e01b0dd
 --- /dev/null
 +++ b/crm/tests/browser-contacts-find.cjs
 @@ -0,0 +1,39 @@
@@ -111,11 +111,11 @@ index 0000000..2605dd7
 +    await p.fill('#contact-find', first.split(' ')[0].toLowerCase());
 +    const shown = await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length);
 +    check(shown >= 1 && shown < rows, `${width}: typing "${first.split(' ')[0]}" leaves ${shown} of ${rows}`);
-+    check(/match/.test(await p.textContent('#find-count')), `${width}: the count does not say how many match`);
++    check(/^(1 contact matches|\d+ contacts match)$/.test((await p.textContent('#find-count')).trim()), `${width}: the count says "${(await p.textContent('#find-count')).trim()}"`);
 +    await p.fill('#contact-find', 'example.com');
 +    check(await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length) >= 1, `${width}: email does not match`);
 +    await p.fill('#contact-find', 'zzzz-nobody');
-+    check(await p.isVisible('#find-none'), `${width}: no "No contact matches" line`);
++    check(await p.isVisible('#find-none') && (await p.textContent('#find-count')).trim() === 'No contact matches', `${width}: no match is not said the same way in both places`);
 +    await p.fill('#contact-find', '');
 +    check(await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length) === rows, `${width}: clearing does not bring everyone back`);
 +    console.log(`${width}: ${rows} contacts, ${h} px tall`);
