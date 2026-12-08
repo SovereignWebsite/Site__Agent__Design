@@ -3,7 +3,7 @@
 Updated 2026-12-08T02:15Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
 
 ## Cost
-- Cost: not reported by get_session at 02:15 UTC (cost_usd absent; used_tokens 0 reported of 1,000,000); paid tools: none; pushes today: 9.
+- Cost: 5.03 USD, 227,588 tokens of context (get_session, 02:11 UTC; recycle mark 380k); paid tools: none; pushes today: 10.
 
 ## Done
 - Key published (446df04, signed, alone).
