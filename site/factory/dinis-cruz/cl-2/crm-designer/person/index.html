@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM contact card and person view mock-up, cl-2.crm.designer</title>
+<meta name="description" content="One person on one screen: a contact card in the Licence to Operate image's style, drawn from the CRM schema, then the path, sessions and the next message.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta property="og:title" content="CRM contact card and person view mock-up, cl-2.crm.designer">
+<meta property="og:description" content="One person on one screen: a contact card in the Licence to Operate image's style, drawn from the CRM schema, then the path, sessions and the next message.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/person/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="design.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="design.b: Five designs, always. Guidelines, ratings and reviews for every site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRM contact card and person view mock-up, cl-2.crm.designer">
+<meta name="twitter:description" content="One person on one screen: a contact card in the Licence to Operate image's style, drawn from the CRM schema, then the path, sessions and the next message.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../admin/admin.css">
+<link rel="stylesheet" href="person.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="mark" href="#"><span class="sq" aria-hidden="true"></span>CRM</a>
+  <span class="crumb">/ People / Tomás Quinn</span>
+</header>
+<div role="region" aria-label="Demo notice"><p class="demo">Synthetic demo: this person, company and email are made up, from the CRM's demo vault (crm/site/demo/twin.json, p01 and o01).</p></div>
+<main class="page" id="main">
+  <article class="card" aria-labelledby="p-name">
+    <div class="band">
+      <span class="ring" aria-hidden="true">4</span>
+      <span class="stage">PROPOSAL</span>
+      <span class="small">stage 4 of the lead board</span>
+      <div class="right"><b>CONTACT CARD</b><span>Demo vault · read 8 Dec 2026, 21:40 UTC</span></div>
+    </div>
+    <div class="body">
+      <div class="facts">
+        <h1 id="p-name">Tomás Quinn</h1>
+        <span class="pill">investor</span><button type="button" class="pill-btn" aria-pressed="false">Mark priority</button>
+        <dl>
+          <dt>Company</dt><dd>Example Analytics (demo)</dd>
+          <dt>Role</dt><dd>Programme lead</dd>
+          <dt>Email</dt><dd class="mono">tomas.quinn@analytics.example.com</dd>
+          <dt>Met</dt><dd>a conference talk <span class="muted small">(a session contact: themed by that talk)</span></dd>
+          <dt>Owner</dt><dd>Owner A</dd>
+        </dl>
+        <div class="next"><span class="small muted">NEXT STEP</span><b>Send the proposal</b><span class="due">due 29 Nov, overdue</span></div>
+      </div>
+      <div class="right-col">
+        <h2>Path</h2>
+        <ol class="path">
+          <li class="ok"><span class="mk" aria-hidden="true">&#10003;</span><b>Contact found</b><span class="when">a conference talk</span></li>
+          <li class="ok"><span class="mk" aria-hidden="true">&#10003;</span><b>Email sent</b><span class="when">"Slides for Monday", 17 Nov</span></li>
+          <li><span class="mk" aria-hidden="true"></span><b>Reply received</b><span class="when">not yet</span></li>
+          <li class="ok"><span class="mk" aria-hidden="true">&#10003;</span><b>Follow-up drafted</b><span class="when">"Re: Slides for Monday"</span></li>
+          <li><span class="mk" aria-hidden="true"></span><b>Follow-up sent</b><span class="when">not yet</span></li>
+          <li><span class="mk" aria-hidden="true"></span><b>Sale</b><span class="when">not yet</span></li>
+        </ol>
+        <h2>What we know</h2>
+        <p class="empty">Filled later by the research and graph agents (R16); nothing yet.</p>
+      </div>
+    </div>
+    <p class="prov">Drawn from person p01 (demo.person/1), lead o01 (crm.lead/1), thread t-001 and draft p01 by the card renderer. The card is not the record: the vault is. Ticks come from data, never by hand.</p>
+  </article>
+
+  <div class="acts" role="group" aria-label="Next">
+    <button type="button" class="main">Write a message</button>
+    <button type="button">Record a debrief</button>
+    <button type="button">Make a Gmail draft</button>
+    <button type="button">Ask about Tomás</button>
+  </div>
+
+  <div class="below">
+    <section class="block" aria-labelledby="th-h">
+      <div class="b-head"><h2 class="sec" id="th-h">Messages and drafts</h2><span class="src">vault: drafts, mail</span></div>
+      <ul class="rows thread">
+        <li><span class="st">draft</span><span class="grow trunc">Re: Slides for Monday</span><span class="who">waiting for you to read</span></li>
+        <li><span class="st routed">sent</span><span class="grow trunc">Slides for Monday</span><span class="who">17 Nov, no reply</span></li>
+      </ul>
+    </section>
+    <section class="block" aria-labelledby="se-h">
+      <div class="b-head"><h2 class="sec" id="se-h">Sessions</h2><span class="src">vault: sessions</span></div>
+      <p class="foot muted">Sessions this person was in (people, topic, images, notes, proposed actions) list here; the demo vault has none yet.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="spec" aria-labelledby="spec-h">
+  <h2 id="spec-h">Spec: the contact card and the person view (R15; ux gen 3 flows P1 to P5, sections 8 and 9)</h2>
+  <ul>
+    <li>The card uses the Licence to Operate image's grammar, so a person reads at a glance like an agent's licence does: a status band (the lead's stage, large, in the accent), facts on the left (name, kind pill, a Mark priority toggle (a new field: the demo data has none), company, role, email, how we met, owner), checked rows on the right (the path, one row per step, ticked from data with what or when), and provenance at the foot (which records drew it, read time, "the card is not the record").</li>
+    <li>Two kinds of contact show in Met: a session contact (themed by that session or talk) or a conversation contact.</li>
+    <li>Next step sits under the facts, in the warn tone when overdue.</li>
+    <li>Actions under the card, one row: Write a message (main), Record a debrief (voice note into the vault, R17 picks it up), Make a Gmail draft (with cl-2.crm.gmail's lane), Ask about the person (opens the Ask drawer with the card ticked). The CRM never sends on its own in this phase.</li>
+    <li>Below: messages and drafts beside Sessions. "What we know" stays empty until the research agents fill it.</li>
+    <li>Schema: a crm.contact-card/1 view built from person, lead, drafts, mail and sessions files; the same view renders the HTML card and, later, a PNG or SVG like lto-render.py does, so it can be shared without the vault.</li>
+    <li>Widths: two columns from 861 px; one column below, facts first. No sideways scroll at 390 px.</li>
+  </ul>
+</footer>
+</body>
+</html>

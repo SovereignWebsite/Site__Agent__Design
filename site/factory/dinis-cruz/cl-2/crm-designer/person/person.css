@@ -1,0 +1,42 @@
+/* Mock-up only: the contact card (R15), in the Licence to Operate image's grammar: a status band, facts on the left, checked rows on the right, provenance at the foot. Tokens from ../admin/admin.css. */
+.page { max-width: 1180px; margin: 0 auto; padding: 20px 28px 48px; }
+.card { border: 2px solid var(--accent); border-radius: 10px; overflow: hidden; background: var(--bg); }
+.band { display: flex; align-items: center; gap: 16px; padding: 14px 20px; background: var(--accent); color: var(--bg); flex-wrap: wrap; }
+.band .stage { font-size: 28px; font-weight: 800; letter-spacing: .02em; line-height: 1; }
+.band .ring { width: 40px; height: 40px; border-radius: 50%; border: 4px solid var(--bg); display: grid; place-items: center; font-weight: 800; }
+.band .right { margin-left: auto; text-align: right; }
+.band .right b { display: block; letter-spacing: .08em; font-size: 14px; }
+.band .right span { font-size: 13px; opacity: .9; }
+.body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.facts { padding: 18px 20px; border-right: 1px solid var(--line); }
+.facts h1 { font-size: 26px; margin: 0 0 6px; }
+.pill { display: inline-block; background: var(--fg); color: var(--bg); border-radius: 8px; padding: 2px 12px; font-weight: 700; font-size: 14px; margin: 0 6px 6px 0; }
+.pill.prio { background: var(--warn); }
+.facts dl { margin: 10px 0 0; }
+.facts dt { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-top: 10px; }
+.facts dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.mono { font-family: ui-monospace, monospace; font-size: 13px; }
+.next { margin-top: 14px; border: 1px solid var(--warn); border-radius: 8px; padding: 8px 12px; }
+.next b { display: block; }
+.right-col { padding: 18px 20px; }
+.right-col h2 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.right-col h2 + * { margin-top: 0; }
+.path { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 6px; }
+.path li { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: center; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; min-height: 40px; }
+.path li.ok { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--bg)); }
+.path .mk { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--muted); display: grid; place-items: center; font-size: 12px; font-weight: 800; }
+.path li.ok .mk { border-color: var(--accent); color: var(--accent); }
+.path b { font-size: 14px; }
+.path .when { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.path li.ok .when { color: var(--accent); }
+.empty { color: var(--muted); font-size: 14px; border: 1px dashed var(--line); border-radius: 8px; padding: 8px 12px; margin: 0 0 16px; }
+.prov { border-top: 1px solid var(--line); padding: 10px 20px; font-size: 12px; color: var(--muted); }
+.acts { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 20px; }
+.acts button { border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 8px; padding: 6px 14px; min-height: 40px; font-weight: 600; cursor: pointer; }
+.acts button.main { background: var(--accent); color: var(--bg); }
+.below { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+.thread li .who { margin-left: auto; }
+.demo { background: #f2d16b; color: #1d1d1b; padding: 6px 16px; font-size: 13px; font-weight: 600; }
+@media (max-width: 860px) { .body, .below { grid-template-columns: minmax(0, 1fr); } .facts { border-right: 0; border-bottom: 1px solid var(--line); } .page { padding: 16px; } .band .right { margin-left: 0; text-align: left; } }
+.pill-btn { border: 1px solid var(--warn); color: var(--warn); background: transparent; border-radius: 8px; padding: 2px 10px; font-weight: 700; font-size: 13px; cursor: pointer; min-height: 28px; vertical-align: top; }
+.pill-btn[aria-pressed="true"] { background: var(--warn); color: var(--bg); }
