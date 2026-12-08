@@ -37,7 +37,8 @@ Updated 2026-12-08T21:39Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 2)
 - 22:38 ux gen 4 agreed bdc695b, ebfdc5e and a4d3f43 with one word point on the Contacts lead; now 82126aa (replaces a4d3f43). Correction: I told ux and my parent the demo was unchanged by the People patch; it is not: the demo has no team, agents or synthetic users, so its People opens Contacts too (checked on a clean d6e0660 build: the demo showed the stub). Commit message corrected. One run of browser-invite-firstscreen crashed (Node exit, cause not found); four reruns passed. Parent gen 6 inactive at 22:34: ids not yet delivered.
 - 22:41 ux gen 4 agreed the whole stack: bd1c002, ebfdc5e, (S), bdc695b, 82126aa; the demo change is fine. Ready to route; waits on my parent gen 6 (inactive).
 - 22:53 parent is now cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV; gen 6 archived). qa gen 2 walked bdc695b and 82126aa at 390 and 1440: pass, no findings, 354/354 (Site__Agent__QA 66375cb). Stack held until pushes open.
-- Open with Dinis (via llm-dev): drawers on wide screens push the page aside (his 00:47 words) or lie over it (the workbench does).
+- 23:52 Dinis answered (23:51:15 UTC, blackhat-eu gen 3's session, event be805884, relayed verbatim by my parent): "1 push, yes; 2 myself; 3 yes; 4 yes". Item 1: drawers push the page aside on wide screens; Ask and Feedback may appear on Admin pages, owner only. My Site__Tool__CRM stack has no drawer styles (crm-drawer is llm-dev's), so nothing to patch: noted and held. Mock-up updated: Push/Over chooser removed, spec records the decision.
+- Decided by Dinis 23:51 UTC: push.
 
 # Gen 1 (record)
 

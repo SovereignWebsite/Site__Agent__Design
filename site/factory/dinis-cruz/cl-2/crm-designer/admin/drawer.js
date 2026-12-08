@@ -10,8 +10,7 @@
   function setDens(d) { b.classList.toggle('compact', d === 'compact'); press('[data-dens]', 'dens', d); store('crm.admin.density', d); }
   function setMode(m) { b.classList.toggle('push', m === 'push'); b.classList.toggle('over', m === 'over'); press('[data-mode]', 'mode', m); }
   document.querySelectorAll('[data-dens]').forEach(function (x) { x.addEventListener('click', function () { setDens(x.dataset.dens); }); });
-  document.querySelectorAll('[data-mode]').forEach(function (x) { x.addEventListener('click', function () { setMode(x.dataset.mode); }); });
-  setDens(store('crm.admin.density') || 'compact');
+    setDens(store('crm.admin.density') || 'compact');
   function show(which, from) {
     if (open === which && from !== 'head') return close();
     if (from !== 'head') opener = (from && from.nodeType) ? from : tabs[which];
