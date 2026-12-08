@@ -1,0 +1,79 @@
+From 7787e617690fba145a3363465b185210f2d5f976 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 22:24:56 +0000
+Subject: [PATCH] CRM app: People goes straight to Contacts when it holds only
+ contacts (sherpa walk 01 S3, ux P0)
+
+With no team, agents or synthetic users, #/people opens Contacts (location.replace,
+so Back does not bounce) and Today's people tile links to #/contacts. Replaces
+org-task0068's one-line stub with an Open Contacts button, which cost a tap every
+time. With a team, agents or synthetic users (the demo), People is unchanged.
+browser-firstvisit.cjs now checks the straight route instead of the stub.
+354 unit tests, firstvisit, ask, coldwalk, contacts-find, contacts-priority,
+invite-firstscreen, design-fixes, demo-member, hot, actions, drafts, invite and
+tools/check.sh pass. Order: bd1c002, ebfdc5e, S (dae485d), e22e9f8, this.
+
+Agent: cl-2.crm.designer@dinis
+Claude-Session: https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz
+---
+ crm/site/app.js                  |  6 +++++-
+ crm/tests/browser-firstvisit.cjs | 11 ++++-------
+ 2 files changed, 9 insertions(+), 8 deletions(-)
+
+diff --git a/crm/site/app.js b/crm/site/app.js
+index eef027c..081e0ad 100644
+--- a/crm/site/app.js
++++ b/crm/site/app.js
+@@ -508,6 +508,9 @@ async function forYouNote() {
+ 
+ // The team, the agents and the synthetic users. A synthetic user can be made to answer (a simulated reply, marked as
+ // such) so the workflows can be tried before any real email is sent.
++// People with no team, agents or synthetic users is the contact list itself: the tile and People go straight to Contacts
++// (cl-2.crm.sherpa walk 01 S3, ux P0; replaces org-task0068's one-line stub, which cost a tap every time).
++const peopleOnlyContacts = () => { const g = peopleByType(V); return !g.team.length && !g.agent.length && !g.synthetic.length; };
+ function peoplePage() {
+   const g = peopleByType(V), last = (p) => p.last ? `${esc(String(p.last.at).slice(0, 10))}: ${esc(p.last.summary.slice(0, 60))}${p.last.simulated ? ' <span class="badge">simulated</span>' : ''}` : '<span class="muted small">none</span>';
+   const table = (rows, sim) => rows.length ? `<div class="scroll"><table class="grid people"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Twin inbox</th><th>Last action</th><th></th></tr></thead><tbody>
+@@ -1927,7 +1930,7 @@ function dashboardPanel() {
+     ${tile(s.followUps, 'waiting on a reply', '#/board?waiting=1')}
+     ${tile(s.drafts, 'drafts to review', '#/board?draft=draft')}
+     ${tile(s.mine, me() ? 'yours' : 'yours (set your name)', me() ? '#/board?owner=' + encodeURIComponent(me()) : '#/board')}
+-    ${tile(s.people, 'people', '#/people')}
++    ${tile(s.people, 'people', peopleOnlyContacts() ? '#/contacts' : '#/people')}
+     ${tile(s.actionsWeek, 'actions this week', '#/board')}
+   </ul>
+   <div class="dash-cols">
+@@ -2048,6 +2051,7 @@ async function route() {
+   const [path0, query] = (location.hash.slice(1) || '/today').split('?');
+   const [path, part] = path0.split('#');
+   const [, page, id] = path.split('/');
++  if (page === 'people' && V && peopleOnlyContacts()) { location.replace('#/contacts'); return; }
+   noteDemoMember(query); drawDemoBand(); showName(); // the demo as a member, across pages (org-task0085)
+   applyUxLook(); // the person's design and theme, unless this browser chose one (org-task0044)
+   const viewKind = new URLSearchParams(query || '').get('view') || (NO_HUMAN_PAGE.includes(page) ? 'md' : null);
+diff --git a/crm/tests/browser-firstvisit.cjs b/crm/tests/browser-firstvisit.cjs
+index 02aff42..c8e4d43 100644
+--- a/crm/tests/browser-firstvisit.cjs
++++ b/crm/tests/browser-firstvisit.cjs
+@@ -114,14 +114,11 @@ const task = (id, title, done_when) => JSON.stringify({ schema: 'crm.task/1', id
+     nfy = await deepText(p, '.next-for-you');
+     check(!/Read the four rules/.test(nfy), `${width} Next for you: still shows the task marked done`);
+ 
+-    // People with no team, agents or synthetic users (org-task0068): one line and a full-size button to Contacts.
++    // People with no team, agents or synthetic users is the contact list: #/people goes straight to Contacts
++    // (cl-2.crm.sherpa walk 01 S3, ux P0; was org-task0068's one-line stub with a button).
+     await go(p, BASE + '#/people');
+-    const pe = ((await p.textContent('main').catch(() => '')) || '').replace(/\s+/g, ' ');
+-    check(/Your \d+ contacts are on Contacts\./.test(pe) && !/None yet\./.test(pe) && !/Email Cell/.test(pe), `${width} People: "${pe.slice(0, 160)}"`);
+-    const bh = await p.$eval('.people-empty a.button', (a) => a.getBoundingClientRect().height).catch(() => 0);
+-    check(bh >= 44, `${width} People: Open Contacts is ${bh} px tall`);
+-    await p.click('.people-empty a.button'); await p.waitForFunction(() => document.querySelector('main h1')?.textContent.trim() === 'Contacts', null, { timeout: 10000 }).catch(() => {});
+-    check(p.url().endsWith('#/contacts') && (await p.textContent('main h1')).trim() === 'Contacts', `${width} People: Open Contacts went to ${p.url()}`);
++    await p.waitForFunction(() => document.querySelector('main h1')?.textContent.trim() === 'Contacts', null, { timeout: 10000 }).catch(() => {});
++    check(p.url().endsWith('#/contacts') && (await p.textContent('main h1')).trim() === 'Contacts', `${width} People: went to ${p.url()}, not straight to Contacts`);
+     // What Contacts is, beside People, in one line (cl-1.crm.design, 21:45 UTC).
+     check(/^Everyone in this vault, with their company, email threads and when we were last in touch\. People shows the team, our agents and synthetic users\.$/.test(((await p.textContent('main h1 + p.muted').catch(() => '')) || '').trim()), `${width} Contacts: no line on what it is`);
+ 
+-- 
+2.43.0
+
