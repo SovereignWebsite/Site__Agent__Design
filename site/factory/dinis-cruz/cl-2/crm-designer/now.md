@@ -1,6 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T01:03Z. Title: 🟣 ⏳ 🎨 cl-2.crm.designer@dinis (gen 1): onboarding, asking which track first.
+Updated 2026-12-08T01:06Z. Title: 🟣 ⏳ 🎨 cl-2.crm.designer@dinis (gen 1): onboarding, asking which track first.
+
+## Cost
+- get_session at 01:06 UTC: context_usage used_tokens 0 reported, max 1,000,000; cost_usd not reported. Paid tools: none used.
 
 ## Done
 - Key published (446df04, signed, alone).
@@ -8,7 +11,7 @@ Updated 2026-12-08T01:03Z. Title: 🟣 ⏳ 🎨 cl-2.crm.designer@dinis (gen 1):
 
 ## Open
 - Licence round: with cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88). Blocked: its issue.py needs a SessionStart "compact" hook in Site__Agent__Design, which has none; routed to my parent (keeper or Dinis decides; I add no shared hook).
-- JML joiner: asked cl-2.jml gen 5.
+- JML joiner: cl-2.jml gen 5, Site__Agent__JML 4be5f67: conditions, none blocking. J1 cost line added here; G1 credentials present, not used, in setup.json; G2 title rule fixed in role.md. J2: the compact hook patch, patches/2026-12-08__compact-hook.patch (applies cleanly on dev), sent via my parent for design.b or Dinis to apply.
 - Which track first: asked Dinis in this session (track 1, CRM chat and drawers; track 2, licence image).
 
 ## Drawers: first views sent (01:02 UTC), to firm up in a mock-up

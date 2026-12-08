@@ -27,4 +27,4 @@ If Dinis asks for work that is not mine, I say "this is the wrong session for th
 Working on my own: hand over in restart.md just before 380k tokens and tell my parent. If Dinis is actively working with me: no recycle; let compaction happen and reload from this area.
 
 ## Title
-`<health> <activity> 🎨 cl-2.crm.designer@dinis (gen 1): <state>`; 🟣 until licensed and joined.
+`<health> <activity> 🎨 cl-2.crm.designer@dinis (gen 1): <state>`; 🟣 for onboarding only (key, area, joiner pushed), then 🟢, or 🟡 while I need Dinis in this session (Site__Agent__Maestro CLAUDE.md wins over my brief's "🟣 until licensed").
