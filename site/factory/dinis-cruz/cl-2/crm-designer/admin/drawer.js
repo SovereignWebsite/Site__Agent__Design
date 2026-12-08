@@ -2,6 +2,7 @@
 (function () {
   var b = document.body, root = document.documentElement, drawer = document.getElementById('drawer');
   var tabs = { ask: document.getElementById('t-ask'), fb: document.getElementById('t-fb') };
+  var bars = { ask: document.getElementById('b-ask'), fb: document.getElementById('b-fb') };
   var heads = { ask: document.getElementById('h-ask'), fb: document.getElementById('h-fb') };
   var open = null, opener = null;
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -13,21 +14,24 @@
   setDens(store('crm.admin.density') || 'compact');
   function show(which, from) {
     if (open === which && from !== 'head') return close();
-    if (from !== 'head') opener = tabs[which];
+    if (from !== 'head') opener = (from && from.nodeType) ? from : tabs[which];
+    drawer.setAttribute('aria-label', which === 'ask' ? 'Ask' : 'Feedback');
     open = which; drawer.hidden = false; b.classList.add('drawer-open');
     document.getElementById('d-status').textContent = which === 'ask' ? 'on this device, nothing sent' : 'sealed to the keeper';
     document.getElementById('d-new').hidden = which !== 'ask';
     drawer.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.dataset.p !== which; });
-    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', String(k === which)); heads[k].setAttribute('aria-selected', String(k === which)); heads[k].tabIndex = k === which ? 0 : -1; });
+    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', String(k === which)); bars[k].setAttribute('aria-expanded', String(k === which)); heads[k].setAttribute('aria-selected', String(k === which)); heads[k].tabIndex = k === which ? 0 : -1; });
     if (from !== 'head') { var f = drawer.querySelector(which === 'ask' ? '#ask-q' : '#fb-t'); if (f) f.focus(); }
   }
   function close() {
     drawer.hidden = true; b.classList.remove('drawer-open'); open = null;
-    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', 'false'); });
+    Object.keys(tabs).forEach(function (k) { tabs[k].setAttribute('aria-expanded', 'false'); bars[k].setAttribute('aria-expanded', 'false'); });
     if (opener) opener.focus();
   }
   tabs.ask.addEventListener('click', function () { show('ask'); });
   tabs.fb.addEventListener('click', function () { show('fb'); });
+  bars.ask.addEventListener('click', function () { show('ask', bars.ask); });
+  bars.fb.addEventListener('click', function () { show('fb', bars.fb); });
   heads.ask.addEventListener('click', function () { show('ask', 'head'); });
   heads.fb.addEventListener('click', function () { show('fb', 'head'); });
   document.getElementById('d-switch').addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { var n = open === 'ask' ? 'fb' : 'ask'; show(n, 'head'); heads[n].focus(); } });

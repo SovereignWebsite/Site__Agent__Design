@@ -25,6 +25,7 @@ Updated 2026-12-08T21:39Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 2)
 - R12 screenshots: the area held 28 PNGs at ABP's review; I read the review after pushing dff3d76 (2 more) and 79cf3c0 (3 more), so 33 now. No more PNGs are committed by me; whether the 33 move to a vault or stay as exceptions is Dinis's call (asked in this session). No history rewrite.
 - Times: my 21:35 and 21:50 in messages to ux and my parent were not read from date -u (ux caught it); from now every time comes from date -u in the same call.
 - Teammates now: ux gen 3 session_01Kw9UwEg8FKswKKDGQb4rce; llm-dev gen 3 session_01Kw9UwBnyB2i5icazZ8Mmcd.
+- 21:42 ux round 2 walk fixed (UX d9eb534): under 640 px no edge tabs, Ask and Feedback in the top bar; requests in his words from requests.md f089a54 (two lines, full on hover or focus); the drawer named by the open panel; Waiting on you rows wrap on narrow content. Screenshots kept out of Git (scratchpad only). Licence fixes in e8e61ec.
 - Open with Dinis (via llm-dev): drawers on wide screens push the page aside (his 00:47 words) or lie over it (the workbench does).
 
 # Gen 1 (record)

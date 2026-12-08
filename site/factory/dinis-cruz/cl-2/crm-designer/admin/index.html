@@ -37,6 +37,7 @@
   <span class="crumb">/ Admin</span>
   <a class="ver" href="#" title="What's new in this release (patch G)">2026-12-08</a>
   <div class="end">
+    <span class="phone-acts"><button type="button" class="ghost" id="b-ask" aria-controls="drawer" aria-expanded="false">Ask</button><button type="button" class="ghost" id="b-fb" aria-controls="drawer" aria-expanded="false">Feedback</button></span>
     <span class="seg-label dens" id="dens-l">Density</span>
     <span class="seg dens" role="group" aria-labelledby="dens-l">
       <button type="button" data-dens="comfy" aria-pressed="false">Comfortable</button>
@@ -115,23 +116,23 @@
             <button type="button" aria-pressed="true">Open 12</button>
             <button type="button" aria-pressed="false">Done 0</button>
           </span>
-          <span class="src">requests.md, Site__Agent__Conductor 66c80ce</span>
+          <span class="src">requests.md, Site__Agent__Conductor f089a54 (R13 on not shown in the mock-up)</span>
         </div>
         <table class="t">
           <thead><tr><th scope="col">#</th><th scope="col">Request</th><th scope="col">With</th><th scope="col">State</th></tr></thead>
           <tbody>
-            <tr><td><span class="id">R1</span></td><td class="req"><span class="trunc">In-page LLM agent: model details, a proper chat, Ask and Feedback as right-hand drawers</span></td><td class="who">llm-dev, ux, designer</td><td><span class="st">mock-ups</span></td></tr>
-            <tr><td><span class="id">R2</span></td><td class="req"><span class="trunc">Keep the SG/Send token in the browser, sealed; stop asking on each write</span></td><td class="who">llm-dev</td><td><span class="st sent">patch A sent</span></td></tr>
-            <tr><td><span class="id">R3</span></td><td class="req"><span class="trunc">Show clearly whether a write went through</span></td><td class="who">llm-dev</td><td><span class="st sent">patch B sent</span></td></tr>
-            <tr><td><span class="id">R4</span></td><td class="req"><span class="trunc">Every decision has an "Other" free-text answer</span></td><td class="who">ux</td><td><span class="st sent">patch D sent</span></td></tr>
-            <tr><td><span class="id">R5</span></td><td class="req"><span class="trunc">Icon navigation at the top; more on the main view</span></td><td class="who">designer, ux</td><td><span class="st sent">patches E, F sent</span></td></tr>
-            <tr><td><span class="id">R6</span></td><td class="req"><span class="trunc">Denser layout (the More menu and big buttons)</span></td><td class="who">ux</td><td><span class="st sent">patch F sent</span></td></tr>
-            <tr><td><span class="id">R7</span></td><td class="req"><span class="trunc">Gmail, Calendar, Drive and Chat; Gmail drafts first</span></td><td class="who">b.maestro</td><td><span class="st routed">routed</span></td></tr>
-            <tr><td><span class="id">R8</span></td><td class="req"><span class="trunc">Contacts: click a person through to their page</span></td><td class="who">ux</td><td><span class="st sent">patch H sent</span></td></tr>
-            <tr><td><span class="id">R9</span></td><td class="req"><span class="trunc">Admin: the CRM of the CRM, every request and issue, to follow up</span></td><td class="who">ux, llm-dev</td><td><span class="st sent">patches C, I sent</span></td></tr>
-            <tr><td><span class="id">R10</span></td><td class="req"><span class="trunc">"What's new": a short article per major release</span></td><td class="who">designer, ux</td><td><span class="st sent">patch G sent</span></td></tr>
-            <tr><td><span class="id">R11</span></td><td class="req"><span class="trunc">Version at the top, linking to that release's page</span></td><td class="who">designer</td><td><span class="st sent">patch G sent</span></td></tr>
-            <tr><td><span class="id">R12</span></td><td class="req"><span class="trunc">"Add to Gmail": an approved vault draft becomes a Gmail draft</span></td><td class="who">b.maestro</td><td><span class="st routed">routed</span></td></tr>
+            <tr><td><span class="id">R1</span></td><td class="req"><span class="words">In-page LLM dev agent: model details, a proper chat, team agents' context, Ask and Feedback as resizable right-hand drawers, one at a time</span></td><td class="who">llm-dev, ux, designer</td><td><span class="st">mock-ups</span></td></tr>
+            <tr><td><span class="id">R2</span></td><td class="req"><span class="words">Save the SG/Send token in the browser, sealed to its own key; stop asking on each write</span></td><td class="who">llm-dev</td><td><span class="st sent">patch A sent</span></td></tr>
+            <tr><td><span class="id">R3</span></td><td class="req"><span class="words">Show clearly whether a write went through</span></td><td class="who">llm-dev</td><td><span class="st sent">patch B sent</span></td></tr>
+            <tr><td><span class="id">R4</span></td><td class="req"><span class="words">Every decision has an "Other" free-text answer</span></td><td class="who">ux</td><td><span class="st sent">patch D sent</span></td></tr>
+            <tr><td><span class="id">R5</span></td><td class="req"><span class="words">Icon navigation at the top; more items surfaced on the main view</span></td><td class="who">designer, ux</td><td><span class="st sent">patches E, F sent</span></td></tr>
+            <tr><td><span class="id">R6</span></td><td class="req"><span class="words">Denser layout (his picture 5: the More menu and big buttons)</span></td><td class="who">ux</td><td><span class="st sent">patch F sent</span></td></tr>
+            <tr><td><span class="id">R7</span></td><td class="req"><span class="words">Gmail inbox, Google Calendar (meetings, busy or free), Drive and Chat in the CRM tool; "for now, I want to first have Gmail drafts"</span></td><td class="who">b.maestro</td><td><span class="st routed">routed</span></td></tr>
+            <tr><td><span class="id">R8</span></td><td class="req"><span class="words">Contacts: click a person through to their page (only companies link today)</span></td><td class="who">ux</td><td><span class="st sent">patch H sent</span></td></tr>
+            <tr><td><span class="id">R9</span></td><td class="req"><span class="words">Admin section with "the CRM of the CRM": every issue and request he has reported, to follow up</span></td><td class="who">ux, llm-dev</td><td><span class="st sent">patches C, I sent</span></td></tr>
+            <tr><td><span class="id">R10</span></td><td class="req"><span class="words">"What's new" section: a short article per major release</span></td><td class="who">designer, ux</td><td><span class="st sent">patch G sent</span></td></tr>
+            <tr><td><span class="id">R11</span></td><td class="req"><span class="words">Version high at the top, linking to that release's page</span></td><td class="who">designer</td><td><span class="st sent">patch G sent</span></td></tr>
+            <tr><td><span class="id">R12</span></td><td class="req"><span class="words">An "Add to Gmail" button: turn an approved vault draft into a Gmail draft, then see it in a Gmail viewer section of the site</span></td><td class="who">b.maestro</td><td><span class="st routed">routed</span></td></tr>
           </tbody>
         </table>
         <p class="foot muted">Something missing? Tell us with Feedback, on the right edge.</p>
@@ -159,7 +160,7 @@
   <button type="button" id="t-fb" aria-controls="drawer" aria-expanded="false"><svg aria-hidden="true"><use href="#i-fb"/></svg>Feedback<span class="dot" id="fb-dot" hidden></span></button>
 </aside>
 
-<aside class="drawer" id="drawer" aria-label="Ask and Feedback" hidden>
+<aside class="drawer" id="drawer" aria-label="Ask" hidden>
   <button type="button" class="handle" id="handle" role="separator" aria-orientation="vertical" aria-label="Drawer width" aria-valuemin="320" aria-valuemax="760" aria-valuenow="420"></button>
   <div class="d-head">
     <span class="switch" role="tablist" aria-label="Drawer" id="d-switch"><button type="button" role="tab" id="h-ask" aria-selected="true" aria-controls="drawer">Ask</button><button type="button" role="tab" id="h-fb" aria-selected="false" aria-controls="drawer" tabindex="-1">Feedback</button></span><span class="sp"></span>

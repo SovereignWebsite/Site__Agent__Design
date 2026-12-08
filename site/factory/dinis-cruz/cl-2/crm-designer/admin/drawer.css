@@ -46,3 +46,7 @@ details.send label { display: flex; gap: 8px; padding: 2px 14px 6px 34px; font-s
 .switch button[aria-selected="true"] { background: var(--chip); color: var(--fg); font-weight: 600; }
 .switch button, .ghost { white-space: nowrap; }
 .status-row { margin: 0; padding: 6px 14px; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); }
+
+/* Phones: no edge tabs (they lay over text); Ask and Feedback sit in the top bar. */
+.phone-acts { display: none; gap: 6px; }
+@media (max-width: 640px) { .edge { display: none; } .phone-acts { display: inline-flex; } .content { padding-right: 16px; } }
