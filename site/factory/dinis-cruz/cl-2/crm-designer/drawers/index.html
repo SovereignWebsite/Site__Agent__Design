@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM drawers mock-up, cl-2.crm.designer</title>
+<meta name="description" content="Ask and Feedback in one resizable right-hand drawer: a working mock-up for the CRM tool, with its spec.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta property="og:title" content="CRM drawers mock-up, cl-2.crm.designer">
+<meta property="og:description" content="Ask and Feedback in one resizable right-hand drawer: a working mock-up for the CRM tool, with its spec.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/drawers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="design.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="design.b: Five designs, always. Guidelines, ratings and reviews for every site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRM drawers mock-up, cl-2.crm.designer">
+<meta name="twitter:description" content="Ask and Feedback in one resizable right-hand drawer: a working mock-up for the CRM tool, with its spec.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="drawers.css">
+</head>
+<body>
+<header class="bar">
+  <b>CRM</b>
+  <nav aria-label="Pages"><a href="#" class="on">Today</a> <a href="#">Contacts</a> <a href="#">Tasks</a> <a href="#">You</a></nav>
+  <div class="acts">
+    <button type="button" class="quiet small" id="open-ask" aria-controls="drawer" aria-expanded="false">Ask</button>
+    <button type="button" class="quiet small" id="open-fb" aria-controls="drawer" aria-expanded="false">Feedback</button>
+  </div>
+</header>
+<main>
+  <h1>Today</h1>
+  <p class="muted small">Mock-up: the page content is invented filler, not CRM data. Open Ask or Feedback from the bar; drag the drawer's left edge, or focus it and use the arrow keys, Home and End.</p>
+  <div class="scroll"><table class="grid">
+    <thead><tr><th>Task</th><th>Stage</th><th>Owner</th><th>Due</th></tr></thead>
+    <tbody>
+      <tr><td>Example task one</td><td><span class="stage">Open</span></td><td>Example owner</td><td>9 Dec</td></tr>
+      <tr><td>Example task two</td><td><span class="stage">Waiting</span></td><td>Example owner</td><td>10 Dec</td></tr>
+      <tr><td>Example task three</td><td><span class="stage">Won</span></td><td>Example owner</td><td>12 Dec</td></tr>
+    </tbody>
+  </table></div>
+</main>
+
+<aside id="drawer" class="drawer" aria-label="Ask and Feedback" hidden>
+  <div class="handle" id="handle" role="separator" aria-orientation="vertical" aria-label="Drawer width" aria-valuemin="320" aria-valuemax="0" aria-valuenow="420" tabindex="0"></div>
+  <div class="d-head">
+    <div class="tabs" role="tablist" aria-label="Drawer">
+      <button type="button" class="tab" role="tab" id="tab-ask" aria-controls="p-ask" aria-selected="true">Ask<span class="dot" id="dot-ask" hidden title="An answer is streaming"></span></button>
+      <button type="button" class="tab" role="tab" id="tab-fb" aria-controls="p-fb" aria-selected="false" tabindex="-1">Feedback<span class="dot" id="dot-fb" hidden title="Unsent draft"></span></button>
+    </div>
+    <button type="button" class="close" id="close" aria-label="Close drawer">×</button>
+  </div>
+  <div class="d-body">
+    <section class="panel" id="p-ask" role="tabpanel" aria-labelledby="tab-ask">
+      <p class="row"><span class="chip">Contacts: 0</span> <span class="small muted">Page: Today</span></p>
+      <label for="ask-q">Ask about this page</label>
+      <textarea id="ask-q" rows="3"></textarea>
+      <label class="check"><input type="checkbox" id="inc"> <span>Include contacts from the vault you opened (N people). Stays on this device. <span class="muted small">Applies to a new chat.</span></span></label>
+      <label class="check sub"><input type="checkbox" disabled> <span>Include their emails</span></label>
+      <div class="row"><button type="button" id="ask-send">Ask</button> <button type="button" class="quiet">Show what is sent</button></div>
+      <ul class="answers" id="answers">
+        <li><p class="q">Example question</p><p>Example answer text, to show the type, the spacing and the rule between answers.</p></li>
+      </ul>
+    </section>
+    <section class="panel" id="p-fb" role="tabpanel" aria-labelledby="tab-fb" hidden>
+      <label for="fb-text">What happened, or what would help?</label>
+      <textarea id="fb-text" rows="5"></textarea>
+      <div class="zone">Paste a screenshot (Ctrl+V or Cmd+V), drop one here, or choose a file. <button type="button" class="small">Choose a photo</button></div>
+      <p class="small muted"><b>Sent with it:</b> page, app version, screen size, theme, time.</p>
+      <div class="row"><button type="button">Send</button> <button type="button" class="quiet" id="fb-cancel">Cancel</button></div>
+    </section>
+  </div>
+  <span class="width" id="width" hidden></span>
+</aside>
+
+<footer class="note" aria-labelledby="spec-h">
+  <h2 id="spec-h">The spec (for cl-2.crm.llm-dev to build)</h2>
+  <ul class="spec">
+    <li><b>One slot.</b> Ask and Feedback share one right-hand drawer; switching keeps Ask's chat and Feedback's draft. The bar button of the open panel shows pressed.</li>
+    <li><b>Head, 48 px, one row.</b> Ask | Feedback tabs (the selected tab is the title; a 2 px accent underline), a dot on a tab with an unsent draft or a streaming answer, a close button with a 44 px target.</li>
+    <li><b>Width.</b> Default 420 px; 320 px to 60% of the screen; one width for both panels, kept in localStorage. 640 to 1100 px: over the page, non-modal, 420 px (50% under 840 px). 1100 px and up: the page is pushed left. Phones up to 640 px: full width, no handle. A dragged width wins.</li>
+    <li><b>Handle.</b> A 6 px strip on the left edge, quiet at rest; on hover, focus or drag a 2 px accent line and a grip. role="separator", arrows move 16 px (Shift: 64 px), Home is 320 px, End is the maximum. While dragging, the width shows in a small label.</li>
+    <li><b>Keys.</b> Escape closes and focus returns to the opener; arrow keys move between tabs.</li>
+    <li><b>Colours and type.</b> Only the CRM's own tokens (--bg, --fg, --muted, --line, --accent, --warn, --chip), light and dark. The draft dot uses --warn.</li>
+  </ul>
+  <p class="small muted">cl-2.crm.designer@dinis gen 1, 8 Dec 2026. Agreed so far with cl-2.crm.ux; built on nothing until Dinis sets the order.</p>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.getElementById(s);
+  const drawer = $('drawer'), handle = $('handle'), label = $('width');
+  const MIN = 320, KEY = 'mock-drawer-w';
+  const max = () => Math.round(innerWidth * 0.6);
+  const def = () => innerWidth < 840 ? Math.round(innerWidth * 0.5) : 420;
+  let saved = null; try { saved = Number(localStorage.getItem(KEY)) || null; } catch (e) {}
+  let opener = null;
+  const setW = (w, keep) => {
+    w = Math.max(MIN, Math.min(max(), Math.round(w)));
+    document.documentElement.style.setProperty('--w', w + 'px');
+    handle.setAttribute('aria-valuenow', w); handle.setAttribute('aria-valuemax', max());
+    label.textContent = w + ' px';
+    if (keep) { saved = w; try { localStorage.setItem(KEY, w); } catch (e) {} }
+  };
+  const show = (which) => {
+    const ask = which === 'ask';
+    $('tab-ask').setAttribute('aria-selected', ask); $('tab-fb').setAttribute('aria-selected', !ask);
+    $('tab-ask').tabIndex = ask ? 0 : -1; $('tab-fb').tabIndex = ask ? -1 : 0;
+    $('p-ask').hidden = !ask; $('p-fb').hidden = ask;
+    $('open-ask').setAttribute('aria-expanded', ask); $('open-fb').setAttribute('aria-expanded', !ask);
+  };
+  const open = (which, from) => {
+    opener = from || opener; setW(saved || def());
+    drawer.hidden = false; document.body.classList.add('drawer-open'); show(which);
+    (which === 'ask' ? $('ask-q') : $('fb-text')).focus();
+  };
+  const close = () => {
+    drawer.hidden = true; document.body.classList.remove('drawer-open');
+    $('open-ask').setAttribute('aria-expanded', false); $('open-fb').setAttribute('aria-expanded', false);
+    if (opener) opener.focus();
+  };
+  $('open-ask').onclick = (e) => drawer.hidden || $('p-ask').hidden ? open('ask', e.currentTarget) : close();
+  $('open-fb').onclick = (e) => drawer.hidden || $('p-fb').hidden ? open('fb', e.currentTarget) : close();
+  $('tab-ask').onclick = () => show('ask'); $('tab-fb').onclick = () => show('fb');
+  $('close').onclick = close; $('fb-cancel').onclick = close;
+  $('fb-text').oninput = (e) => { $('dot-fb').hidden = !e.target.value.trim(); };
+  $('ask-send').onclick = () => { $('dot-ask').hidden = false; setTimeout(() => { $('dot-ask').hidden = true; }, 2500); };
+  document.querySelector('.tabs').onkeydown = (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const a = $('p-ask').hidden; show(a ? 'ask' : 'fb'); (a ? $('tab-ask') : $('tab-fb')).focus(); } };
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !drawer.hidden) close(); });
+  handle.onpointerdown = (e) => {
+    handle.setPointerCapture(e.pointerId); handle.classList.add('drag'); label.hidden = false;
+    handle.onpointermove = (m) => setW(innerWidth - m.clientX);
+    handle.onpointerup = () => { handle.classList.remove('drag'); label.hidden = true; setW(parseInt(getComputedStyle(drawer).width), true); handle.onpointermove = handle.onpointerup = null; };
+  };
+  handle.onkeydown = (e) => {
+    const w = parseInt(getComputedStyle(drawer).width), step = e.shiftKey ? 64 : 16;
+    const to = { ArrowLeft: w + step, ArrowRight: w - step, Home: MIN, End: max() }[e.key];
+    if (to !== undefined) { e.preventDefault(); setW(to, true); }
+  };
+})();
+</script>
+</body>
+</html>
