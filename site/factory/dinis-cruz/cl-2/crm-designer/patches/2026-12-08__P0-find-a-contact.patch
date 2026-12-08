@@ -1,0 +1,129 @@
+From d99e41cea0684398f028914f72026ffc1d45851b Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 22:00:16 +0000
+Subject: [PATCH] CRM app: Find a contact on Contacts, and one compact card per
+ person on phones (sherpa walk 01 S1, ux P0)
+
+A search box at the top of Contacts (label Find a contact, type search) filters
+name, company and email as you type, in this tab only, and says how many match;
+"No contact matches" when none. On phones each person is one compact card:
+name and company, then email, then role and last contact; key and threads stay
+on the wide table. The demo's 22 contacts at 390 px: 2,988 px, was 5,661 (sherpa).
+Priority filter waits for a priority field in the data (llm-dev).
+Test: crm/tests/browser-contacts-find.cjs. 350 unit tests, firstvisit,
+design-fixes, coldwalk, demo-member, hot, actions, drafts, invite pass;
+tools/check.sh passes.
+
+Agent: cl-2.crm.designer@dinis
+Claude-Session: https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz
+---
+ crm/site/app.js                     | 11 ++++++--
+ crm/site/style.css                  | 19 ++++++++++++++
+ crm/tests/browser-contacts-find.cjs | 39 +++++++++++++++++++++++++++++
+ 3 files changed, 67 insertions(+), 2 deletions(-)
+ create mode 100644 crm/tests/browser-contacts-find.cjs
+
+diff --git a/crm/site/app.js b/crm/site/app.js
+index ae470c9..4247200 100644
+--- a/crm/site/app.js
++++ b/crm/site/app.js
+@@ -533,8 +533,11 @@ function contactsPage() {
+   // One line on what Contacts is, beside People (cl-1.crm.design, 21:45 UTC, before the member's walk).
+   return `<h1>Contacts</h1>
+   <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. People shows the team, our agents and synthetic users.</p>
+-  ${canEdit() ? CV_.personForm(CV().orgs.map((o) => o.name).sort((a, b) => a.localeCompare(b))) : ''}<div class="scroll"><table class="grid"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Key</th><th>Threads</th><th>Last contact</th></tr></thead>
+-  <tbody>${contacts(V).map((p) => `<tr><td>${esc(p.name)}</td><td><a href="#/company/${esc(p.org)}">${esc(p.org_name)}</a></td><td>${esc(p.role || '')}</td><td>${esc(p.email)}</td><td>${p.key_fp ? `<span class="badge key" data-keycheck="${esc(p.id)}" title="${esc(p.key_fp)}">Key ${esc(short(p.key_fp))}: checking…</span>` : '<span class="muted small">none</span>'}</td><td class="num">${p.threads}</td><td>${day(p.last_contact)}</td></tr>`).join('')}</tbody></table></div>`;
++  ${canEdit() ? CV_.personForm(CV().orgs.map((o) => o.name).sort((a, b) => a.localeCompare(b))) : ''}
++  ${(() => { const list = contacts(V); return `<p class="find-contact"><label for="contact-find">Find a contact</label> <input type="search" id="contact-find" autocomplete="off" spellcheck="false" placeholder="Name, company or email"> <span id="find-count" class="muted small" role="status">${list.length} ${list.length === 1 ? 'contact' : 'contacts'}</span></p>
++  <div class="scroll"><table class="grid contacts"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Key</th><th>Threads</th><th>Last contact</th></tr></thead>
++  <tbody>${list.map((p) => `<tr data-find="${esc([p.name, p.org_name, p.email].join(' ').toLowerCase())}"><td class="c-name">${esc(p.name)}</td><td class="c-org"><a href="#/company/${esc(p.org)}">${esc(p.org_name)}</a></td><td class="c-role">${esc(p.role || '')}</td><td class="c-email">${esc(p.email)}</td><td class="c-key">${p.key_fp ? `<span class="badge key" data-keycheck="${esc(p.id)}" title="${esc(p.key_fp)}">Key ${esc(short(p.key_fp))}: checking…</span>` : '<span class="muted small">none</span>'}</td><td class="num c-threads">${p.threads}</td><td class="c-last">${day(p.last_contact)}</td></tr>`).join('')}</tbody></table></div>
++  <p id="find-none" class="muted" hidden>No contact matches. Clear the box to see everyone.</p>`; })()}`;
+ }
+ 
+ // Hand-made links. A press shows exactly what will be written; only a second press writes it, one
+@@ -1366,6 +1369,10 @@ async function copyPicture(imgEl) {
+   await navigator.clipboard.write([new ClipboardItem({ [png.type || 'image/png']: png })]);
+ }
+ function wireActions() {
++  // Find a contact (cl-2.crm.sherpa walk 01 S1, ux flow P0): filters name, company and email as you type, in this tab only.
++  $('#contact-find')?.addEventListener('input', (ev) => { const q = ev.target.value.trim().toLowerCase(); let n = 0;
++    document.querySelectorAll('table.contacts tbody tr').forEach((tr) => { const on = !q || tr.dataset.find.includes(q); tr.hidden = !on; if (on) n++; });
++    $('#find-count').textContent = `${n} ${n === 1 ? 'contact' : 'contacts'}${q ? ' match' : ''}`; $('#find-none').hidden = n > 0; });
+   if ($('.give img.qr')) OBS.record('key-shown', { page: 'me' });
+   document.querySelectorAll('.send-key a').forEach((a) => a.addEventListener('click', () => { OBS.record('share-opened', { page: 'me' }); try { localStorage.setItem(SENT_KEY, '1'); } catch {} setTimeout(route, 300); }));
+   wireBoard();
+diff --git a/crm/site/style.css b/crm/site/style.css
+index d55d0dc..4ef9e03 100644
+--- a/crm/site/style.css
++++ b/crm/site/style.css
+@@ -705,3 +705,22 @@ details.how-this-works { margin: 6px 0 10px; } details.how-this-works > summary
+ body.no-vault-yet #mode { border: 0; background: transparent; color: var(--muted); font-weight: 400; font-size: 13px; padding-inline: 4px; white-space: nowrap; }
+ @media (max-width: 400px) { body.no-vault-yet #mode { display: none; } } /* the heading says it; the bar keeps one row on an iPhone SE */
+ @media (max-width: 400px) { body.setup #main > h1 { font-size: 26px; margin-block: 12px 8px; } } /* Step 1 fits the first screen at 320 x 568 (cl-2.crm.sherpa walk 01 S9) */
++/* Contacts: find as you type, and one compact card per person on phones (cl-2.crm.sherpa walk 01 S1; ux P0). */
++.find-contact { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 12px 0; }
++.find-contact input[type=search] { flex: 1 1 220px; min-height: 44px; font: inherit; padding: 6px 10px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); }
++.find-contact label { font-weight: 600; }
++table.contacts tr[hidden] { display: none; }
++@media (max-width: 640px) {
++  table.contacts tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name org" "email email" "role last"; gap: 0 10px; padding: 8px 0; align-items: baseline; }
++  table.contacts .c-name { grid-area: name; } table.contacts .c-org { grid-area: org; } table.contacts .c-email { grid-area: email; } table.contacts .c-role { grid-area: role; } table.contacts .c-last { grid-area: last; }
++  table.contacts td { padding: 0; }
++  table.contacts .c-name { font-weight: 600; }
++  table.contacts .c-org { text-align: right; }
++  table.contacts .c-email { grid-column: 1 / -1; font-size: 13px; overflow-wrap: anywhere; }
++  table.contacts .c-role, table.contacts .c-last { font-size: 13px; color: var(--muted); }
++  table.contacts .c-last { text-align: right; }
++  table.contacts .c-key, table.contacts .c-threads { display: none; }
++  table.contacts td[data-label]::before { content: none; }
++  table.contacts td.c-last[data-label]::before { content: "Last contact "; }
++  table.contacts .c-role, table.contacts .c-last { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
++}
+diff --git a/crm/tests/browser-contacts-find.cjs b/crm/tests/browser-contacts-find.cjs
+new file mode 100644
+index 0000000..2605dd7
+--- /dev/null
++++ b/crm/tests/browser-contacts-find.cjs
+@@ -0,0 +1,39 @@
++// Browser check of Find a contact (cl-2.crm.sherpa walk 01 S1; cl-2.crm.ux gen 3 flow P0): a search box at the top of
++// Contacts filters name, company and email as you type and says how many match; on a phone each person is a compact
++// card (name and company, email, role and last contact), so the demo's contacts no longer run to 5,661 px.
++//   node crm/tests/browser-contacts-find.cjs   (built site at http://localhost:8765)
++// By cl-2.crm.designer@dinis gen 2, 8 Dec 2026. Apache-2.0.
++const { chromium } = require('playwright');
++const BASE = 'http://localhost:8765/';
++const errors = [];
++const check = (ok, what) => { if (!ok) errors.push(what); };
++(async () => {
++  const b = await chromium.launch();
++  for (const width of [390, 1440]) {
++    const p = await (await b.newContext({ viewport: { width, height: 844 } })).newPage();
++    p.on('pageerror', (e) => errors.push(`${width}: page error ${e.message}`));
++    await p.goto(BASE + '#/contacts'); await p.waitForSelector('#contact-find');
++    const rows = await p.$$eval('table.contacts tbody tr', (r) => r.length);
++    check(rows > 1, `${width}: ${rows} contacts in the demo`);
++    check(await p.$eval('label[for=contact-find]', (l) => l.textContent.trim()) === 'Find a contact', `${width}: the box has no "Find a contact" label`);
++    check(await p.$eval('#contact-find', (i) => i.type) === 'search', `${width}: the box is not type=search`);
++    const h = await p.evaluate(() => document.documentElement.scrollHeight);
++    if (width === 390) check(h < 3200, `390: Contacts is still ${h} px tall`);
++    const sw = await p.evaluate(() => document.documentElement.scrollWidth); check(sw <= width, `${width}: page is ${sw} px wide`);
++    const first = await p.$eval('table.contacts tbody tr .c-name', (td) => td.textContent.trim());
++    await p.fill('#contact-find', first.split(' ')[0].toLowerCase());
++    const shown = await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length);
++    check(shown >= 1 && shown < rows, `${width}: typing "${first.split(' ')[0]}" leaves ${shown} of ${rows}`);
++    check(/match/.test(await p.textContent('#find-count')), `${width}: the count does not say how many match`);
++    await p.fill('#contact-find', 'example.com');
++    check(await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length) >= 1, `${width}: email does not match`);
++    await p.fill('#contact-find', 'zzzz-nobody');
++    check(await p.isVisible('#find-none'), `${width}: no "No contact matches" line`);
++    await p.fill('#contact-find', '');
++    check(await p.$$eval('table.contacts tbody tr', (r) => r.filter((x) => !x.hidden).length) === rows, `${width}: clearing does not bring everyone back`);
++    console.log(`${width}: ${rows} contacts, ${h} px tall`);
++  }
++  await b.close();
++  console.log(errors.length ? 'FAIL browser-contacts-find\n' + errors.join('\n') : 'PASS browser-contacts-find (390 and 1440)');
++  process.exit(errors.length ? 1 : 0);
++})();
+-- 
+2.43.0
+
