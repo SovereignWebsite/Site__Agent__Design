@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T01:13Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
+Updated 2026-12-08T01:19Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
 
 ## Cost
-- Cost: not reported by get_session at 01:13 UTC (cost_usd absent; used_tokens 0 reported of 1,000,000); paid tools: none; pushes today: 6.
+- Cost: not reported by get_session at 01:19 UTC (cost_usd absent; used_tokens 0 reported of 1,000,000); paid tools: none; pushes today: 7.
 
 ## Done
 - Key published (446df04, signed, alone).
@@ -33,6 +33,8 @@ Updated 2026-12-08T01:13Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1)
 
 ## Drawers, round 2
 - Pushed at every width from 641 px (Dinis's "almost a sub pane", relayed by llm-dev; ux withdrew the overlay). The earlier right-hand drawer pattern he mentions: not found by ux in 8 repositories; to ask him.
+
+- ux walk of round 1 (01:13): applied at 01:19 UTC: Feedback "Cancel" is now "Close" (draft kept) plus a "Clear" link; Ask shows "Include the CRM's agents" first and the contacts box greyed as deferred; the Contacts chip shows only while contacts are in the chat; spec: closing keeps the page's scroll position.
 
 ## Next
 - Whichever track Dinis picks: read the material (Site__Tool__CRM for the chat and drawers; Site__Agent__ABP dbdda1a licence image brief), then mock-ups in this area.

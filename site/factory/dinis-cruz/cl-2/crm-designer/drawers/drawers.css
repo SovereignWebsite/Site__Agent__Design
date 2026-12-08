@@ -60,3 +60,5 @@ h1 { font-size: 22px; margin: 16px 0 8px; } h2 { font-size: 17px; margin: 20px 0
 .width { position: absolute; left: 12px; bottom: 8px; font-size: 12px; color: var(--muted); background: var(--chip); padding: 1px 6px; border-radius: 4px; }
 .width[hidden] { display: none; }
 @media (max-width: 640px) { .drawer { width: 100vw; } .handle { display: none; } }
+.link { background: transparent; border: 0; color: var(--accent); text-decoration: underline; padding: 2px 4px; }
+.chip[hidden], .link[hidden] { display: none; }

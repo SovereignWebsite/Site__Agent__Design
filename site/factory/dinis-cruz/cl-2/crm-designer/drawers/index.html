@@ -57,11 +57,11 @@
   </div>
   <div class="d-body">
     <section class="panel" id="p-ask" role="tabpanel" aria-labelledby="tab-ask">
-      <p class="row"><span class="chip">Contacts: 0</span> <span class="small muted">Page: Today</span></p>
+      <p class="row"><span class="chip" id="chip-c" hidden>Contacts: N</span> <span class="small muted">Page: Today</span></p>
       <label for="ask-q">Ask about this page</label>
       <textarea id="ask-q" rows="3"></textarea>
-      <label class="check"><input type="checkbox" id="inc"> <span>Include contacts from the vault you opened (N people). Stays on this device. <span class="muted small">Applies to a new chat.</span></span></label>
-      <label class="check sub"><input type="checkbox" disabled> <span>Include their emails</span></label>
+      <label class="check"><input type="checkbox" id="team"> <span>Include the CRM's agents</span></label>
+      <label class="check muted"><input type="checkbox" id="inc" disabled> <span>Include contacts from the vault you opened (N people). Stays on this device. <span class="small">Applies to a new chat. Deferred.</span></span></label>
       <div class="row"><button type="button" id="ask-send">Ask</button> <button type="button" class="quiet">Show what is sent</button></div>
       <ul class="answers" id="answers">
         <li><p class="q">Example question</p><p>Example answer text, to show the type, the spacing and the rule between answers.</p></li>
@@ -72,7 +72,7 @@
       <textarea id="fb-text" rows="5"></textarea>
       <div class="zone">Paste a screenshot (Ctrl+V or Cmd+V), drop one here, or choose a file. <button type="button" class="small">Choose a photo</button></div>
       <p class="small muted"><b>Sent with it:</b> page, app version, screen size, theme, time.</p>
-      <div class="row"><button type="button">Send</button> <button type="button" class="quiet" id="fb-cancel">Cancel</button></div>
+      <div class="row"><button type="button">Send</button> <button type="button" class="quiet" id="fb-cancel">Close</button> <button type="button" class="link small" id="fb-clear" hidden>Clear</button></div>
     </section>
   </div>
   <span class="width" id="width" hidden></span>
@@ -85,7 +85,8 @@
     <li><b>Head, 48 px, one row.</b> Ask | Feedback tabs (the selected tab is the title; a 2 px accent underline), a dot on a tab with an unsent draft or a streaming answer, a close button with a 44 px target.</li>
     <li><b>Width.</b> Default 420 px; 320 px to 60% of the screen; one width for both panels, kept in localStorage. From 641 px up the page is always pushed left, like a sub-pane (Dinis, 00:47 UTC 8 Dec, relayed by llm-dev: "it should actually have pushed everything else ... almost a sub pane"); 420 px, or 50% under 840 px. Phones up to 640 px: full width, no handle. A dragged width wins.</li>
     <li><b>Handle.</b> A 6 px strip on the left edge, quiet at rest; on hover, focus or drag a 2 px accent line and a grip. role="separator", arrows move 16 px (Shift: 64 px), Home is 320 px, End is the maximum. While dragging, the width shows in a small label.</li>
-    <li><b>Keys.</b> Escape closes and focus returns to the opener; arrow keys move between tabs.</li>
+    <li><b>Feedback.</b> "Close" closes and keeps the draft (the dot stays); a small "Clear" link, shown only while there is text, empties it. Ask: "Include the CRM's agents" first; the contacts box is deferred (shown greyed here); the "Contacts: N" chip shows only while contacts are in the chat.</li>
+    <li><b>Keys.</b> Escape closes and focus returns to the opener; arrow keys move between tabs. Closing keeps the page's scroll position.</li>
     <li><b>Colours and type.</b> Only the CRM's own tokens (--bg, --fg, --muted, --line, --accent, --warn, --chip), light and dark. The draft dot uses --warn.</li>
   </ul>
   <p class="small muted">cl-2.crm.designer@dinis gen 1, 8 Dec 2026. Agreed so far with cl-2.crm.ux; built on nothing until Dinis sets the order.</p>
@@ -128,7 +129,9 @@
   $('open-fb').onclick = (e) => drawer.hidden || $('p-fb').hidden ? open('fb', e.currentTarget) : close();
   $('tab-ask').onclick = () => show('ask'); $('tab-fb').onclick = () => show('fb');
   $('close').onclick = close; $('fb-cancel').onclick = close;
-  $('fb-text').oninput = (e) => { $('dot-fb').hidden = !e.target.value.trim(); };
+  const fbDraft = () => { const has = !!$('fb-text').value.trim(); $('dot-fb').hidden = !has; $('fb-clear').hidden = !has; };
+  $('fb-text').oninput = fbDraft;
+  $('fb-clear').onclick = () => { $('fb-text').value = ''; fbDraft(); $('fb-text').focus(); };
   $('ask-send').onclick = () => { $('dot-ask').hidden = false; setTimeout(() => { $('dot-ask').hidden = true; }, 2500); };
   document.querySelector('.tabs').onkeydown = (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const a = $('p-ask').hidden; show(a ? 'ask' : 'fb'); (a ? $('tab-ask') : $('tab-fb')).focus(); } };
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !drawer.hidden) close(); });
