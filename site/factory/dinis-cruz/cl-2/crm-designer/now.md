@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T01:19Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
+Updated 2026-12-08T02:15Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
 
 ## Cost
-- Cost: not reported by get_session at 01:19 UTC (cost_usd absent; used_tokens 0 reported of 1,000,000); paid tools: none; pushes today: 7.
+- Cost: not reported by get_session at 02:15 UTC (cost_usd absent; used_tokens 0 reported of 1,000,000); paid tools: none; pushes today: 9.
 
 ## Done
 - Key published (446df04, signed, alone).
@@ -30,6 +30,11 @@ Updated 2026-12-08T01:19Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1)
 - ABP R14: role.md now says I never create, delete or rename a repository, even with Dinis's yes. ABP R1: Dinis to confirm my lane in this session.
 - Compact hook patch redone on the Security pattern (5a411ea): finds the agent from the active public key whose session is this one; never opens ~/.sw-secret. Applies cleanly on dev; design.b or Dinis applies it.
 - Parent is now cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ).
+
+## Icon top bar (my part of Dinis's 02:07 UTC CRM feedback, relayed by my parent at 02:09)
+- Split: llm-dev the SG/Send token kept sealed in the browser and a clear write result; ux "Other" on every decision and a denser layout; me icon navigation at the top. Google integrations went to b.maestro.
+- Plan and mock-up (02:15 UTC): nav/index.html (spec underneath), screenshots nav-wide, nav-mid, nav-mid-dark, nav-phone. Icons only from 641 px, the current page labelled, tips on hover and focus; one 52 px row; phones keep icon and label in the Menu list. Inline SVG sprite drawn here, no paid generation.
+- Next: once the plan is agreed, a signed patch on Site__Tool__CRM dev df1c97d (firstvisit.mjs menuHtml, tests/ux-menu.test.mjs, style.css, index.html sprite), tests passing, to my parent.
 
 ## Licence review results (re-checks of 8c3db6c, by 01:19 UTC)
 - Accountant: PASS (Site__Agent__Accountant 6a76e26). Security: PASS (Site__Agent__Security b343a19). JML: J3 met; only J2 (the hook) open, not blocking (Site__Agent__JML). ABP: R14 met (Site__Agent__ABP 70139d6); still CONDITIONS on R1 (Dinis's lane words here) and the hook.
