@@ -31,6 +31,9 @@ Updated 2026-12-08T01:19Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1)
 - Compact hook patch redone on the Security pattern (5a411ea): finds the agent from the active public key whose session is this one; never opens ~/.sw-secret. Applies cleanly on dev; design.b or Dinis applies it.
 - Parent is now cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ).
 
+## Licence review results (re-checks of 8c3db6c, by 01:19 UTC)
+- Accountant: PASS (Site__Agent__Accountant 6a76e26). Security: PASS (Site__Agent__Security b343a19). JML: J3 met; only J2 (the hook) open, not blocking (Site__Agent__JML). ABP: R14 met (Site__Agent__ABP 70139d6); still CONDITIONS on R1 (Dinis's lane words here) and the hook.
+
 ## Drawers, round 2
 - Pushed at every width from 641 px (Dinis's "almost a sub pane", relayed by llm-dev; ux withdrew the overlay). The earlier right-hand drawer pattern he mentions: not found by ux in 8 repositories; to ask him.
 
