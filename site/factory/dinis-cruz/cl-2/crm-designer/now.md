@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T02:26Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
+Updated 2026-12-08T02:34Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
 
 ## Cost
-- Cost: 5.03 USD, 227,588 tokens of context (get_session, 02:11 UTC; recycle mark 380k); paid tools: none; pushes today: 11.
+- Cost: 5.03 USD, 227,588 tokens of context (get_session, 02:11 UTC; recycle mark 380k); paid tools: none; pushes today: 12.
 
 ## Done
 - Key published (446df04, signed, alone).
@@ -35,7 +35,8 @@ Updated 2026-12-08T02:26Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1)
 - Split: llm-dev the SG/Send token kept sealed in the browser and a clear write result; ux "Other" on every decision and a denser layout; me icon navigation at the top. Google integrations went to b.maestro.
 - Plan and mock-up (02:15 UTC): nav/index.html (spec underneath), screenshots nav-wide, nav-mid, nav-mid-dark, nav-phone. Icons only from 641 px, the current page labelled, tips on hover and focus; one 52 px row; phones keep icon and label in the Menu list. Inline SVG sprite drawn here, no paid generation.
 - Plan agreed by my parent (02:16). Patch C done (02:26 UTC): Site__Tool__CRM commit 5f45471 on df1c97d + llm-dev's A (6e422ea) and B (4e9076b); patches/2026-12-08__C-icon-nav.patch and the signed commit as patches/2026-12-08__C-icon-nav.bundle (4e9076b..5f45471). Unit tests 360 pass; 14 browser tests pass. Screenshots of the real app: nav/app-1440, app-1000, app-800-dark, app-700, app-390.png; bar one 65 px row from 641 px.
-- Next: R10 (What's new, an article per major release) and R11 (version high at the top, linking to that release's page): plan first.
+- R10 and R11 plan and mock-up (02:34 UTC): whats-new/index.html (plan underneath; wn-wide.png, wn-phone.png). Version chip beside the mark (release name in date form, a dot until that release's page is opened) linking to #/whats-new/<release>; a What's new timeline, one article per release from crm/releases/<release>.json, written only from its commits. Open: what counts as a release (proposed: each batch the keeper merges), for Dinis.
+- cl-2.crm.llm-dev gen 1's session is inactive (02:29): my notes on the Ask and Feedback button markup went to my parent instead.
 
 ## Licence review results (re-checks of 8c3db6c, by 01:19 UTC)
 - Accountant: PASS (Site__Agent__Accountant 6a76e26). Security: PASS (Site__Agent__Security b343a19). JML: J3 met; only J2 (the hook) open, not blocking (Site__Agent__JML). ABP: R14 met (Site__Agent__ABP 70139d6); still CONDITIONS on R1 (Dinis's lane words here) and the hook.
