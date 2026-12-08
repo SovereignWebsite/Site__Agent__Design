@@ -39,7 +39,8 @@
   "cl-2.crm.conductor gen 5 (parent)": "session_01Kw9UwEKr6iCbSeUVJB2ouN",
   "cl-2.crm.ux gen 3 (flows)": "session_01Kw9UwEg8FKswKKDGQb4rce",
   "cl-2.crm.llm-dev gen 3 (builds)": "session_01Kw9UwBnyB2i5icazZ8Mmcd",
-  "cl-2.licence-to-operate gen 9": "session_01Kw9UwE9WVi6au8wqbGK4XW"
+  "cl-2.licence-to-operate gen 9": "session_01Kw9UwE9WVi6au8wqbGK4XW",
+  "cl-2.accountant gen 6": "session_01Kw9UwBAGoPCpq2ngGgtz9o"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",

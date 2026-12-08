@@ -85,9 +85,10 @@
       <li><b>Contact found</b><span class="s">from vault</span></li>
       <li><b>Message defined</b><span class="s">from vault</span></li>
       <li><b>Draft made</b><span class="s">from vault</span></li>
-      <li><b>Email sent</b><span class="s">not yet</span></li>
+      <li><b>Sent</b><span class="s">not yet</span></li>
       <li><b>Reply received</b><span class="s">not yet</span></li>
-      <li><b>Follow-up</b><span class="s">not yet</span></li>
+      <li><b>Follow-up drafted</b><span class="s">not yet</span></li>
+      <li><b>Follow-up sent</b><span class="s">not yet</span></li>
       <li><b>Sale</b><span class="s">not yet</span></li>
     </ol>
 
@@ -211,7 +212,7 @@
     <li>From 1000 px a 216 px section rail, not one row of links: the section now has 16 entries (Messages, Experiments and Features join), more than one row holds. Groups: Follow up, What we build, The team, How it is built, Join; the current page marked (aria-current, a 3 px accent edge); counts beside Requests and Decisions (warn tone while any is overdue). Under 1000 px the rail becomes one row of tabs under the bar, scrolling sideways, Overview, Requests and Decisions first.</li>
     <li>Content fluid up to 1180 px for lists; prose blocks keep a 704 px measure.</li>
     <li>/admin/, in ux's order: Where we are (A8), Waiting on you (A1), then Your requests beside The team; "How this site was made" moves to /admin/how/.</li>
-    <li>Where we are: the end-to-end path as seven steps (contact found, message defined, draft made, email sent, reply received, follow-up, sale), each "not yet" or "first on (date)", read from the opened vault, never by hand. A reached step gets the accent top edge.</li>
+    <li>Where we are: the end-to-end path as eight steps, the same list as the contact card (contact found, message defined, draft made, sent, reply received, follow-up drafted, follow-up sent, sale), each "not yet" or "first on (date)", read from the opened vault, never by hand. A reached step gets the accent top edge.</li>
     <li>Waiting on you: one line per decision, about 32 to 40 px: title, who waits, since, due (only when set). No "Decides" line. Seven rows take about 280 px instead of 1198.</li>
     <li>Every block: title, then source and read time on the right; older than 24 hours shows "read N days ago" in the warn tone.</li>
     <li>Rows, not cards, from 561 px of content width; cards below (container queries, so an open drawer reflows the page rather than squeezing it).</li>

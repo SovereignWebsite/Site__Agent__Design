@@ -26,6 +26,7 @@ Updated 2026-12-08T21:39Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 2)
 - Times: my 21:35 and 21:50 in messages to ux and my parent were not read from date -u (ux caught it); from now every time comes from date -u in the same call.
 - Teammates now: ux gen 3 session_01Kw9UwEg8FKswKKDGQb4rce; llm-dev gen 3 session_01Kw9UwBnyB2i5icazZ8Mmcd.
 - 21:42 ux round 2 walk fixed (UX d9eb534): under 640 px no edge tabs, Ask and Feedback in the top bar; requests in his words from requests.md f089a54 (two lines, full on hover or focus); the drawer named by the open panel; Waiting on you rows wrap on narrow content. Screenshots kept out of Git (scratchpad only). Licence fixes in e8e61ec.
+- 21:46 person view round 2 from ux's walk (UX 2026-12-08__designer-person-round1-walk.md): next step and its action right after the name; one eight-step path shared with Admin (contact found, message defined, draft made, sent, reply received, follow-up drafted, follow-up sent, sale); Copy for Gmail or LinkedIn until the Gmail lane works; neutral starred Priority; read time labelled illustrative; Sessions empty state. Accountant reviewer is now gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o).
 - Open with Dinis (via llm-dev): drawers on wide screens push the page aside (his 00:47 words) or lie over it (the workbench does).
 
 # Gen 1 (record)
