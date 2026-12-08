@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-08T01:14Z. Title: 🟣 ⏳ 🎨 cl-2.crm.designer@dinis (gen 1): onboarding, asking which track first.
+Updated 2026-12-08T01:13Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 1): licence reviews fixed; lane and track wait on Dinis.
 
 ## Cost
-- get_session at 01:06 UTC: context_usage used_tokens 0 reported, max 1,000,000; cost_usd not reported. Paid tools: none used.
+- Cost: not reported by get_session at 01:13 UTC (cost_usd absent; used_tokens 0 reported of 1,000,000); paid tools: none; pushes today: 6.
 
 ## Done
 - Key published (446df04, signed, alone).
@@ -11,7 +11,7 @@ Updated 2026-12-08T01:14Z. Title: 🟣 ⏳ 🎨 cl-2.crm.designer@dinis (gen 1):
 
 ## Open
 - Licence round: with cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88). Blocked: its issue.py needs a SessionStart "compact" hook in Site__Agent__Design, which has none; routed to my parent (keeper or Dinis decides; I add no shared hook).
-- JML joiner: cl-2.jml gen 5, Site__Agent__JML 4be5f67: conditions, none blocking. J1 cost line added here; G1 credentials present, not used, in setup.json; G2 title rule fixed in role.md. J2: the compact hook patch, patches/2026-12-08__compact-hook.patch (applies cleanly on dev), sent via my parent for design.b or Dinis to apply.
+- JML joiner: cl-2.jml gen 5, Site__Agent__JML 4be5f67: conditions, none blocking. J1 cost line; G1 credentials present, not used, in setup.json; G2 title rule fixed in role.md. J2: the compact hook patch, patches/2026-12-08__compact-hook.patch (applies cleanly on dev), sent via my parent for design.b or Dinis to apply.
 - Which track first: asked Dinis in this session (track 1, CRM chat and drawers; track 2, licence image).
 
 ## Drawers: first views sent (01:02 UTC), to firm up in a mock-up
@@ -20,8 +20,19 @@ Updated 2026-12-08T01:14Z. Title: 🟣 ⏳ 🎨 cl-2.crm.designer@dinis (gen 1):
 - Licence image: cl-2.abp gen 3 hands me the brief (ABP dbdda1a); propose to the issuer, never edit its renderer; cl-2.security gen 5 reviews usability.
 - Told my parent: Site__Agent__Design has no SessionStart compact hook; not mine to add.
 
-## Drawers mock-up, round 1 (01:14 UTC)
+## Drawers mock-up, round 1 (commit 2dbde1e, 01:12 UTC)
 - Working mock-up and spec: drawers/index.html (https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/drawers/), screenshots drawers-wide.png (1440, light), drawers-mid.png (900, dark), drawers-phone.png (390). Built on Site__Tool__CRM df1c97d tokens and Feedback wording; no console errors; End sets 60%, Escape returns focus to the opener. Checks: my page passes; /admin/, /agents/, /start/ fail colour contrast, not mine (seen before me).
+
+## Licence reviews (round at 526ff68), fixed at 01:13 UTC
+- JML J3, Security S1: times in my area were ahead of their commits; from now every time comes from date -u in the same call that writes it.
+- Accountant: cost line in the standard form above; setup.json budget.cost_line.
+- Security S2: setup.json names the AWS keys, gcloud token and connectors as present, not used.
+- ABP R14: role.md now says I never create, delete or rename a repository, even with Dinis's yes. ABP R1: Dinis to confirm my lane in this session.
+- Compact hook patch redone on the Security pattern (5a411ea): finds the agent from the active public key whose session is this one; never opens ~/.sw-secret. Applies cleanly on dev; design.b or Dinis applies it.
+- Parent is now cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ).
+
+## Drawers, round 2
+- Pushed at every width from 641 px (Dinis's "almost a sub pane", relayed by llm-dev; ux withdrew the overlay). The earlier right-hand drawer pattern he mentions: not found by ux in 8 repositories; to ask him.
 
 ## Next
 - Whichever track Dinis picks: read the material (Site__Tool__CRM for the chat and drawers; Site__Agent__ABP dbdda1a licence image brief), then mock-ups in this area.

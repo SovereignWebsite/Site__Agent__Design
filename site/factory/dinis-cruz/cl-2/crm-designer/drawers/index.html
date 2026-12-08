@@ -83,7 +83,7 @@
   <ul class="spec">
     <li><b>One slot.</b> Ask and Feedback share one right-hand drawer; switching keeps Ask's chat and Feedback's draft. The bar button of the open panel shows pressed.</li>
     <li><b>Head, 48 px, one row.</b> Ask | Feedback tabs (the selected tab is the title; a 2 px accent underline), a dot on a tab with an unsent draft or a streaming answer, a close button with a 44 px target.</li>
-    <li><b>Width.</b> Default 420 px; 320 px to 60% of the screen; one width for both panels, kept in localStorage. 640 to 1100 px: over the page, non-modal, 420 px (50% under 840 px). 1100 px and up: the page is pushed left. Phones up to 640 px: full width, no handle. A dragged width wins.</li>
+    <li><b>Width.</b> Default 420 px; 320 px to 60% of the screen; one width for both panels, kept in localStorage. From 641 px up the page is always pushed left, like a sub-pane (Dinis, 00:47 UTC 8 Dec, relayed by llm-dev: "it should actually have pushed everything else ... almost a sub pane"); 420 px, or 50% under 840 px. Phones up to 640 px: full width, no handle. A dragged width wins.</li>
     <li><b>Handle.</b> A 6 px strip on the left edge, quiet at rest; on hover, focus or drag a 2 px accent line and a grip. role="separator", arrows move 16 px (Shift: 64 px), Home is 320 px, End is the maximum. While dragging, the width shows in a small label.</li>
     <li><b>Keys.</b> Escape closes and focus returns to the opener; arrow keys move between tabs.</li>
     <li><b>Colours and type.</b> Only the CRM's own tokens (--bg, --fg, --muted, --line, --accent, --warn, --chip), light and dark. The draft dot uses --warn.</li>

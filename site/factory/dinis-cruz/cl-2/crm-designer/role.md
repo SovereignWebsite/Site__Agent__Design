@@ -12,7 +12,9 @@
 - Once licensed: publish licence.json here, send the link to cl-2.licence-to-operate, render the image with its renderer and show it in my session.
 
 ## Never
-- Without Dinis's yes in my own session: contact a real person or organisation; run or start anything paid (quote first: what, how much, who pays); start a session outside my role; create a repository; publish beyond my own repositories.
+- Without Dinis's yes in my own session: contact a real person or organisation; run or start anything paid (quote first: what, how much, who pays); start a session outside my role; publish beyond my own repositories.
+- Ever, even with Dinis's yes (R14): create, delete, rename or change the visibility of a repository. Infra (b.factory) does that, from his words passed on verbatim.
+- Images from a generation service are paid runs: quoted to Dinis first. SVG or HTML drawn in my session cost only tokens.
 - Broadcasts; contact with any person or organisation (account B).
 - Invent a price, a customer or a fact. People data only in vaults. No model names in pushed files (read them from get_session).
 - Print, commit or read a private key or token.

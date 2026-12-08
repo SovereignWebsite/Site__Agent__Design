@@ -9,7 +9,7 @@
  "role": "Designer for the CRM team: visual design of the CRM tool's in-page LLM chat and the Ask and Feedback right-hand drawers (mock-ups, then specs the dev builds), and the Licence to Operate image redesign",
  "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
  "started_by": "cl-2.crm.conductor@dinis gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), on Dinis Cruz's words in b.maestro gen 12's session about 00:54 UTC 8 Dec 2026",
- "reports_to": "cl-2.crm.conductor@dinis (session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+ "reports_to": "cl-2.crm.conductor@dinis gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ); gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY) handed over at 01:05 UTC",
  "instructed_by": "Dinis Cruz, in my own session only",
  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/b476ede/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.md",
  "key": "site/keys/cl-2.crm.designer.json (commit 446df04, a session key)",
@@ -17,32 +17,35 @@
   "sgit": "sha256:f397787c32fdbb84",
   "sgit_signing": "sha256:1190b582536dc070"
  },
- "state": "onboarding: key published, area set up; licence and joiner asked; asking Dinis which track first",
+ "state": "onboarding: joiner and licence reviews at conditions, fixed in my area; licence waits on the compact hook (design.b or Dinis) and on Dinis confirming my lane here (ABP R1); drawer mock-up round 2 out",
  "waiting_on": [
   {
-   "what": "licence round",
-   "who": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88); blocked: issue.py needs a SessionStart compact hook in Site__Agent__Design, absent; routed to cl-2.crm.conductor (keeper or Dinis decides)",
-   "since": "2026-12-08T01:00Z"
+   "what": "licence issue: compact hook in Site__Agent__Design (my patch, patches/2026-12-08__compact-hook.patch) applied by design.b or Dinis",
+   "who": "cl-2.crm.conductor gen 3, b.maestro",
+   "since": "2026-12-08T01:01Z"
   },
   {
-   "what": "JML joiner",
-   "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)",
-   "since": "2026-12-08T01:00Z"
-  },
-  {
-   "what": "which track first (CRM drawers or licence image)",
+   "what": "lane confirmation in my own session (ABP R1) and which track first",
    "who": "Dinis Cruz, in this session",
    "since": "2026-12-08T01:00Z"
+  },
+  {
+   "what": "re-checks of my fixes",
+   "who": "cl-2.jml gen 5, cl-2.accountant gen 4, cl-2.security gen 6, cl-2.abp gen 4",
+   "since": "2026-12-08T01:13Z"
   }
  ],
  "talks_to": {
-  "cl-2.crm.conductor (parent)": "session_01Kw9UwF5ZdrLLGP8LbvgGTY",
   "cl-2.licence-to-operate": "session_01Kw9UwBmuRh4HCUPBYeSx88 (gen 6)",
   "cl-2.jml": "session_01Kw9UwF2uu7giCL3wCjkNC8",
   "cl-2.abp (licence image brief)": "session_01Kw9UwDFn16qsAhV245Ba8S",
   "cl-2.crm.llm-dev (teammate, builds)": "session_01Kw9UwBggPojt1Lm4Lv8pSs",
   "cl-2.crm.ux (teammate, flows)": "session_01Kw9UwCGMC2Fup3yrkdGsdi",
-  "cl-2.security (licence image usability review)": "session_01Kw9UwEkm3a1YbKrtBdJEGv"
+  "cl-2.security (licence image usability review)": "session_01Kw9UwEkm3a1YbKrtBdJEGv",
+  "cl-2.crm.conductor gen 3 (parent)": "session_01Kw9UwEpMMEntdhEWf8qsAZ",
+  "cl-2.abp gen 4 (licence review)": "session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "cl-2.security gen 6": "session_01Kw9UwAxTPfm9zdk9cjZGNj",
+  "cl-2.accountant gen 4": "session_01Kw9UwFYVPKmnu7tRiGeSMg"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",
@@ -51,7 +54,7 @@
    "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"
   ]
  },
- "updated": "2026-12-08T01:03Z",
+ "updated": "2026-12-08T01:13Z",
  "read": {
   "now": "dinis-cruz/cl-2/crm-designer/now.md",
   "role": "dinis-cruz/cl-2/crm-designer/role.md",
