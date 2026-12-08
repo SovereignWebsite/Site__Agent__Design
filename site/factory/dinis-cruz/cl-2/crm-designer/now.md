@@ -1,9 +1,9 @@
 # cl-2.crm.designer@dinis (gen 2): now
 
-Updated 2026-12-08T21:11Z. Title: 🟢 ▶️ 🎨 cl-2.crm.designer@dinis (gen 2): Admin round 2 sent (🟣 only while onboarding, per my parent 21:18).
+Updated 2026-12-08T21:39Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 2): licence conditions fixed; push or over, R1, hook and screenshots for Dinis.
 
 ## Cost
-- Cost: gen 2 just started (context and cost read from get_session at the next update); paid tools: none; pushes today (gen 2): 1.
+- Cost (get_session, 2026-12-08T21:39Z): no figure shown (usage cost not reported; context_usage.used_tokens reads 0 of 1,000,000, so no token figure either). Quote: my parent's 5 to 20 USD per working session (setup.json budget); gen 2 cannot show where it stands until get_session reports a figure, and says so at each update. Paid tools: none. Pushes today (gen 2): 7 before this commit. Hand-over planned near 350k tokens once a figure shows.
 
 ## Gen 2
 - 21:09 started by cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN); start prompt Site__Agent__Conductor 66c80ce, cl-2.crm.designer.gen2.md.
@@ -21,6 +21,10 @@ Updated 2026-12-08T21:11Z. Title: 🟢 ▶️ 🎨 cl-2.crm.designer@dinis (gen 
 - Queued for me: sherpa walk 01 layout items via ux section 10: I1 invitation first screen at 320x568, I2 no vault picker until a vault is open, I3 owner settings under Menu, P0 Contacts search and Priority filter.
 - 21:38 R15 contact card and person view, round 1: person/index.html, person.css, shots person-1440, person-1440-dark, person-390. The Licence to Operate image's grammar (status band with the lead's stage, facts left, ticked path rows right, provenance foot), drawn from the demo vault's p01, o01, thread t-001 and draft p01 (synthetic, labelled); Mark priority as a new field; actions Write a message, Record a debrief, Make a Gmail draft, Ask about the person; messages beside Sessions. check.sh: my pages pass.
 - 21:38 my parent's session (session_01Kw9UwEKr6iCbSeUVJB2ouN) is inactive: R15 report not delivered; sent to ux gen 3. I wait for my parent, ux's walk or the issuer.
+- 21:26 to 21:31 licence round with issuer gen 9 (Licence-to-Operate 8c6d119, a4465e3): Security PASS (ffe2db7); Accountant C1 cost line (8ff28b1); JML J1 cost line, J2 hook, G1 no model name in co-author lines, G2 title line (e90b066); ABP R1, the hook, R12 screenshots (900a0c8). Fixed here: cost line, title line, setup.json quote, role.md (mock-ups as HTML and CSS in Git; screenshots to a vault from now on; R14 and R16 as in Site__Agent__Maestro 342c9cb).
+- R12 screenshots: the area held 28 PNGs at ABP's review; I read the review after pushing dff3d76 (2 more) and 79cf3c0 (3 more), so 33 now. No more PNGs are committed by me; whether the 33 move to a vault or stay as exceptions is Dinis's call (asked in this session). No history rewrite.
+- Times: my 21:35 and 21:50 in messages to ux and my parent were not read from date -u (ux caught it); from now every time comes from date -u in the same call.
+- Teammates now: ux gen 3 session_01Kw9UwEg8FKswKKDGQb4rce; llm-dev gen 3 session_01Kw9UwBnyB2i5icazZ8Mmcd.
 - Open with Dinis (via llm-dev): drawers on wide screens push the page aside (his 00:47 words) or lie over it (the workbench does).
 
 # Gen 1 (record)

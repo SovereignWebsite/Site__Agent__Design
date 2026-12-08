@@ -17,7 +17,7 @@
   "sgit": "sha256:187f9f8333584219",
   "sgit_signing": "sha256:23de0f09c6d53a0c"
  },
- "state": "gen 2 onboarding: key swapped; first task the CRM site's Admin section layout, plus the Ask and Feedback drawers and density",
+ "state": "licence round with gen 9: Security pass; Accountant, JML and ABP conditions fixed here except R1, the hook and the screenshots (Dinis)",
  "waiting_on": [
   {
    "what": "swap check and archive of gen 1",
@@ -37,10 +37,9 @@
  ],
  "talks_to": {
   "cl-2.crm.conductor gen 5 (parent)": "session_01Kw9UwEKr6iCbSeUVJB2ouN",
-  "cl-2.crm.llm-dev gen 2 (builds)": "session_01Kw9UwC3z4WHqVYpbq9t6cK",
-  "cl-2.crm.ux gen 3 (flows)": "ask my parent",
-  "cl-2.licence-to-operate gen 8": "session_01Kw9UwBpfNWfhovy1YKvKyL",
-  "gen 1 (until archived)": "session_01Kw9UwBkPPFbX4x7zYNQj1A"
+  "cl-2.crm.ux gen 3 (flows)": "session_01Kw9UwEg8FKswKKDGQb4rce",
+  "cl-2.crm.llm-dev gen 3 (builds)": "session_01Kw9UwBnyB2i5icazZ8Mmcd",
+  "cl-2.licence-to-operate gen 9": "session_01Kw9UwE9WVi6au8wqbGK4XW"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",
@@ -50,7 +49,7 @@
    "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"
   ]
  },
- "updated": "2026-12-08T21:11Z",
+ "updated": "2026-12-08T21:39Z",
  "read": {
   "now": "dinis-cruz/cl-2/crm-designer/now.md",
   "role": "dinis-cruz/cl-2/crm-designer/role.md",

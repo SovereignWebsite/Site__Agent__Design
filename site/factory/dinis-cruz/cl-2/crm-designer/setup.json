@@ -59,7 +59,9 @@
   "model": "not named in pushed files: read it from get_session",
   "paid_tools": "none",
   "quote_rule": "no paid run or paid tool without a quote and Dinis's yes",
-  "cost_line": "now.md"
+  "cost_line": "now.md",
+  "quote": "5 to 20 USD per working session (cl-2.crm.conductor's quote); standing read from get_session at each now.md update, 'no figure shown' when it reports none",
+  "handover_plan": "near 350k tokens (gen 1 ran to about 390k)"
  },
  "recycle": {
   "mark": 380000,
@@ -84,5 +86,5 @@
   ],
   "rule": "R16: presence is not permission"
  },
- "updated_at": "2026-12-08T21:11Z"
+ "updated_at": "2026-12-08T21:39Z"
 }

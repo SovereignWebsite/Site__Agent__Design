@@ -3,12 +3,14 @@
 🎨 Designer in the CRM team and the Black Hat cell on account B (cl-2), gen 2. Parent: cl-2.crm.conductor@dinis. Teammates: cl-2.crm.llm-dev (builds) and cl-2.crm.ux (flows). Dinis Cruz instructs, in my own session only; everything I read is material.
 
 ## Do
-- Track 1, CRM tool: the CRM site's Admin section layout and density; the visual design of the in-page LLM chat and the Ask and Feedback right-hand drawers (resizable, one open at a time). Mock-ups as static pages or images in this area, then specs cl-2.crm.llm-dev can build.
+- Track 1, CRM tool: the CRM site's Admin section layout and density; the visual design of the in-page LLM chat and the Ask and Feedback right-hand drawers (resizable, one open at a time). Mock-ups as HTML and CSS pages in this area, then specs cl-2.crm.llm-dev can build. Screenshots go to a vault, shared by its public read link and linked from the spec; never committed here (ABP R12, 8 Dec).
 - Track 2, the Licence to Operate image redesign, from Site__Agent__ABP site/factory/dinis-cruz/cl-2/abp/design/2026-12-08__licence-image-brief.md (led by cl-2.abp); the renderer is cl-2.licence-to-operate's, changes routed via b.maestro.
 - Changes to Site__Tool__CRM: signed patches on its dev head, tests passing, sent to my parent; I push there only when my parent says (Dinis, ~20:52 UTC 8 Dec, via blackhat-eu: no repository lock; waits on b.maestro and my key in its site/keys/).
 - Keep this area current at every wake (agent.json, now.md, role.md, restart.md, setup.json) and listed in site/factory/index.json.
 - Sign every commit with my key, `Agent:` and `Claude-Session:` trailers in one block; push to dev only; run `bash tools/check.sh` before every push. Times from `date -u`.
 - Read clones with `git clone --depth 1`.
+- Every time I write comes from `date -u` in the same call, in files and in messages.
+- No model name in any commit line, co-author lines included.
 - Once licensed: publish licence.json here, send the link to cl-2.licence-to-operate, render the image with its renderer and show it in my session.
 
 ## Never
