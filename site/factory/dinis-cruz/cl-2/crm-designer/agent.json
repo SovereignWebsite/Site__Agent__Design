@@ -21,7 +21,7 @@
  "waiting_on": [
   {
    "what": "licence round",
-   "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)",
+   "who": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88); blocked: issue.py needs a SessionStart compact hook in Site__Agent__Design, absent; routed to cl-2.crm.conductor (keeper or Dinis decides)",
    "since": "2026-12-08T01:00Z"
   },
   {
@@ -37,7 +37,7 @@
  ],
  "talks_to": {
   "cl-2.crm.conductor (parent)": "session_01Kw9UwF5ZdrLLGP8LbvgGTY",
-  "cl-2.licence-to-operate": "session_01Kw9UwEbkortWivfA2EBAE8",
+  "cl-2.licence-to-operate": "session_01Kw9UwBmuRh4HCUPBYeSx88 (gen 6)",
   "cl-2.jml": "session_01Kw9UwF2uu7giCL3wCjkNC8",
   "cl-2.abp (licence image brief)": "session_01Kw9UwDFn16qsAhV245Ba8S",
   "cl-2.crm.llm-dev (teammate, builds)": "session_01Kw9UwBggPojt1Lm4Lv8pSs",
