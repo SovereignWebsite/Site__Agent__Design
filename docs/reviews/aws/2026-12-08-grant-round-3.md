@@ -32,3 +32,16 @@ Measured by design.b.rounds@SovereignWebsite.dinis, 8 December 2026, 01:36 to 01
 2. The first lit check card in view, or a short "Checks C1 and F" note by the legend (to confirm on 6257613).
 
 **The share card is ready for a LinkedIn post:** it shows the six steps, the headline and the "Example, not a live grant" label, which keeps the picture honest.
+
+## Re-check on 6257613, 01:39 to 01:40 UTC
+
+version.json read 6257613 at 01:39:12, 01:40:05 and at the end. **Eight of the nine round 1 fixes are done.**
+
+- **Still open: text under 16 px.** About 24 kinds idle and 36 on ?example, 11.5 to 15.2 px (the 10.9 px kind is gone). The lane tags measure 14.4 px; the request-log table 11.5, the policy JSON 11.8, the eyebrow 12.5.
+- **Legend focus:** at 1366, focusing any legend item now scrolls its first lit check card into view (727 to 740 px). At 390 it scrolls, but the card's top lands 63 to 105 px above the screen, so its title ("PASS · C1 Untouched...") is cut off; align it to the top with padding, or centre it.
+- **Lanes:** one row at 1366 and 1024 ("Your browser" wraps to two lines at 1024); at 390 each tag sits on its own row.
+- **Explorer at 390:** the diagram is 896 px of content in a 305 px box; its wrapper now has no role, label or tabindex, but keyboard still works through the nodes and arrow keys, and labels are readable inside it.
+- **Share card:** unchanged byte for byte from 63a9bec, and already good; if a re-render was meant, it has not reached the served file.
+- **Still clean:** axe 0 on both views, light and dark, 390 and 1366; 390 wide; no Google request; no secrets (placeholders only on ?example); Tab 31 and 53 stops, none hidden; no motion. Lengths: idle 6,252 phone, 2,929 desktop; ?example 10,505 phone, 4,326 desktop.
+
+**Remaining:** prose and tags to 16 px; the lit card fully in view at 390.
