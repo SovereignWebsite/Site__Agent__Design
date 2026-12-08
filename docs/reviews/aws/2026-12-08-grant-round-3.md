@@ -45,3 +45,15 @@ version.json read 6257613 at 01:39:12, 01:40:05 and at the end. **Eight of the n
 - **Still clean:** axe 0 on both views, light and dark, 390 and 1366; 390 wide; no Google request; no secrets (placeholders only on ?example); Tab 31 and 53 stops, none hidden; no motion. Lengths: idle 6,252 phone, 2,929 desktop; ?example 10,505 phone, 4,326 desktop.
 
 **Remaining:** prose and tags to 16 px; the lit card fully in view at 390.
+
+## Short check on debc9e0 (v0.1.194), 01:44 UTC
+
+version.json read debc9e0 at 01:44:38, 01:44:57 and at the end. **All nine round 1 fixes are now in, and both round 3 points are fixed.**
+
+- **Text:** prose, labels, chips, PASS labels, lane tags and log headers are 16 px. What remains under 16 px is code-like and wraps: explorer detail values 13.1, request-card values 13.9 and notes 14.2, the policy JSON 14.1, check codes and evidence lines 15.2, the footer stamp 15. (The site's shared header, version line and GitHub link, is 12 px: a matter for the shared header, not this page.)
+- **Legend focus:** the first lit card is whole on screen at both widths (1366: top at 353 px, centred; 390: top at 104 to 152 px).
+- **axe 0** on both views, light and dark, 390 and 1366; **no overflow** at 390, 1024 or 1366; lane tags one line at 1024.
+- **Request log at 390:** What, Status and Where (time and waterfall hidden); "STATUS" and "WHERE" run together with no gap, and long names are cut with an ellipsis.
+- **Share card:** re-rendered, with a shorter proof line; banner, headline and six steps readable; the lower third is empty background.
+
+**Refinements left (none blocking):** a gap between the log's Status and Where headers at 390, and wrap rather than truncate long names there; fill or crop the share card's empty lower third (for example a larger flow band, or the line "Only the agent's container can open the sealed credentials"); the explorer detail values could go to 15 px like the other code.
