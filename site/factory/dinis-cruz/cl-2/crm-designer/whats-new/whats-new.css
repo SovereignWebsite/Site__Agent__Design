@@ -53,7 +53,7 @@ h1 { font-size: 22px; margin: 16px 0 8px; } h2 { font-size: 17px; margin: 20px 0
 .rel > li { position: relative; padding: 0 0 20px 20px; }
 .rel > li::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
 .rel > li.now::before { background: var(--accent); }
-.rel h3 { margin: 0; font-size: 17px; } .rel h3 a { color: var(--fg); text-decoration: none; } .rel h3 a:hover { text-decoration: underline; }
+.rel h2.rh { margin: 0; font-size: 17px; } .rel h2.rh a { color: var(--fg); text-decoration: none; } .rel h2.rh a:hover { text-decoration: underline; }
 .meta { font-size: 13px; color: var(--muted); margin: 2px 0 6px; font-variant-numeric: tabular-nums; }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 0; padding: 0; list-style: none; }
 .tags li { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--chip); }
