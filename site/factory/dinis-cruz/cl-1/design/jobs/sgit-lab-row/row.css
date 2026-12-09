@@ -3,7 +3,7 @@
 .card.list .lrow:last-child { border-bottom: 0; }
 .lrow svg, .art { flex: 0 0 72px; }
 .art { width: 72px; height: 54px; border-radius: 8px; background: var(--track); display: flex; align-items: center; justify-content: center; }
-.art span { font-size: 10px; color: var(--t2); }
+.art span { font-size: 10px; color: var(--t1); }
 .tbg { fill: var(--track); } .light .tbg { fill: #f2f2f7; } .dark .tbg { fill: #2c2c2e; }
 .light .track { fill: #e0e0e6; } .dark .track { fill: #3a3a3c; }
 .sq { stroke: var(--ol); stroke-width: .75; }
