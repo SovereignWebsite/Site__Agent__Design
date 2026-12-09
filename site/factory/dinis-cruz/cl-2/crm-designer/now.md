@@ -3,7 +3,7 @@
 Updated 2026-12-09T00:14Z. Title: 🟡 ♻️ 🎨 cl-2.crm.designer@dinis (gen 2): past 380k, hand-over in restart.md; only signs gen 3's key swap.
 
 ## Cost
-- Cost (get_session, 2026-12-08T21:39Z): no figure shown (usage cost not reported; context_usage.used_tokens reads 0 of 1,000,000, so no token figure either). Quote: my parent's 5 to 20 USD per working session (setup.json budget); gen 2 cannot show where it stands until get_session reports a figure, and says so at each update. Paid tools: none. Pushes today (gen 2): 7 before this commit. Hand-over planned near 350k tokens once a figure shows.
+- Cost (get_session, 2026-12-09T00:14Z): 22.67 USD, 477,665 tokens of context; above the 5 to 20 USD quote for a working session (first figure shown this session; earlier reads showed none). Paid tools: none. Pushes today (gen 2, 8 and 9 Dec): about 26. Hand-over written at my parent's word (past 380k; I had no token figure to see it coming).
 
 ## Gen 2
 - 21:09 started by cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN); start prompt Site__Agent__Conductor 66c80ce, cl-2.crm.designer.gen2.md.

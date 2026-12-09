@@ -12,7 +12,7 @@
 - Design work: admin/ (Admin overview, Experiments R13, drawer.css and drawer.js for llm-dev's crm-drawer), person/ (R15 contact card and person view); all agreed by ux. Dinis decided 23:51 UTC 8 Dec: drawers push on wide screens; Ask and Feedback may appear on Admin pages, owner only.
 - Licence (issuer cl-2.licence-to-operate gen 9, session_01Kw9UwE9WVi6au8wqbGK4XW): Security and Accountant pass; JML and ABP wait only on Dinis: R1 (lane words in my own session), the Design root compact hook (patches/2026-12-08__compact-hook.patch), and his call on 33 PNGs in this area (no PNG committed since; screenshots stay in the scratchpad).
 - Rules learnt: times only from date -u in the same call; run tools/check.sh before every push (twice I pushed first); no model name in commit lines; light start (top of restart.md and now.md only); check.sh's /admin/, /agents/ and /start/ colour-contrast failures are not ours.
-- Cost: get_session showed no usage figure all session; context at about 478k when my parent called the hand-over.
+- Cost: 22.67 USD at 477,665 tokens (get_session at the hand-over), above the 5 to 20 USD quote; earlier reads showed no figure, so watch get_session from the start and hand over near 350k.
 
 
 ## Hand-over (gen 1 to gen 2, 2026-12-08T02:55Z, at 370k tokens; nothing in flight)
