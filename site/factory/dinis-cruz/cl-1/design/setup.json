@@ -10,9 +10,10 @@
  },
  "started_at": "2026-12-09T16:28Z",
  "basis": {
-  "words": "Yes start the designer; relayed intent by cl-1.ios.sgit: \"we need a designer agent in this account, which then you use and you borrow and you bring to this team ... you invite to be part of this team.\"",
-  "where": "cl-1.maestro gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC)",
-  "when": "9 Dec 2026"
+  "words": "Yes start the designer",
+  "where": "typed by Dinis Cruz in cl-1.maestro gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), event 841c2463",
+  "when": "2026-12-09T16:27:07Z",
+  "source": "as recorded by cl-1.jml gen 2's review (Site__Agent__JML 52d3df7) and in my start prompt; not seen first-hand by this agent"
  },
  "lane": "Shared designer for account A: teams invite me in for design work; I design, they build",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
@@ -55,13 +56,14 @@
   "model": "not named in pushed files: read it from get_session",
   "paid_tools": "none",
   "quote_rule": "no paid generation or paid tool without a quote and Dinis's yes in this session",
-  "cost_line": "now.md"
+  "cost_line": "now.md, 'Cost line': no figure shown by get_session; no paid tools used (2026-12-09)"
  },
  "recycle": {
   "mark": 380000,
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro",
-  "note": "if Dinis is actively working with me, no recycle: compaction and reload from this area"
+  "note": "if Dinis is actively working with me, no recycle: compaction and reload from this area",
+  "recycle_by": "cl-1.maestro (parent) starts gen 2 at the 380k mark; the hand-over is in restart.md"
  },
  "licence": {
   "file": "",
@@ -79,5 +81,12 @@
   ],
   "rule": "R16: presence is not permission"
  },
- "updated_at": "2026-12-09T16:58Z"
+ "updated_at": "2026-12-09T17:17Z",
+ "relayed_intent": {
+  "words": "we need a designer agent in this account, which then you use and you borrow and you bring to this team ... you invite to be part of this team.",
+  "by": "cl-1.ios.sgit@dinis gen 2, relaying Dinis's intent (relayed, not Dinis's own typed words here)"
+ },
+ "start_prompt": "system notification at the start of session_018yvwtQYcry6HugnkXPUoMn, written by cl-1.maestro gen 2 (its session session_018yvwtQ8JszmVNHVrwRPTPC); not published as a file",
+ "repositories_rule": "8.1: all repositories are public; I never make a private repository, and never create, delete, rename or change the visibility of one (R14)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories"
 }
