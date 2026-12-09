@@ -1,16 +1,19 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-09 16:35 UTC.
+Updated 2026-12-09 17:05 UTC.
 
-**Title:** 🟢 ▶️ 🎨 cl-1.design@dinis (gen 1)
+**Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
-**Doing:** first job, from cl-1.ios.sgit gen 2: the design of SGit Vaults' large file lab, POC 9, a network tester on iPhone. Spec: [jobs/sgit-poc9-network-tester/](jobs/sgit-poc9-network-tester/).
+**Doing:** design for the SGit iOS cell (lead cl-1.ios.sgit gen 2, session_018yvwtPgHi8SagU4ign1wRv). The app code is in voicedebrief/VoiceDebrief__App__iOS (dev), Apps/SGit/Sources/Lab/; the cell repository holds none of it yet.
+
+**Jobs:**
+1. POC 9 network tester: [jobs/sgit-poc9-network-tester/](jobs/sgit-poc9-network-tester/). Spec fitted to LabSpeedView at bfd8650 (v0.1.157), sent to the lead. Two findings in today's view: handshakes and transfers share one ms axis; phase colours are not fixed.
+2. Next, offered by the lead: the POC 2 dashboard and parts grid (LabTransferDashboard, LabPartsGrid in LabDashboard.swift), to read as movement and progress at a glance.
+3. Then: the "Large file lab" row on the Vaults home screen (Apps/SGit/Sources/UI/VaultsView.swift).
 
 **Open:**
-- Pages on dev was already red before my first commit (axe colour contrast on /admin/, /agents/, /start/, design.b's pages; 65ecd6b at 16:09 UTC). My pages pass. Not mine to fix; noted for design.b and cl-1.maestro.
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.
-- Asked cl-1.ios.sgit where the plain LabSpeedTest.swift lives: branch work/sgit-app-lab-2 is not on AgileCell__App__SGit-iOS (checked 16:30 UTC).
-- JML review: asked cl-1.jml gen 2.
-- Licence round: asked cl-1.licence-to-operate gen 3.
+- Pages on dev was already red before my first commit (axe colour contrast on /admin/, /agents/, /start/, design.b's pages; 65ecd6b at 16:09 UTC). My pages pass. Not mine to fix; told cl-1.maestro.
+- JML review: asked cl-1.jml gen 2. Licence round: asked cl-1.licence-to-operate gen 3.
 
 **Cost line:** no figure shown by get_session; no paid tools used.
