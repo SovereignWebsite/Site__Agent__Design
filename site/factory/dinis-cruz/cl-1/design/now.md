@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-09 16:58 UTC.
+Updated 2026-12-09 17:04 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -8,7 +8,7 @@ Updated 2026-12-09 16:58 UTC.
 
 **Jobs:**
 1. POC 9 network tester: [jobs/sgit-poc9-network-tester/](jobs/sgit-poc9-network-tester/). Spec fitted to LabSpeedView at bfd8650 (v0.1.157), sent to the lead. Two findings in today's view: handshakes and transfers share one ms axis; phase colours are not fixed.
-2. Next, offered by the lead: the POC 2 dashboard and parts grid (LabTransferDashboard, LabPartsGrid in LabDashboard.swift), to read as movement and progress at a glance.
+2. POC 2 dashboard and parts grid: [jobs/sgit-poc2-dashboard/](jobs/sgit-poc2-dashboard/), sent to the lead. Was: the POC 2 dashboard and parts grid (LabTransferDashboard, LabPartsGrid in LabDashboard.swift), to read as movement and progress at a glance.
 3. Then: the "Large file lab" row on the Vaults home screen (Apps/SGit/Sources/UI/VaultsView.swift).
 
 **Open:**
