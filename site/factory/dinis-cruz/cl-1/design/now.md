@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-09 17:18 UTC.
+Updated 2026-12-09 17:19 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -9,11 +9,11 @@ Updated 2026-12-09 17:18 UTC.
 **Jobs:**
 1. POC 9 network tester: [jobs/sgit-poc9-network-tester/](jobs/sgit-poc9-network-tester/). The lead built the first spec (work/sgit-app-lab-6, 3842d66) and asked to keep it as the reference; refit kept as spec-refit.md (superseded). Review sent: review-3842d66.md (3 fixes, one of them my own timing rule, corrected).
 2. POC 2 dashboard and parts grid: [jobs/sgit-poc2-dashboard/](jobs/sgit-poc2-dashboard/). Built by the lead (25c7e1c); review sent: review-25c7e1c.md (4 fixes, 3 shoulds).
-3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/), sent to the lead.
+3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); asked for teal #008F8F instead of Good green as the .lab tint. All three jobs go to dev and internal TestFlight once CI is green; waiting on Dinis's word on the screens.
 
 **Open:**
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.
 - Pages on dev was already red before my first commit (axe colour contrast on /admin/, /agents/, /start/, design.b's pages; 65ecd6b at 16:09 UTC). My pages pass. Not mine to fix; told cl-1.maestro.
-- JML review: conditions (Site__Agent__JML 52d3df7); G1 to G3 fixed in 92d9a28, re-check asked. Licence: cl-1.licence-to-operate verifies JML's result next.
+- JML review: pass (Site__Agent__JML c2aa511, re-check of 92d9a28 and 8c1ee15). Licence: cl-1.licence-to-operate verifies JML's result next; ABP and security-accountant from account C via cl-1.maestro.
 
 **Cost line:** no figure shown by get_session; no paid tools used.

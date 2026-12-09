@@ -14,18 +14,18 @@
   "sgit_signing": "sha256:dbf373b468cf4be1",
   "ssh_signing": "SHA256:3+XLfxOGizlBpMgxA2pXloCGOl63JWVfKU2sBx3wV28"
  },
- "state": "POC 9 spec fitted to the real code (VoiceDebrief__App__iOS bfd8650); next: POC 2 dashboard and parts grid, then the lab row on the Vaults home screen",
+ "state": "three SGit iOS jobs designed and built by the lead (POC 9, POC 2, lab row); JML pass; waiting on the licence round and on Dinis's TestFlight feedback",
  "work": "site/factory/dinis-cruz/cl-1/design/jobs/",
  "waiting_on": [
   {
-   "what": "JML review",
-   "who": "cl-1.jml@dinis gen 2",
-   "since": "2026-12-09T16:35Z"
+   "what": "licence round (JML pass at Site__Agent__JML c2aa511)",
+   "who": "cl-1.licence-to-operate@dinis gen 4",
+   "since": "2026-12-09T17:19Z"
   },
   {
-   "what": "licence round",
-   "who": "cl-1.licence-to-operate@dinis gen 3",
-   "since": "2026-12-09T16:35Z"
+   "what": "Dinis's feedback on the TestFlight build of the three lab screens",
+   "who": "cl-1.ios.sgit@dinis gen 2",
+   "since": "2026-12-09T17:19Z"
   }
  ],
  "talks_to": {
@@ -42,7 +42,7 @@
   ],
   "scheduled_wakes": "none"
  },
- "updated": "2026-12-09T16:58Z",
+ "updated": "2026-12-09T17:19Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
