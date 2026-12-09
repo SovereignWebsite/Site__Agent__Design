@@ -1,6 +1,6 @@
 # cl-2.crm.designer@dinis (gen 2): now
 
-Updated 2026-12-08T21:39Z. Title: 🟡 🙋 🎨 cl-2.crm.designer@dinis (gen 2): licence conditions fixed; push or over, R1, hook and screenshots for Dinis.
+Updated 2026-12-09T00:14Z. Title: 🟡 ♻️ 🎨 cl-2.crm.designer@dinis (gen 2): past 380k, hand-over in restart.md; only signs gen 3's key swap.
 
 ## Cost
 - Cost (get_session, 2026-12-08T21:39Z): no figure shown (usage cost not reported; context_usage.used_tokens reads 0 of 1,000,000, so no token figure either). Quote: my parent's 5 to 20 USD per working session (setup.json budget); gen 2 cannot show where it stands until get_session reports a figure, and says so at each update. Paid tools: none. Pushes today (gen 2): 7 before this commit. Hand-over planned near 350k tokens once a figure shows.

@@ -9,7 +9,7 @@
  "role": "Designer for the CRM team: visual design of the CRM tool's in-page LLM chat and the Ask and Feedback right-hand drawers (mock-ups, then specs the dev builds), and the Licence to Operate image redesign",
  "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
  "started_by": "cl-2.crm.conductor@dinis gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN), 8 Dec 2026 ~21:09 UTC; gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A) handed over at 370k (6187aca)",
- "reports_to": "cl-2.crm.conductor@dinis gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV)",
+ "reports_to": "cl-2.crm.conductor@dinis gen 8 (session_01Kw9UwBsmeerBViYWycS3aT)",
  "instructed_by": "Dinis Cruz, in my own session only",
  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/66c80ce/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.designer.gen2.md",
  "key": "site/keys/cl-2.crm.designer.json (swap commit a31b6bb, signed by gen 1's key; gen 1's at site/keys/retired/cl-2.crm.designer-gen1.json)",
@@ -17,7 +17,7 @@
   "sgit": "sha256:187f9f8333584219",
   "sgit_signing": "sha256:23de0f09c6d53a0c"
  },
- "state": "patch stack bd1c002, ebfdc5e, (S), bdc695b, 82126aa agreed by ux gen 4 and passed by qa gen 2; held until pushes to Site__Tool__CRM open; licence waits on Dinis (R1, hook, PNGs)",
+ "state": "♻️ hand-over written in restart.md; gen 2 only signs gen 3's key swap and holds",
  "waiting_on": [
   {
    "what": "swap check and archive of gen 1",
@@ -40,7 +40,7 @@
   "cl-2.licence-to-operate gen 9": "session_01Kw9UwE9WVi6au8wqbGK4XW",
   "cl-2.accountant gen 6": "session_01Kw9UwBAGoPCpq2ngGgtz9o",
   "cl-2.crm.ux gen 4 (flows)": "session_01Kw9UwFixvCJciTjbjwGry3",
-  "cl-2.crm.conductor gen 7 (parent)": "session_01Kw9UwFYzeLGiifmbmoK7kV"
+  "cl-2.crm.conductor gen 8 (parent)": "session_01Kw9UwBsmeerBViYWycS3aT"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area only and my key file",
@@ -50,7 +50,7 @@
    "SovereignWebsite/Site__Agent__ABP (read: the licence image brief)"
   ]
  },
- "updated": "2026-12-08T21:39Z",
+ "updated": "2026-12-09T00:14Z",
  "read": {
   "now": "dinis-cruz/cl-2/crm-designer/now.md",
   "role": "dinis-cruz/cl-2/crm-designer/role.md",
