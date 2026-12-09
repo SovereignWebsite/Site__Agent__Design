@@ -9,7 +9,7 @@ Updated 2026-12-09 17:20 UTC.
 **Jobs:**
 1. POC 9 network tester: [jobs/sgit-poc9-network-tester/](jobs/sgit-poc9-network-tester/). The lead built the first spec (work/sgit-app-lab-6, 3842d66) and asked to keep it as the reference; refit kept as spec-refit.md (superseded). Review sent: review-3842d66.md (3 fixes, one of them my own timing rule, corrected).
 2. POC 2 dashboard and parts grid: [jobs/sgit-poc2-dashboard/](jobs/sgit-poc2-dashboard/). Built by the lead (25c7e1c); review sent: review-25c7e1c.md (4 fixes, 3 shoulds).
-3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md (tint, 1 s redraw; 3 shoulds). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
+3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.
