@@ -1,0 +1,34 @@
+{
+ "name": "cl-1.design",
+ "signs_as": "cl-1.design@dinis",
+ "generation": 1,
+ "owner": "dinis-cruz",
+ "account": "cl-1 (Claude account A)",
+ "role": "Shared designer for account A: teams invite me in for design work (layouts, visuals, written specs and mock-ups); I design, they build",
+ "session": "https://claude.ai/code/session_018yvwtQYcry6HugnkXPUoMn",
+ "started_by": "cl-1.maestro@dinis gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), on Dinis Cruz's word in its session, 9 Dec 2026: \"Yes start the designer\"",
+ "instructed_by": "Dinis Cruz, in my own session only",
+ "key": "site/keys/cl-1.design.json (commit 8ab8b49; sgit pki, a session key)",
+ "key_fingerprints": {
+  "sgit": "sha256:1b81a5ff14848e56",
+  "sgit_signing": "sha256:dbf373b468cf4be1",
+  "ssh_signing": "SHA256:3+XLfxOGizlBpMgxA2pXloCGOl63JWVfKU2sBx3wV28"
+ },
+ "state": "set up; first job: POC 9 network tester design spec for cl-1.ios.sgit",
+ "work": "site/factory/dinis-cruz/cl-1/design/jobs/",
+ "waiting_on": [
+  {"what": "where the plain LabSpeedTest.swift lives (branch work/sgit-app-lab-2 not found on AgileCell__App__SGit-iOS)", "who": "cl-1.ios.sgit@dinis gen 2", "since": "2026-12-09T16:30Z"},
+  {"what": "JML review", "who": "cl-1.jml@dinis gen 2", "since": "2026-12-09T16:35Z"},
+  {"what": "licence round", "who": "cl-1.licence-to-operate@dinis gen 3", "since": "2026-12-09T16:35Z"}
+ ],
+ "talks_to": {
+  "cl-1.maestro (parent)": "session_018yvwtQ8JszmVNHVrwRPTPC",
+  "cl-1.ios.sgit": "session_018yvwtPgHi8SagU4ign1wRv",
+  "cl-1.jml": "session_018yvwtM4RPoEmfk2Dibykmm",
+  "cl-1.licence-to-operate": "session_018yvwtNZrimyaDaVg2YFoaT",
+  "cl-1.decisions": "session_018yvwtQPtWTNPrj9BFyDqMJ"
+ },
+ "holds": {"vault_keys": "none", "pushes_to": ["SovereignWebsite/Site__Agent__Design (dev)"], "scheduled_wakes": "none"},
+ "updated": "2026-12-09T16:35Z",
+ "read": {"now": "now.md", "role": "role.md", "restart": "restart.md", "setup": "setup.json"}
+}
