@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-09 17:08 UTC.
+Updated 2026-12-09 17:13 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -9,7 +9,7 @@ Updated 2026-12-09 17:08 UTC.
 **Jobs:**
 1. POC 9 network tester: [jobs/sgit-poc9-network-tester/](jobs/sgit-poc9-network-tester/). The lead built the first spec (work/sgit-app-lab-6, 3842d66) and asked to keep it as the reference; refit kept as spec-refit.md (superseded). Review sent: review-3842d66.md (3 fixes, one of them my own timing rule, corrected).
 2. POC 2 dashboard and parts grid: [jobs/sgit-poc2-dashboard/](jobs/sgit-poc2-dashboard/), sent to the lead. Was: the POC 2 dashboard and parts grid (LabTransferDashboard, LabPartsGrid in LabDashboard.swift), to read as movement and progress at a glance.
-3. Then: the "Large file lab" row on the Vaults home screen (Apps/SGit/Sources/UI/VaultsView.swift).
+3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/), sent to the lead.
 
 **Open:**
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.

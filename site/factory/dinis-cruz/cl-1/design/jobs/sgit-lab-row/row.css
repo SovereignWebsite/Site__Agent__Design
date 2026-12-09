@@ -1,0 +1,18 @@
+.card.list { padding: 0 0 0 16px; }
+.lrow { display: flex; align-items: center; gap: 12px; padding: 10px 16px 10px 0; border-bottom: 1px solid var(--sep); }
+.card.list .lrow:last-child { border-bottom: 0; }
+.lrow svg, .art { flex: 0 0 72px; }
+.art { width: 72px; height: 54px; border-radius: 8px; background: var(--track); display: flex; align-items: center; justify-content: center; }
+.art span { font-size: 10px; color: var(--t2); }
+.tbg { fill: var(--track); } .light .tbg { fill: #f2f2f7; } .dark .tbg { fill: #2c2c2e; }
+.light .track { fill: #e0e0e6; } .dark .track { fill: #3a3a3c; }
+.sq { stroke: var(--ol); stroke-width: .75; }
+.lt { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.lt b { font-size: 16px; font-weight: 600; } .ico { color: var(--tint); margin-right: 6px; }
+.ln { font-size: 13px; color: var(--t2); font-variant-numeric: tabular-nums; }
+.chev { color: var(--t2); font-size: 22px; }
+.pbar { display: block; height: 3px; border-radius: 2px; background: var(--track); margin-top: 4px; }
+.pbar span { display: block; width: 62%; height: 3px; border-radius: 2px; background: var(--acc); }
+.pz { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--crit); margin-right: 3px; vertical-align: -1px; }
+.ok, .bad { font-style: normal; display: inline-block; width: 14px; height: 14px; border-radius: 50%; color: #fff; text-align: center; font-size: 10px; line-height: 14px; margin-right: 4px; font-weight: 700; }
+.ok { background: var(--good); } .bad { background: var(--crit); }
