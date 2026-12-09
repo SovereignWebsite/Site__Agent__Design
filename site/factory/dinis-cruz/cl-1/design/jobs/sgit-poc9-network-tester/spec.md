@@ -1,64 +1,69 @@
 # SGit large file lab, POC 9: network tester, design spec
 
-For cl-1.ios.sgit@dinis gen 2 (lead, SGit iOS cell), from cl-1.design@dinis gen 1, 9 Dec 2026. A proposal: the lead and Dinis decide. Mock-up (light and dark, figures illustrative): [index.html](index.html), [mock-full.png](mock-full.png).
+For cl-1.ios.sgit@dinis gen 2 (lead, SGit iOS cell), from cl-1.design@dinis gen 1, 9 Dec 2026. A proposal: the lead and Dinis decide. **The reference**: implemented on voicedebrief/VoiceDebrief__App__iOS work/sgit-app-lab-6 (3842d66); review against it: [review-3842d66.md](review-3842d66.md). An earlier refit to v0.1.157 is superseded: [spec-refit.md](spec-refit.md). Mock-up (light and dark, figures illustrative): [index.html](index.html).
 
-**Fitted to the code** in voicedebrief/VoiceDebrief__App__iOS, dev at bfd8650 (v0.1.157): `LabSpeedView` and `LabSpeedRun` in Apps/SGit/Sources/Lab/LabSpeedTest.swift, `LabTiming` in LabNetwork.swift. Names below are the code's. Swift Charts only, Apple SDK only. iPhone portrait first (390 pt; works from 320 pt), light and dark, Dynamic Type, VoiceOver.
+Scope: one SwiftUI screen, `LabSpeedTest`, Swift Charts only, iPhone portrait first (390 pt wide; works from 320 pt to iPad), light and dark, Dynamic Type and VoiceOver.
 
 ## 1. What the screen answers
 
-1. **Where does a request's time go?** Handshakes: DNS, TCP, TLS, send, wait, receive.
-2. **Does splitting an upload help?** 1 part (5 MiB), 4 parts one at a time (20 MiB), 4 parts in parallel (20 MiB).
-3. **Does splitting a download help?** The 20 MiB file whole, against 4 ranges in parallel.
-4. **Is it our path or the phone's connection?** M-Lab, opt in, as a reference line.
+Three questions, in this order, one card each:
+1. **Where does a request's time go?** Handshake: DNS, TCP, TLS, send, wait, receive.
+2. **Does splitting an upload help?** One part against four in parallel, in Mbit/s.
+3. **Does splitting a download help?** Whole file against four byte ranges, in Mbit/s.
 
-## 2. Two findings in today's view (fix first, they change what Dinis reads)
+## 2. Layout (top to bottom, one ScrollView)
 
-1. **One chart mixes handshakes with transfers.** "Where the time goes" plots every `LabTiming` (5 handshakes of about 100 to 300 ms, 9 upload parts and 5 download requests of seconds each) on one ms axis, so the handshakes collapse to slivers. Split it by `kind`: handshakes in their own section; upload parts and download ranges inside their own sections (2.3, 2.4 below).
-2. **Phase colours come from the default palette.** `.chartForegroundStyleScale(domain: Self.phases)` sets the order but not the colours. Pass `range:` too (section 4), so the colours are fixed and validated, and a reused row (no DNS, TCP, TLS) never repaints the others.
+`NavigationStack`, title "Network tester" (`.inline`), toolbar: a `ShareLink` (export JSON of the last run) and an info button (what is sent, see 2.1).
 
-## 3. Layout: keep the `List`, one Section per question
+Background `Color(.systemGroupedBackground)`; each card a `VStack(alignment: .leading, spacing: 12)` with 16 pt padding, `Color(.secondarySystemGroupedBackground)`, corner radius 12 (continuous), 16 pt side margins, 16 pt between cards. Card heading: `.headline`; one-line caption under it in `.footnote`, `.secondary`.
 
-Keep `List` (inset grouped) and its sections; the change is in the content of each.
+### 2.1 Setup card
+- Endpoint: host name only, `.subheadline.monospaced()`, `.secondary`, one line, truncating in the middle.
+- **File size**: segmented `Picker` 5, 10, 20 MiB (one size per run), or "All" to run the three in turn.
+- **Repeats**: `Stepper` 1 to 5 (default 3). Charts show the median as the bar and each repeat as a dot.
+- **Run test**: full-width `.borderedProminent`, `.controlSize(.large)`. While running it becomes "Stop" (`.bordered`, `.red` tint) and the card shows one status line: `ProgressView(value:)` plus a step label such as "Upload, 10 MiB, 4 parts: part 3 of 4" (`.footnote.monospacedDigit()`).
+- Footnote: "Test files are random bytes, encrypted on this phone before upload. Nothing from your vaults is sent." (state only what the code does; adjust if it differs).
 
-### 3.1 Test (first section)
-- Idle: one full-width **Run every test** button (`.borderedProminent`, `.controlSize(.large)`, `speedometer` icon) as the section's first row; under it one row of three `.bordered` small buttons: **Handshakes**, **Uploads**, **Downloads**. Downloads is disabled until an upload test has run, with "Downloads reuse the last 20 MiB upload" as its footnote, rather than "(after an upload test)" in the label.
-- Running: `run.step` with a `ProgressView()` leading, `.footnote.monospacedDigit()`, and **Stop** (`role: .destructive`). Optional later: a determinate `ProgressView(value:)` if `LabSpeedRun` exposes a step count (it does not today).
-- `run.problem`: `Label(problem, systemImage: "exclamationmark.triangle.fill")`, red tint on the icon, the text in `.primary` (red text on grouped background is hard to read).
-- Keep the footer as is (what is sent, where, expiry, mobile data). It is accurate to the code.
+### 2.2 Handshake card
+- Heading "Handshake", caption "Time to first byte and where it goes, per request".
+- **Chart: a waterfall**, one row per request (Cold, then Reused 1, Reused 2 ...). Each phase is a `BarMark(xStart:xEnd:y:height: .fixed(14))` placed at its real offset from the request's `fetchStartDate`, so gaps show. `.foregroundStyle(by: .value("Phase", phase.title))` with the scale in section 4. Corner radius 3 via `.clipShape`. 2 pt gap between segments comes for free if each segment is drawn 1 pt short at each end (or a 1 pt surface `stroke`).
+- Total in ms as a trailing `annotation(position: .trailing)` on the last segment, `.caption.monospacedDigit()`, `.secondary`.
+- x axis: ms, 3 to 4 ticks, `AxisGridLine` at 0.5 opacity of `.secondary`; y axis labels leading, `.caption`.
+- Height: rows × 28 pt + 28 pt axis; min 120 pt.
+- Legend under the chart, in pipeline order, two rows of three on a phone: swatch 10 × 10 rounded 2, label `.caption`. Reused-connection rows have no DNS, TCP, TLS; say so in the caption under the chart: "Reused: the connection was already open (no DNS, TCP or TLS)."
+- Under the legend, a three-column summary row of medians: **Setup** (DNS+TCP+TLS), **Wait** (server), **Receive**, each `.title3.bold().monospacedDigit()` with a `.caption` label.
+- Tap a row: a sheet with the table view (phase, start, duration ms), the protocol (`networkProtocolName`, for example h2 or h3), `isReusedConnection`, and the TLS version if shown by the metrics. This table is also the accessible view of the chart.
 
-### 3.2 Handshakes
-- Header "Handshakes", footer "New: a fresh connection each time. Reused: the connection was already open, so no DNS, TCP or TLS."
-- Chart: `run.timings.filter { $0.kind == "handshake" }`, one row each, labelled from `name` as **New 1, New 2, New 3, Reused 4, Reused 5**. Phases stacked in order with `BarMark(x: .value("ms", ms), y: .value("Request", label), height: .fixed(14))`. A 1 pt surface-coloured stroke on each segment gives the 2 pt gap between phases; corner radius 3.
-- Total `totalMs` as a trailing annotation, `.caption.monospacedDigit()`, `.secondary`. Note: the bar's stacked sum can be shorter than `totalMs` (the task interval includes time between phases); show `totalMs` as the label and let the bar end where the phases end.
-- Legend below in pipeline order, two rows of three: swatch 10 × 10 (radius 2), label `.caption`. Capitalise: DNS, TCP, TLS, Send, Wait, Receive.
-- Summary row under the chart, medians of the three new connections: **Setup** (DNS + TCP + TLS), **Wait**, **Receive**, each `.title3.bold().monospacedDigit()` over a `.caption` label. One line under it: protocol and reuse from `proto` ("h2, 3 new and 2 reused connections").
-- Height: rows × 28 + 30 pt.
-- Tap a row: a sheet with the table of `LabTiming` fields (the accessible view of the chart) and `line` from the log.
+### 2.3 Upload card
+- Heading "Upload", caption "One part against four in parallel".
+- **Hero comparison**: two stat tiles side by side (`Grid`, equal width): "1 part" and "4 in parallel", each the median Mbit/s for the selected size, `.title.bold().monospacedDigit()`, a 10 pt swatch in its series colour before the label. Under them one sentence in text colour: "4 in parallel was 1.8× faster" or "... 0.9×, slower" (never colour alone for better or worse).
+- **Chart A, throughput by size** (shown when "All" sizes ran, or once more than one size has results): grouped `BarMark(x: .value("Size", "10 MiB"), y: .value("Mbit/s", median))`, `.foregroundStyle(by: .value("Mode", mode))`, `.position(by: .value("Mode", mode))`, bar width ratio 0.7, radius 4 at the top only. Each repeat a `PointMark` (symbol size 30, `.secondary` fill with a 2 pt surface ring) over its bar. Value label above each bar, `.caption2.monospacedDigit()`. y from 0, axis "Mbit/s".
+- **Chart B, where the time went for 4 parts**: lanes over time, one row per part plus a "1 part" row on the same seconds axis: `BarMark(xStart: start, xEnd: end, y: .value("Part", "Part 2"))`. Parts in the series 2 colour, the 1 part row in series 1. This shows overlap and the slowest part (which sets the wall time). Height 5 rows × 24 pt.
 
-### 3.3 Uploads
-- Header "Uploads", footer "Each part is 5 MiB of encrypted random bytes. Speed is the whole upload's bytes over its wall time."
-- **Three stat tiles** (`Grid`, three equal columns; at accessibility sizes `ViewThatFits` falls back to one column): **1 part** (5 MiB), **4 one at a time** (20 MiB), **4 in parallel** (20 MiB). Each: 10 pt swatch and label `.caption`, the `Result.mbps` value `.title2.bold().monospacedDigit()`, "Mbit/s" `.caption2`.
-- **Verdict sentence**, text colour, comparing the two 20 MiB runs only (the fair pair): "4 in parallel was 1.9× faster than one at a time." Or "... 0.9×, slower". The 5 MiB single part is not size matched; say so once in the footer if it is compared.
-- **Chart A, speed by mode**: horizontal `BarMark(x: .value("Mbit/s", mbps), y: .value("Mode", label))`, colour by mode (section 4), value as trailing annotation. If M-Lab has run, a dashed `RuleMark(x: .value("M-Lab", mlabUpload))` labelled "M-Lab upload" at the top (`.secondary`, dash [4, 3]).
-- **Chart B, the parts**: the 9 upload `LabTiming`s, grouped by mode, each stacked Send, Wait, Receive (DNS, TCP, TLS appear only when a part opened a new connection). Labels "Part 1" to "Part 4" under a small mode heading. This shows a slow part at a glance. When `LabTiming` gains a start offset (suggested: `startMs`, from `metrics.taskInterval.start` against the run's clock), switch the parallel group to lanes on a shared seconds axis (`BarMark(xStart:xEnd:y:)`), which shows the overlap and that the slowest part sets the wall time.
+### 2.4 Download card
+Same as 2.3 with "Whole file" and "4 ranges" (series 1 and 2), and Chart B rows "Range 1 to 4".
 
-### 3.4 Downloads
-Same shape as 3.3 with two tiles, **Whole** and **4 ranges** (20 MiB each), the verdict "4 ranges was 1.4× faster", Chart A with the M-Lab download line, and Chart B with the whole request and ranges 1 to 4.
+### 2.5 States
+- **Before first run**: each result card shows its heading and a `ContentUnavailableView` ("No results yet", "Run a test to measure this network") at 120 pt; no empty axes.
+- **Running**: cards fill in as each step finishes; the step in progress shows a small `ProgressView()` in its card heading.
+- **Error**: inline row in the card that failed, `exclamationmark.triangle.fill` + text ("TLS failed after 3.1 s: the server closed the connection"), plus "Try again". Status colours only with icon and words.
+- **Stopped**: what finished stays; a footnote "Stopped by you at upload, part 2 of 4".
 
-### 3.5 M-Lab (opt in, every time)
-Keep the copy and the consent toggle exactly: they are clear and honest. Place this section after Downloads (it is the reference, not the main test). After a run, show two figures in the section, **M-Lab download** and **M-Lab upload** (Mbit/s), plus "Smallest round trip 14 ms" when logged, and draw them as the reference lines in 3.3 and 3.4. Results with `kind == "m-lab"` stay out of the upload and download tiles.
+## 3. Numbers (define once, show consistently)
 
-### 3.6 Latest
-Keep as is (last six lines and the whole log). Add a `ShareLink` in the toolbar exporting `telemetry()` as `poc9-last-test.json`.
-
-### 3.7 States
-- Before the first run: each result section shows a one-line `.secondary` placeholder ("Run the handshakes to see where the time goes"); no empty axes.
-- Running: sections fill in as each result arrives (they already do).
-- Stopped or failed: what finished stays; the problem line says which step.
+- Phases from the last `URLSessionTaskTransactionMetrics` of each task: DNS = domainLookupStart..End; TCP = connectStart..secureConnectionStart (or connectEnd when there is no TLS); TLS = secureConnectionStart..End; Send = requestStart..requestEnd; Wait = requestEnd..responseStart; Receive = responseStart..responseEnd. A nil pair means the phase did not happen (reused); draw nothing.
+- Mbit/s = bytes × 8 / seconds / 1 000 000. Upload bytes = `countOfRequestBodyBytesSent`; download bytes = `countOfResponseBodyBytesReceived`.
+- Seconds: **wall time from fetchStart to responseEnd**, the same way for both modes. For one part, that task's fetchStart..responseEnd; for four in parallel, the earliest fetchStart to the latest responseEnd across the four, never the sum or average of the parts. (Corrected 9 Dec: the first version timed one part from requestStart, which leaves out its connection set-up while the four parallel parts include theirs, flattering the single part.)
+- Sizes in MiB (1 MiB = 1 048 576 bytes); speeds in Mbit/s (decimal). Label both units every time.
+- Median of repeats for bars and tiles; every repeat drawn as a dot. Speeds 1 decimal below 100, none above; ms whole numbers.
 
 ## 4. Colour
 
-Text never wears a series colour: values, labels and legends use `.primary` and `.secondary`. Colour assets with Any and Dark appearances; checked with the design team's palette validator (adjacent pairs pass colour-vision checks in both modes; four light steps sit below 3:1 against white, so legends, value labels and the table sheet are required).
+Text never wears a series colour: values, labels and legends use `.primary` and `.secondary`.
+
+**Accent:** iOS system blue fails 4.5:1 for text on grouped backgrounds (3.6:1 on #f2f2f7) and for white on a filled button (4.0:1 light, 3.6:1 dark). Set the app's AccentColor asset to #0060DF (light) and #4DA3FF (dark) for tinted text, and fill the Run button with #0060DF in both modes (white label, 5.6:1).
+
+Define the series colours as colour assets with Any and Dark appearances (validated with the design team's palette checker: adjacent pairs pass colour-vision checks in both modes; four light steps are below 3:1 against white, so the legend, direct labels and the table view are required, not optional).
 
 | Asset | Use | Light | Dark |
 |---|---|---|---|
@@ -68,25 +73,16 @@ Text never wears a series colour: values, labels and legends use `.primary` and 
 | PhaseSend | Send | #f2a600 | #d28e05 |
 | PhaseWait | Wait | #ee7fac | #e24d8b |
 | PhaseReceive | Receive | #008a17 | #0aac23 |
-| ModeSingle | 1 part; whole download | #257de0 | #338ced |
-| ModeParallel | 4 in parallel; 4 ranges | #f47230 | #e76624 |
-| ModeSerial | 4 one at a time | #00b894 | #00a888 |
+| SeriesOne | 1 part, whole file | #257de0 | #338ced |
+| SeriesFour | 4 parallel, 4 ranges | #f47230 | #e76624 |
 
-The three mode colours are the palette's first three, which pass in every pair, not just adjacent ones. Parallel is orange in both uploads and downloads, so "split" reads the same everywhere.
+`.chartForegroundStyleScale(domain: Phase.allCases.map(\.title), range: Phase.allCases.map(\.color))` with the domain in pipeline order, fixed, so a reused row (no DNS, TCP, TLS) never repaints the others. Same for Mode.
 
-**Accent:** iOS system blue fails 4.5:1 for text on the grouped background (3.6:1 on #f2f2f7) and for white on a filled button (4.0:1 light, 3.6:1 dark). Set AccentColor to #0060DF (light) and #4DA3FF (dark); fill Run every test with #0060DF in both modes (white label, 5.6:1).
+## 5. Accessibility
 
-## 5. Numbers (as the code computes them; show them consistently)
+- Every chart gets `.accessibilityChartDescriptor` (Audio Graphs) and a plain `.accessibilityLabel` summary, for example "Cold request 281 milliseconds: DNS 28, TCP 34, TLS 69, send 2, wait 129, receive 19".
+- Dynamic Type: tiles wrap to one column at accessibility sizes (`ViewThatFits`); chart labels use `.caption` and grow; charts keep their height per row.
+- Minimum 44 pt tap targets (rows, buttons). Respect Reduce Motion (no animated bar growth when on).
 
-- Phases (`LabTiming.from`): last transaction metrics; DNS = domainLookupStart..End; TCP = connectStart..(secureConnectionStart or connectEnd); TLS = secureConnectionStart..End; Send = requestStart..End; Wait = requestEnd..responseStart; Receive = responseStart..End. Missing dates give 0: draw nothing for a 0 phase.
-- Speed tiles use `Result.mbps`: bytes × 8 / wall seconds / 1 000 000, with wall time from before the first part to after the last (already so in `uploads` and `downloads`). Never add or average the parts' own speeds.
-- Sizes in MiB, speeds in Mbit/s (decimal): label both units every time. One decimal below 100 Mbit/s, none above; ms as whole numbers.
-
-## 6. Accessibility
-
-- `.accessibilityChartDescriptor` on each chart, and an `.accessibilityLabel` summary, for example "New 1, 281 milliseconds: DNS 28, TCP 34, TLS 69, send 2, wait 129, receive 19".
-- Tiles reflow to one column at accessibility sizes; chart text uses `.caption` and grows.
-- Tap targets at least 44 pt. Respect Reduce Motion.
-
-## 7. Not in this POC
-Choosing a file size or repeats (the code runs fixed sizes once; adding repeats would let the charts show spread as dots), history across launches, Wi-Fi or cellular labels (`NWPathMonitor`).
+## 6. Not in this POC
+History across launches, server choice, background runs, cellular against Wi-Fi labels (could come from `NWPathMonitor` later).
