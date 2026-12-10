@@ -1,0 +1,300 @@
+[
+ {
+  "account": "cl-1 (from Site__Agent__Design history, all accounts' design agents)",
+  "deliverable": "Design rounds: measured reviews and synthetic-user runs of the SovereignWebsite sites",
+  "link": "https://design.agents.sovereignweb.site/",
+  "agents": {
+   "count": 11,
+   "roles": [
+    "design.b: guidelines, rating and maturity keeper; records rounds",
+    "design.b.rounds: measures each site and runs synthetic users",
+    "synthetic-users.d",
+    "site keepers in their own repositories (b.site.padel, hub.b and others)",
+    "account designers: a.design, a.crm.design, cl-1.crm.design, cl-2.crm.designer, cl-6.design, cl-8.crm.designer, design.d, cl-1.design"
+   ],
+   "sessions": "unknown",
+   "sub_agents": "unknown",
+   "peak_parallel": "unknown"
+  },
+  "time": {
+   "start_utc": "2026-11-20T12:52Z (first commit 5ae1b39)",
+   "finish_utc": "ongoing; last design round commit 2026-12-08T01:45Z (367c4c6)",
+   "parallel_note": "rounds alternate with keeper fixes in other repositories; each round names the keeper's commit it measured"
+  },
+  "volume": {
+   "commits": 618,
+   "files": "159 review files in docs/reviews/ (37 sites), 86 run files in docs/runs/",
+   "pages_or_words": "unknown",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Design"
+   ]
+  },
+  "context": {
+   "handovers": "at least one: design.b.rounds held its commits for its successor, so design.b recorded its rounds (docs/reviews/padel/2026-12-01-round-1.md)",
+   "compactions": "unknown",
+   "tokens": "unknown"
+  },
+  "quality": {
+   "reviews": [
+    "159 review files, docs/reviews/"
+   ],
+   "caught_by_reviewer": [
+    "see the Padel and Hub rows"
+   ]
+  },
+  "single_session_failures": [],
+  "cost": "unknown",
+  "sources": [
+   "SovereignWebsite/Site__Agent__Design dev: git log (618 commits on 2026-12-10); commits by Agent trailer: design.b 231, design.b.rounds 180, cl-2.crm.designer 43, a.crm.design 41, a.design 38, design.d 21, cl-1.design 15, cl-1.crm.design 12, cl-8.crm.designer 9, cl-6.design 7, synthetic-users.d 6, cl-2.infra 1",
+   "find docs/reviews -name '*.md' (159); find docs/runs -type f (86)"
+  ]
+ },
+ {
+  "account": "account B site, reviewed from Site__Agent__Design",
+  "deliverable": "Padel UK hub, five designs, 20 measured rounds",
+  "link": "https://padel.sport.sovereignweb.site/",
+  "agents": {
+   "count": 4,
+   "roles": [
+    "b.site.padel (keeper, builds)",
+    "b.padel.studio (animated plays)",
+    "design.b.rounds (measures, five synthetic personas)",
+    "design.b (records rounds)"
+   ],
+   "sessions": "unknown",
+   "sub_agents": "unknown",
+   "peak_parallel": "unknown"
+  },
+  "time": {
+   "start_utc": "2026-12-01T13:44Z (round 1)",
+   "finish_utc": "2026-12-02T04:11Z (round 20)",
+   "parallel_note": "keeper fixed between rounds; 20 rounds in about 14.5 hours"
+  },
+  "volume": {
+   "commits": 46,
+   "files": 21,
+   "pages_or_words": "five designs measured at 390 and 1366 px, light and dark (24 views in round 20)",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Design",
+    "Site__Sport__Padel (keeper's; not read here)"
+   ]
+  },
+  "context": {
+   "handovers": "design.b.rounds held its commits until its successor started; design.b recorded (round 1)",
+   "compactions": "unknown",
+   "tokens": "unknown"
+  },
+  "quality": {
+   "reviews": [
+    "docs/reviews/padel/2026-12-01-round-1.md (baseline: Court 3 of 5 personas would come back)",
+    "docs/reviews/padel/2026-12-02-round-20.md (Court 4 of 5; axe 0 violations in 24 views)"
+   ],
+   "caught_by_reviewer": [
+    "no design offered a coach for a teenager: area, juniors and prices missing (round 1)",
+    "Scoreboard said '14 UK HEADLINES THIS WEEK' and listed about 8 (round 1)",
+    "two designs called the news 'Results' (round 1)",
+    "Scoreboard looked the same in light and dark (round 1)",
+    "Court Plan's 'left of the net / right' copy was top and bottom on a phone (round 1)"
+   ]
+  },
+  "single_session_failures": [],
+  "cost": "unknown",
+  "sources": [
+   "SovereignWebsite/Site__Agent__Design docs/reviews/padel/ (21 files); git log -- docs/reviews/padel: 46 commits, 2026-12-01T13:45Z to 2026-12-02T04:12Z"
+  ]
+ },
+ {
+  "account": "account B site, reviewed from Site__Agent__Design",
+  "deliverable": "Sovereign Website hub",
+  "link": "https://hub.sovereignweb.site/",
+  "agents": {
+   "count": 3,
+   "roles": [
+    "hub.b (keeper)",
+    "design.b.rounds (measures)",
+    "design.b (guidelines, records)"
+   ],
+   "sessions": "unknown",
+   "sub_agents": "unknown",
+   "peak_parallel": "unknown"
+  },
+  "time": {
+   "start_utc": "2026-11-20T13:12Z",
+   "finish_utc": "2026-11-25T01:42Z",
+   "parallel_note": "unknown"
+  },
+  "volume": {
+   "commits": 23,
+   "files": "18 review files, 20 run files",
+   "pages_or_words": "unknown",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Design"
+   ]
+  },
+  "context": {
+   "handovers": "unknown",
+   "compactions": "unknown",
+   "tokens": "unknown"
+  },
+  "quality": {
+   "reviews": [
+    "docs/reviews/hub/2026-11-20-round-1-result.md: rating 2 of 5",
+    "docs/reviews/hub/2026-11-23-round-12.md: rated 4, M4, at 1eee6ac (v0.1.57)"
+   ],
+   "caught_by_reviewer": [
+    "unknown in this first pass: the round files list them; not yet extracted"
+   ]
+  },
+  "single_session_failures": [],
+  "cost": "unknown",
+  "sources": [
+   "SovereignWebsite/Site__Agent__Design docs/reviews/hub/, docs/runs/; git log -- those paths: 23 commits"
+  ]
+ },
+ {
+  "account": "account B cell, reviewed from Site__Agent__Design",
+  "deliverable": "PrompTugal.news showreel, draft v0.1 (style frames)",
+  "link": "http://promptugal-showreel.video.cells.sovereignweb.site/drafts/ (as given in the review; HTTPS was pending then)",
+  "agents": {
+   "count": 2,
+   "roles": [
+    "b.showreel (maker, AgileCell__Video__PrompTugal-Showreel)",
+    "design.b (reviewer)"
+   ],
+   "sessions": "unknown",
+   "sub_agents": "unknown",
+   "peak_parallel": "unknown"
+  },
+  "time": {
+   "start_utc": "unknown",
+   "finish_utc": "2026-12-02T01:41Z (review commit 580bf36)",
+   "parallel_note": "unknown"
+  },
+  "volume": {
+   "commits": 1,
+   "files": 1,
+   "pages_or_words": "20 style frames reviewed",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Design"
+   ]
+  },
+  "context": {
+   "handovers": "unknown",
+   "compactions": "unknown",
+   "tokens": "unknown"
+  },
+  "quality": {
+   "reviews": [
+    "docs/reviews/promptugal-showreel/2026-12-02-draft-v0.1.md"
+   ],
+   "caught_by_reviewer": [
+    "the AI label was too small to read on a phone (review title)"
+   ]
+  },
+  "single_session_failures": [],
+  "cost": "unknown",
+  "sources": [
+   "SovereignWebsite/Site__Agent__Design 580bf36"
+  ]
+ },
+ {
+  "account": "cl-1",
+  "deliverable": "SGit Vaults large file lab, iOS: POC 9 network tester, POC 2 transfer dashboard, the lab row on the home screen",
+  "link": "https://github.com/SovereignWebsite/Site__Agent__Design/tree/dev/site/factory/dinis-cruz/cl-1/design/jobs",
+  "agents": {
+   "count": 4,
+   "roles": [
+    "cl-1.design (designer: specs, mock-ups, code reviews)",
+    "cl-1.ios.sgit (lead, builder)",
+    "cl-1.jml (set-up review of the designer)",
+    "cl-1.maestro (started the designer)"
+   ],
+   "sessions": 4,
+   "sub_agents": 0,
+   "peak_parallel": 2
+  },
+  "time": {
+   "start_utc": "2026-12-09T16:29Z (designer's first commit 8ab8b49)",
+   "finish_utc": "2026-12-09T17:20Z (designer's commit ed3fa96, after the builder reported every review item done at b1f40c0)",
+   "parallel_note": "the designer drew POC 2 and the lab row while the builder built POC 9; the builder implemented the first POC 9 spec before the designer's refit arrived, so the refit was set aside"
+  },
+  "volume": {
+   "commits": "designer 15 in Site__Agent__Design (8ab8b49 to ed3fa96, including the key and area set-up); builder: 3842d66, 19df572, 25c7e1c, fd06206, defbd8c, 29d3853, b1f40c0 on voicedebrief/VoiceDebrief__App__iOS work/sgit-app-lab-6 (as reported by the builder; 3842d66, fd06206 and defbd8c read by the designer)",
+   "files": "3 specs, 3 HTML mock-ups with screenshots, 3 code reviews, 1 superseded refit",
+   "pages_or_words": "unknown",
+   "repositories": [
+    "SovereignWebsite/Site__Agent__Design",
+    "voicedebrief/VoiceDebrief__App__iOS"
+   ]
+  },
+  "context": {
+   "handovers": 0,
+   "compactions": 0,
+   "tokens": "unknown (get_session context_usage reported 0)"
+  },
+  "quality": {
+   "reviews": [
+    "jobs/sgit-poc9-network-tester/review-3842d66.md",
+    "jobs/sgit-poc2-dashboard/review-25c7e1c.md",
+    "jobs/sgit-lab-row/review-defbd8c.md",
+    "cl-1.jml review of the designer: conditions, then pass (Site__Agent__JML 52d3df7, c2aa511)"
+   ],
+   "caught_by_reviewer": [
+    "one part and four parts timed from different starts, flattering the single part (the designer's own spec error, caught when reviewing the build; corrected in spec.md)",
+    "'Try again' wired to an empty action in two cards",
+    "Setup median counted reused connections as 0",
+    "'Sent' shown twice when a transfer finished",
+    "time tiles repeated the same value when finished",
+    "speed line kept sampling zeros after a stop or failure",
+    "'Try now' button about 28 pt, under the 44 pt minimum",
+    "home screen redrew every second while idle",
+    "lab icon tinted with the 'sent first time' status green",
+    "JML: memory line, decisions-first, private-repository rule and basis time missing from the designer's own set-up"
+   ]
+  },
+  "single_session_failures": [],
+  "cost": "unknown (get_session shows no figure)",
+  "sources": [
+   "SovereignWebsite/Site__Agent__Design 8ab8b49..ed3fa96",
+   "jobs/*/review-*.md",
+   "messages from cl-1.ios.sgit naming builder commits"
+  ]
+ },
+ {
+  "account": "all",
+  "deliverable": "PrompTugal.news site, Storm Charles site, Lisbon Tech Fringe, graphs.sgit.ai",
+  "link": "",
+  "agents": {
+   "count": null,
+   "roles": [],
+   "sessions": null,
+   "sub_agents": null,
+   "peak_parallel": null
+  },
+  "time": {
+   "start_utc": "",
+   "finish_utc": "",
+   "parallel_note": ""
+  },
+  "volume": {
+   "commits": null,
+   "files": null,
+   "pages_or_words": "",
+   "repositories": []
+  },
+  "context": {
+   "handovers": null,
+   "compactions": null,
+   "tokens": "unknown"
+  },
+  "quality": {
+   "reviews": [],
+   "caught_by_reviewer": []
+  },
+  "single_session_failures": [],
+  "cost": "unknown",
+  "sources": [
+   "SovereignWebsite/Site__Agent__Design: git log --grep for promptugal, storm, lisbon, fringe, graphs finds no design round for these four (only the showreel review); their evidence is elsewhere"
+  ]
+ }
+]
