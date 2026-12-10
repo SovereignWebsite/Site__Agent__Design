@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-09 17:20 UTC.
+Updated 2026-12-10 23:37 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -12,6 +12,7 @@ Updated 2026-12-09 17:20 UTC.
 3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
+- Collectives evidence for cl-1.maestro (newsroom article, Dinis's request in its session ~23:30 UTC 10 Dec): first pass in [evidence/](evidence/) at 549b372; second pass offered.
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.
 - Pages on dev was already red before my first commit (axe colour contrast on /admin/, /agents/, /start/, design.b's pages; 65ecd6b at 16:09 UTC). My pages pass. Not mine to fix; told cl-1.maestro.
 - JML review: pass (Site__Agent__JML c2aa511, re-check of 92d9a28 and 8c1ee15). Licence: cl-1.licence-to-operate verifies JML's result next; ABP and security-accountant from account C via cl-1.maestro.
