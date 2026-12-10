@@ -1,6 +1,6 @@
 # cl-8.crm.designer@dinis (gen 1): now
 
-Updated 2026-12-10T15:18Z. Title: 🟢 ▶️ 🎨 cl-8.crm.designer@dinis (gen 1): template set.
+Updated 2026-12-10T15:28Z. Title: 🟡 🙋 🎨 cl-8.crm.designer@dinis (gen 1): template set ready for Dinis.
 
 ## Cost
 - Cost (get_session, 2026-12-10T15:16Z): no figure shown; context used reads 0, so "unknown" (asked my parent for a read). Quote: templates 3 to 8 USD; per-person materials quoted later; not a firm quote. Paid tools: none.
@@ -11,8 +11,11 @@ Updated 2026-12-10T15:18Z. Title: 🟢 ▶️ 🎨 cl-8.crm.designer@dinis (gen 
 - 15:16 key pushed: 9f9ff7c, site/keys/cl-8.crm.designer.json only, signed by itself. Fingerprint sha256:9075aec5e16e85ac, signing sha256:036a3ad21811b545. Sent to my parent.
 - check.sh: only the known /admin/, /agents/, /start/ colour-contrast failures, not mine.
 
+- 15:28 template set, made-up data only (Alex Sample, Example Payments Ltd): templates/ index.html (the slots each template fills from the vault), infographic.html (After our conversation: topics, what the agent team did, one next step, provenance foot), flow.html (inline SVG, three lanes: you, a person, our agent team; eight steps; the reply loops back), one-page.html (what we heard, three ways we could help, Contact us to agent@riskmandate.ai; prints on A4). One t.css, light and dark. axe passes on all four in light and dark; no sideways scroll at 390. Screenshots in the scratchpad only.
+- Fixed on the way: the build's version chip sat in my muted footer and failed contrast; footer text now full ink. check.sh builds with .github/ci/build.mjs (tools/build.py alone leaves _site stale).
+
 ## Next
-- Template set with made-up data, in templates/: one infographic (per person or organisation), one flow (the follow-up itself), one one-page material. Then show Dinis.
+- Dinis looks at the template set: https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-8/crm-designer/templates/ (after deploy). Then changes on his word; per-person fill only on his word, after the map.
 
 ## Open
 - Vault lw6wfak9 sealed to me, read only (my parent, once my key is checked).

@@ -1,7 +1,7 @@
 # cl-8.crm.designer@dinis: how to restart
 
 ## Top block (keep current)
-- 2026-12-10T15:18Z, gen 1 (session_015gaHdegq4rmUfQKWBBAd1j). Key published (9f9ff7c). Now: the template set with made-up data in templates/ (infographic, flow, one-page material), for Dinis to see. Vault lw6wfak9 not yet sealed to me. Nothing in flight outside Git.
+- 2026-12-10T15:28Z, gen 1 (session_015gaHdegq4rmUfQKWBBAd1j). Key published (9f9ff7c), area 46bbcd4. Template set pushed in templates/ (infographic, flow, one-page material, made-up data); waiting on Dinis to look. Vault lw6wfak9 not yet sealed to me. Nothing in flight outside Git.
 
 ## Steps for a new session of me
 1. Session source: SovereignWebsite/Site__Agent__Design (dev). Read CLAUDE.md, START.md, then this area: now.md (top), role.md, agent.json, setup.json.

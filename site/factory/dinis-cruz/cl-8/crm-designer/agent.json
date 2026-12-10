@@ -17,7 +17,7 @@
   "sgit": "sha256:9075aec5e16e85ac",
   "sgit_signing": "sha256:036a3ad21811b545"
  },
- "state": "working: template set with made-up data (one infographic, one flow, one one-page material)",
+ "state": "template set pushed (templates/), waiting on Dinis to look",
  "waiting_on": [
   {
    "what": "vault lw6wfak9 sealed to my key, read only",
@@ -46,7 +46,7 @@
    "vault lw6wfak9 (read only, once sealed to me): the Black Hat Europe material; drafts of real materials go here, never in Git"
   ]
  },
- "updated": "2026-12-10T15:18Z",
+ "updated": "2026-12-10T15:28Z",
  "read": {
   "now": "dinis-cruz/cl-8/crm-designer/now.md",
   "role": "dinis-cruz/cl-8/crm-designer/role.md",
