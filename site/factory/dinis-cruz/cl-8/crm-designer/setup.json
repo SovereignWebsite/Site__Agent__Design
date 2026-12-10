@@ -5,8 +5,10 @@
  "generation": 1,
  "account": "cl-8",
  "parent": {
-  "agent": "cl-8.crm.conductor@dinis gen 7",
-  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
+  "agent": "cl-8.crm.conductor@dinis gen 8",
+  "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+  "since": "2026-12-10T19:11Z",
+  "checked": "Site__Agent__Conductor e3c9199 (gen 7 vouches for gen 8's key 1896352), signature good"
  },
  "started_at": "2026-12-10T15:11Z",
  "basis": {
@@ -63,7 +65,7 @@
   ],
   "rule": "R16: presence is not permission"
  },
- "updated_at": "2026-12-10T19:07Z",
+ "updated_at": "2026-12-10T19:11Z",
  "three_repositories_rule": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md (Dinis's rule: agent repo, cell repo, project or delivery repo)",
  "cell_repository": {
   "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
@@ -92,7 +94,7 @@
  "cell_map": {
   "cell": "AgileCell__Event__BlackHat-EU-2026 (lead blackhat.b, maintainer conductor.c, led from other accounts; cl-8 membership drafted by cl-8.crm.cell once cl-8.maestro agrees)",
   "my_role_in_cell": "designer: follow-up materials (infographics, flows, one-page materials)",
-  "parent": "cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
+  "parent": "cl-8.crm.conductor@dinis gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m)",
   "feeds_from": [
    "cl-8.crm.blackhat-eu (the map, single vault writer)",
    "cl-8.crm.outreach (sequences; day 3 step 2 needs 'what we heard' infographics)"

@@ -9,7 +9,7 @@
  "role": "Designer of the follow-up materials people experience: per-person or per-organisation infographics, short custom materials, and the flow diagrams that explain the follow-up",
  "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
  "started_by": "cl-8.crm.conductor@dinis gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5), 10 Dec 2026",
- "reports_to": "cl-8.crm.conductor@dinis gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
+ "reports_to": "cl-8.crm.conductor@dinis gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m)",
  "instructed_by": "Dinis Cruz, in my own session only",
  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a115d2b/site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.designer.md",
  "key": "site/keys/cl-8.crm.designer.json (commit 9f9ff7c, signed by itself)",
@@ -31,7 +31,7 @@
   }
  ],
  "talks_to": {
-  "cl-8.crm.conductor gen 7 (parent)": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "cl-8.crm.conductor gen 8 (parent)": "session_015gaHdaBBFcy8Wv26Aw3X6m",
   "cl-8.crm.blackhat-eu (map)": "session_015gaHdd7nhGWd2Ub11t4N54",
   "cl-8.crm.ux": "session_015gaHdcP8dzbvnoFoNFM8EE",
   "cl-8.crm.llm-dev": "session_015gaHdaycG3HMGKV9kkMpvM",
@@ -46,7 +46,7 @@
   "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (dev), read by clone; no push, not attached",
   "project": "vault lw6wfak9 (materials), read only, sealed to me (Site__Agent__Conductor 965c848); writes go as text to cl-8.crm.blackhat-eu, its single writer, after Dinis's yes"
  },
- "updated": "2026-12-10T19:04Z",
+ "updated": "2026-12-10T19:11Z",
  "read": {
   "now": "dinis-cruz/cl-8/crm-designer/now.md",
   "role": "dinis-cruz/cl-8/crm-designer/role.md",
