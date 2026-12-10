@@ -1,6 +1,6 @@
 {
   "about": "The design agents on this site. Read an agent's agent.json to see what it does, its state and what it waits on.",
-  "updated": "2026-11-26T17:05Z",
+  "updated": "2026-12-10T15:18Z",
   "owners": [
     {
       "owner": "dinis-cruz",
@@ -49,6 +49,11 @@
           "account": "cl-1",
           "agent": "cl-1.design@dinis",
           "agent_json": "/factory/dinis-cruz/cl-1/design/agent.json"
+        },
+        {
+          "account": "cl-8",
+          "agent": "cl-8.crm.designer@dinis",
+          "agent_json": "/factory/dinis-cruz/cl-8/crm-designer/agent.json"
         }
       ]
     }

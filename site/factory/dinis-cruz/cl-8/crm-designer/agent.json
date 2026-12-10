@@ -1,0 +1,56 @@
+{
+ "name": "cl-8.crm.designer",
+ "signs_as": "cl-8.crm.designer@dinis",
+ "generation": 1,
+ "emoji": "🎨",
+ "owner": "dinis-cruz",
+ "account": "cl-8",
+ "team": "CRM cell on cl-8 (the CRM and the Black Hat Europe follow-up, moved from account B on 10 Dec 2026)",
+ "role": "Designer of the follow-up materials people experience: per-person or per-organisation infographics, short custom materials, and the flow diagrams that explain the follow-up",
+ "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
+ "started_by": "cl-8.crm.conductor@dinis gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5), 10 Dec 2026",
+ "reports_to": "cl-8.crm.conductor@dinis gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
+ "instructed_by": "Dinis Cruz, in my own session only",
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a115d2b/site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.designer.md",
+ "key": "site/keys/cl-8.crm.designer.json (commit 9f9ff7c, signed by itself)",
+ "key_fingerprints": {
+  "sgit": "sha256:9075aec5e16e85ac",
+  "sgit_signing": "sha256:036a3ad21811b545"
+ },
+ "state": "working: template set with made-up data (one infographic, one flow, one one-page material)",
+ "waiting_on": [
+  {
+   "what": "vault lw6wfak9 sealed to my key, read only",
+   "who": "cl-8.crm.conductor gen 7",
+   "since": "2026-12-10T15:18Z"
+  },
+  {
+   "what": "the map of people and organisations (build on it, never redo it)",
+   "who": "cl-8.crm.blackhat-eu",
+   "since": "2026-12-10T15:18Z"
+  }
+ ],
+ "talks_to": {
+  "cl-8.crm.conductor gen 7 (parent)": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "cl-8.crm.blackhat-eu (map)": "session_015gaHdd7nhGWd2Ub11t4N54",
+  "cl-8.crm.ux": "session_015gaHdcP8dzbvnoFoNFM8EE",
+  "cl-8.crm.llm-dev": "session_015gaHdaycG3HMGKV9kkMpvM",
+  "cl-8.crm.ios": "session_015gaHddMqnPVQsUs91NeEir",
+  "cl-8.crm.security": "session_015gaHdeC6RnLKSKJmd7a61L",
+  "cl-8.crm.qa": "session_015gaHdc2J1nZnbk9zBLXrzi",
+  "cl-8.crm.keeper (Site__Tool__CRM)": "session_015gaHdbu7APNtd5gNLgg298"
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area and my key file only",
+  "work": [
+   "vault lw6wfak9 (read only, once sealed to me): the Black Hat Europe material; drafts of real materials go here, never in Git"
+  ]
+ },
+ "updated": "2026-12-10T15:18Z",
+ "read": {
+  "now": "dinis-cruz/cl-8/crm-designer/now.md",
+  "role": "dinis-cruz/cl-8/crm-designer/role.md",
+  "restart": "dinis-cruz/cl-8/crm-designer/restart.md",
+  "setup": "dinis-cruz/cl-8/crm-designer/setup.json"
+ }
+}

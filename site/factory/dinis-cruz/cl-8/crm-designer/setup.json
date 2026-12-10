@@ -1,0 +1,67 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.crm.designer@dinis",
+ "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {
+  "agent": "cl-8.crm.conductor@dinis gen 7",
+  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
+ },
+ "started_at": "2026-12-10T15:11Z",
+ "basis": {
+  "words": "that's why you need a designer, you need UX, you need outreach ... every one of these is a potential sales lead ... part of the experience is this follow-up, is the creation of infographics, is the creation of flows",
+  "where": "cl-8.crm.conductor gen 7's session (session_015gaHdb8HeiLXaxEQJSV8Q5), as quoted in my start prompt",
+  "when": "~15:09 UTC 10 Dec 2026"
+ },
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a115d2b/site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.designer.md",
+ "lane": "Follow-up materials: per-person or per-organisation infographics, short custom materials, and flow diagrams of the follow-up. Templates first with made-up data; filled per person only on Dinis's word, after the map and research.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Design",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-8/crm-designer/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "vault lw6wfak9",
+   "role": "Black Hat Europe material (days/2026-12-08, 09, 10; crm.vault/1)",
+   "access": "read only, once sealed to my key; real drafts go in the vault",
+   "push_needed": false
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-8.crm.designer.json",
+  "commit": "9f9ff7c",
+  "fingerprint": "sha256:9075aec5e16e85ac",
+  "signing_fingerprint": "sha256:036a3ad21811b545"
+ },
+ "title": "<health> <activity> 🎨 cl-8.crm.designer@dinis (gen 1): <state>",
+ "wake": "on demand only: a message from Dinis in this session, my parent or a teammate; no scheduled task",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "not named in pushed files: read it from get_session",
+  "paid_tools": "none",
+  "quote_rule": "no paid run or paid tool without a quote and Dinis's yes; image or video generation is briefed and quoted through my parent to the cl-8 media queue (cl-8.maestro), never run by me",
+  "cost_line": "now.md",
+  "quote": "templates 3 to 8 USD; per-person materials quoted later; not a firm quote"
+ },
+ "recycle": {
+  "mark": 380000,
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-8.crm.conductor",
+  "note": "if Dinis is actively working with me, no recycle: compaction and reload from this area"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub (session git proxy)",
+   "Claude Code Remote session tools (send_message, get_session, set_session_title)"
+  ],
+  "present_not_used": [
+   "connectors present in this session: Google Drive, Claude Docs, and media generation connectors (image, video, audio, voice); none used"
+  ],
+  "rule": "R16: presence is not permission"
+ },
+ "updated_at": "2026-12-10T15:18Z"
+}
