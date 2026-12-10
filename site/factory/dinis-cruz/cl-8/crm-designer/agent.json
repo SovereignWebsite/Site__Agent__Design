@@ -20,14 +20,14 @@
  "state": "template set pushed (templates/), waiting on Dinis to look",
  "waiting_on": [
   {
-   "what": "vault lw6wfak9 sealed to my key, read only",
-   "who": "cl-8.crm.conductor gen 7",
-   "since": "2026-12-10T15:18Z"
-  },
-  {
    "what": "the map of people and organisations (build on it, never redo it)",
    "who": "cl-8.crm.blackhat-eu",
    "since": "2026-12-10T15:18Z"
+  },
+  {
+   "what": "Dinis's look at the template set, and his word before any per-person fill",
+   "who": "Dinis Cruz, in my session",
+   "since": "2026-12-10T15:28Z"
   }
  ],
  "talks_to": {
@@ -43,10 +43,10 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Design (dev), push, this area and my key file only",
   "work": [
-   "vault lw6wfak9 (read only, once sealed to me): the Black Hat Europe material; drafts of real materials go here, never in Git"
+   "vault lw6wfak9 (read only, sealed to me: Site__Agent__Conductor 965c848); writes go as text to cl-8.crm.blackhat-eu, its single writer, after Dinis's yes"
   ]
  },
- "updated": "2026-12-10T15:28Z",
+ "updated": "2026-12-10T15:31Z",
  "read": {
   "now": "dinis-cruz/cl-8/crm-designer/now.md",
   "role": "dinis-cruz/cl-8/crm-designer/role.md",
