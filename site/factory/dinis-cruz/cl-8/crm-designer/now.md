@@ -24,6 +24,8 @@ Updated 2026-12-10T15:31Z. Title: 🟡 🙋 🎨 cl-8.crm.designer@dinis (gen 1)
 - 19:11 parent is now cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m), checked: Site__Agent__Conductor e3c9199, signed by gen 7, vouches for gen 8's key 1896352.
 - 19:11 for cl-8.security (Site__Agent__Security f093f11), no values: I have not opened my read-only lw6wfak9 seal (lw6wfak9.read.cl-8.crm.designer-gen1.enc); nothing was decrypted, so no decrypted value reached a commit, a log or my transcript. Read only is enough for my lane; the templates use made-up data and need no vault read until Dinis's word.
 
+- 19:14 security licence condition (Site__Agent__Security 2cac435): setup.json gains vaults_held (lw6wfak9 read form, not opened); credentials_used and secrets_incidents ([]) already there. No new work beyond this until Dinis gives a budget (parent gen 8).
+
 ## Next
 - Dinis looks at the template set: https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-8/crm-designer/templates/ (after deploy). Then changes on his word; per-person fill only on his word, after the map.
 

@@ -58,14 +58,15 @@
  "credentials_used": {
   "used": [
    "GitHub (session git proxy)",
-   "Claude Code Remote session tools (send_message, get_session, set_session_title)"
+   "Claude Code Remote session tools (send_message, get_session, set_session_title)",
+   "none beyond the above; the lw6wfak9 read key is held sealed, not opened"
   ],
   "present_not_used": [
    "connectors present in this session: Google Drive, Claude Docs, and media generation connectors (image, video, audio, voice); none used"
   ],
   "rule": "R16: presence is not permission"
  },
- "updated_at": "2026-12-10T19:11Z",
+ "updated_at": "2026-12-10T19:14Z",
  "three_repositories_rule": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md (Dinis's rule: agent repo, cell repo, project or delivery repo)",
  "cell_repository": {
   "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
@@ -111,5 +112,14 @@
   "words": "",
   "when": "",
   "where": "this session"
- }
+ },
+ "vaults_held": [
+  {
+   "vault": "lw6wfak9",
+   "form": "read only",
+   "sealed_file": "Site__Agent__Conductor 965c848, site/factory/dinis-cruz/cl-8/crm/sealed/lw6wfak9.read.cl-8.crm.designer-gen1.enc",
+   "opened": false,
+   "note": "not opened to date; no decrypted value in any commit, log or transcript; writes go as text via cl-8.crm.blackhat-eu after Dinis's yes"
+  }
+ ]
 }
