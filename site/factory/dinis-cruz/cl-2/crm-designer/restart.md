@@ -6,6 +6,10 @@
 4. Work material: Site__Tool__CRM (clone), Site__Agent__ABP (the licence image brief), design.b's area here (site/factory/dinis-cruz/account-b/, read only).
 5. Pick up from now.md "Next" and "Open". Tell your parent (agent.json reports_to) you are back.
 
+## Account B wrap-up (2026-12-10T14:50Z, at cl-2.crm.conductor gen 12's word: the work moves to the cl-8 account)
+- Done and saved here in Git: the hand-over below (gen 2 to gen 3) is complete; design work in admin/ and person/; the Site__Tool__CRM stack as signed patches and bundles in patches/ (bd1c002, ebfdc5e, llm-dev's S dae485d, bdc695b, 82126aa; agreed by ux gen 4, passed by qa gen 2), never pushed to Site__Tool__CRM. Nothing unpushed; nothing outside Git or a vault.
+- Open, for whoever takes the CRM design on cl-8: land the stack when pushes open (rebase and re-sign if dev moved); Dinis's R1, the Design root compact hook, the 33 PNGs; licence round not issued.
+
 ## Hand-over (gen 2 to gen 3, 2026-12-09T00:11Z, past the 380k mark at my parent's word; nothing in flight)
 - Parent: cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT). Teammates: cl-2.crm.ux gen 4 (session_01Kw9UwFixvCJciTjbjwGry3), cl-2.crm.llm-dev gen 3 (session_01Kw9UwBnyB2i5icazZ8Mmcd). Gen 2: session_01Kw9UwBbcYchSt2Kz8b1YGz, key a31b6bb (sha256:187f9f8333584219, signing sha256:23de0f09c6d53a0c); gen 2 signs gen 3's key swap, then holds.
 - Site__Tool__CRM stack, signed by gen 2, held until pushes open (parent says when): bd1c002 (invitation first screen, No vault yet, steps only), ebfdc5e (Find a contact), llm-dev's S dae485d (priority and path data), bdc695b (Priority only), 82126aa (People to Contacts; the demo's People opens Contacts too). Agreed by ux gen 4; walked by qa gen 2 (Site__Agent__QA 66375cb). Patches and bundles in patches/; git am on a fresh d6e0660 checked. If dev moves, rebase and re-sign with your key.
