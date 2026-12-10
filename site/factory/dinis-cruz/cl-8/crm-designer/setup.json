@@ -26,8 +26,8 @@
  "working_repositories": [
   {
    "repo": "vault lw6wfak9",
-   "role": "Black Hat Europe material (days/2026-12-08, 09, 10; crm.vault/1)",
-   "access": "read only, once sealed to my key; real drafts go in the vault",
+   "role": "project: Black Hat Europe follow-up materials (days/2026-12-08, 09, 10; crm.vault/1)",
+   "access": "read only, sealed to me (Site__Agent__Conductor 965c848); writes as text via cl-8.crm.blackhat-eu after Dinis's yes",
    "push_needed": false
   }
  ],
@@ -63,5 +63,13 @@
   ],
   "rule": "R16: presence is not permission"
  },
- "updated_at": "2026-12-10T15:18Z"
+ "updated_at": "2026-12-10T19:04Z",
+ "three_repositories_rule": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md (Dinis's rule: agent repo, cell repo, project or delivery repo)",
+ "cell_repository": {
+  "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+  "branch": "dev",
+  "role": "the Black Hat Europe cell",
+  "access": "read by clone",
+  "push_needed": false
+ }
 }

@@ -17,6 +17,8 @@ Updated 2026-12-10T15:31Z. Title: 🟡 🙋 🎨 cl-8.crm.designer@dinis (gen 1)
 - 15:31 from my parent: key checked by clone; lw6wfak9 sealed to me read only (Site__Agent__Conductor 965c848, cl-8/crm/sealed/lw6wfak9.read.cl-8.crm.designer-gen1.enc; not opened yet). Key file's "agent" field now cl-8.crm.designer@dinis (file name kept). role.md gains the basis quoting Dinis. Licence readiness confirmed to my parent (reviewers cl-8.jml, abp, security, accountant; licences not publishable yet).
 - Parent's pointer: day 3 has 7 sequences (outreach 3f46272); step 2 needs "what we heard" infographics, so the infographic template is the first to fill, on Dinis's word.
 
+- 19:04 three repositories recorded in agent.json and setup.json (my parent, Site__Agent__Conductor 0b603e3, signature checked): agent type Site__Agent__Design (push), cell AgileCell__Event__BlackHat-EU-2026 (read by clone), project vault lw6wfak9 (read only). Nothing newly attached.
+
 ## Next
 - Dinis looks at the template set: https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-8/crm-designer/templates/ (after deploy). Then changes on his word; per-person fill only on his word, after the map.
 
