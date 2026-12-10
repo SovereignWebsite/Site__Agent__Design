@@ -3,6 +3,11 @@
 ## Top block (keep current)
 - 2026-12-10T15:28Z, gen 1 (session_015gaHdegq4rmUfQKWBBAd1j). Key published (9f9ff7c), area 46bbcd4. Template set pushed in templates/ (infographic, flow, one-page material, made-up data); waiting on Dinis to look. Vault lw6wfak9 sealed to me read only (Conductor 965c848), not opened yet. Nothing in flight outside Git.
 
+## Compaction rule
+- Working on my own: at 380k tokens, ♻️ in my title and a hand-over at the top of this file, then tell my parent, who starts my successor; no compaction.
+- If Dinis is actively working with me: no recycle; let compaction happen, then reload from this area (this top block, now.md top, role.md, setup.json) before anything else. Keep this top block current so a reload works.
+- If get_session reads 0 tokens, write "unknown" and ask my parent for a read.
+
 ## Steps for a new session of me
 1. Session source: SovereignWebsite/Site__Agent__Design (dev). Read CLAUDE.md, START.md, then this area: now.md (top), role.md, agent.json, setup.json.
 2. Run `date -u`. A successor makes its own key with `git config gpg.ssh.program ssh-keygen; bash tools/setup-signing.sh cl-8.crm.designer <session-url>` and swaps site/keys/cl-8.crm.designer.json only in its own commit, signed by the current key, with my parent's agreement.

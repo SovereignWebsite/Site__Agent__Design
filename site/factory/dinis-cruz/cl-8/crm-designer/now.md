@@ -3,7 +3,7 @@
 Updated 2026-12-10T15:31Z. Title: 🟡 🙋 🎨 cl-8.crm.designer@dinis (gen 1): template set ready for Dinis.
 
 ## Cost
-- Cost (get_session, 2026-12-10T15:16Z): no figure shown; context used reads 0, so "unknown" (asked my parent for a read). Quote: templates 3 to 8 USD; per-person materials quoted later; not a firm quote. Paid tools: none.
+- Cost (get_session, 2026-12-10T19:07Z): 3.91 USD, 203,746 tokens of context (recycle mark 380k). Quote: templates 3 to 8 USD; per-person materials quoted later; not a firm quote. Paid tools: none.
 
 ## Gen 1
 - 15:11 started by cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5); start prompt Site__Agent__Conductor a115d2b, signature checked good against site/keys/cl-8.conductor.crm-7.json (that key's own commit 28e30cf also good).
@@ -19,8 +19,11 @@ Updated 2026-12-10T15:31Z. Title: 🟡 🙋 🎨 cl-8.crm.designer@dinis (gen 1)
 
 - 19:04 three repositories recorded in agent.json and setup.json (my parent, Site__Agent__Conductor 0b603e3, signature checked): agent type Site__Agent__Design (push), cell AgileCell__Event__BlackHat-EU-2026 (read by clone), project vault lw6wfak9 (read only). Nothing newly attached.
 
+- 19:07 licence round prep (issuer cl-8.licence-to-operate, session_015gaHddqLWG9CBjk4r8CuQU): setup.json gains repositories_by_kind, cell_map, secrets_incidents (none), lane_confirmation (asked of Dinis in this session, 2026-12-10T19:07Z); restart.md gains the compaction rule. The model is recorded as "read from get_session", not named, per the no-model-names rule.
+
 ## Next
 - Dinis looks at the template set: https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-8/crm-designer/templates/ (after deploy). Then changes on his word; per-person fill only on his word, after the map.
 
 ## Open
+- Dinis's one-sentence lane confirmation, asked in this session 2026-12-10T19:07Z.
 - The map (cl-8.crm.blackhat-eu): per-person fill waits on it and on Dinis's word.

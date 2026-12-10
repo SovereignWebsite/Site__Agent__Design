@@ -41,7 +41,7 @@
  "wake": "on demand only: a message from Dinis in this session, my parent or a teammate; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
-  "model": "not named in pushed files: read it from get_session",
+  "model": "read from get_session (session_context.model and external_metadata.last_served_model) at each wake; not named in pushed files (Site__Agent__Conductor _lines-every-prompt.md: no model names in pushed files)",
   "paid_tools": "none",
   "quote_rule": "no paid run or paid tool without a quote and Dinis's yes; image or video generation is briefed and quoted through my parent to the cl-8 media queue (cl-8.maestro), never run by me",
   "cost_line": "now.md",
@@ -63,7 +63,7 @@
   ],
   "rule": "R16: presence is not permission"
  },
- "updated_at": "2026-12-10T19:04Z",
+ "updated_at": "2026-12-10T19:07Z",
  "three_repositories_rule": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md (Dinis's rule: agent repo, cell repo, project or delivery repo)",
  "cell_repository": {
   "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
@@ -71,5 +71,43 @@
   "role": "the Black Hat Europe cell",
   "access": "read by clone",
   "push_needed": false
+ },
+ "repositories_by_kind": {
+  "agent_type": {
+   "repo": "SovereignWebsite/Site__Agent__Design",
+   "branch": "dev",
+   "access": "push, this area and my key file only"
+  },
+  "cell": {
+   "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+   "branch": "dev",
+   "access": "read by clone, not attached"
+  },
+  "project": {
+   "repo": "vault lw6wfak9",
+   "access": "read only, sealed to me (Site__Agent__Conductor 965c848); writes as text via cl-8.crm.blackhat-eu after Dinis's yes"
+  },
+  "rule": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md"
+ },
+ "cell_map": {
+  "cell": "AgileCell__Event__BlackHat-EU-2026 (lead blackhat.b, maintainer conductor.c, led from other accounts; cl-8 membership drafted by cl-8.crm.cell once cl-8.maestro agrees)",
+  "my_role_in_cell": "designer: follow-up materials (infographics, flows, one-page materials)",
+  "parent": "cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
+  "feeds_from": [
+   "cl-8.crm.blackhat-eu (the map, single vault writer)",
+   "cl-8.crm.outreach (sequences; day 3 step 2 needs 'what we heard' infographics)"
+  ],
+  "feeds_to": [
+   "cl-8.crm.blackhat-eu (materials as text for the vault, after Dinis's yes)",
+   "Dinis (sends; agents never)"
+  ]
+ },
+ "secrets_incidents": [],
+ "secrets_incidents_note": "none to date (gen 1): no private key or token printed, read or committed",
+ "lane_confirmation": {
+  "asked": "2026-12-10T19:07Z",
+  "words": "",
+  "when": "",
+  "where": "this session"
  }
 }
