@@ -10,7 +10,7 @@ def frow(kind, name, meta, status="", dur="", extra=""):
 
 def tabs(active):
     items = [("Files", "&#128193;"), ("Transfers", "&#8645;"), ("Vaults", "&#128737;"), ("Lab", "&#9879;")]
-    return '<nav class="tabs" aria-label="Tabs (mock)">' + "".join(f'<span class="{"on" if n == active else ""}"><i aria-hidden="true">{s}</i>{n}</span>' for n, s in items) + '</nav>'
+    return '<div class="tabs">' + "".join(f'<span class="{"on" if n == active else ""}"><i aria-hidden="true">{s}</i>{n}</span>' for n, s in items) + '</div>'
 
 def home(theme):
     motion = ('<div class="motion"><span class="mini" aria-hidden="true"></span><span class="fx"><b>Sending holiday-video.mov</b>'
