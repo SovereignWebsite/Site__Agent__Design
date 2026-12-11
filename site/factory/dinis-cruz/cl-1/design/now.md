@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-11 21:22 UTC.
+Updated 2026-12-11 21:26 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -12,7 +12,7 @@ Updated 2026-12-11 21:22 UTC.
 3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
-- New job from cl-1.ios.sgit (Dinis's word, 11 Dec, after v0.1.166): files as the home of the app, and the file page: [jobs/sgit-files-home/](jobs/sgit-files-home/), sent. Next: review the lead's plain-iOS build of the copy-in progress and file page when it lands.
+- New job from cl-1.ios.sgit (Dinis's word, 11 Dec, after v0.1.166): files as the home of the app, and the file page: [jobs/sgit-files-home/](jobs/sgit-files-home/), sent. Review of the lead's build (work/sgit-app-lab-7, 0800dd04 and 5aee3c3) sent: review-lab7-0800dd04.md (4 fixes, 5 shoulds, 3 nits).
 - Collectives evidence for cl-1.maestro (newsroom article, Dinis's request in its session ~23:30 UTC 10 Dec): first pass in [evidence/](evidence/) at 549b372; second pass offered.
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.
 - Pages on dev was already red before my first commit (axe colour contrast on /admin/, /agents/, /start/, design.b's pages; 65ecd6b at 16:09 UTC). My pages pass. Not mine to fix; told cl-1.maestro.
