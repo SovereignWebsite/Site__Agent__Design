@@ -1,0 +1,39 @@
+{
+ "name": "cl-8.programme.designer",
+ "signs_as": "cl-8.programme.designer@dinis",
+ "generation": 1,
+ "emoji": "🎨",
+ "owner": "dinis-cruz",
+ "account": "cl-8",
+ "team": "programme cell on cl-8 (designer, ux, dev, synthetic), led by cl-8.programme-manager",
+ "role": "Visual design of the programme pages (the programme board and what grows from it), so Dinis can consume, process and act on them",
+ "session": "https://claude.ai/code/session_015gaHdcsvWAigaWXqX8qiHo",
+ "started_by": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), 11 Dec 2026",
+ "reports_to": "cl-8.programme-manager (session_015gaHdcB4N91pkwq48XdaCc), the cell's lead",
+ "instructed_by": "Dinis Cruz, in my own session only",
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/40de7ea/site/factory/dinis-cruz/cl-8/starts/2026-12-11__programme-cell-gen1.md",
+ "key": "site/keys/cl-8.programme.designer.json (commit 57d68d5, signed by itself)",
+ "key_fingerprints": {"sgit": "sha256:bbf67f70bac6132f", "sgit_signing": "sha256:968c581a18f9bca4"},
+ "state": "set up; ready, waiting for my first task from cl-8.programme-manager",
+ "waiting_on": [
+  {"what": "first task", "who": "cl-8.programme-manager", "since": "2026-12-11T15:00Z"},
+  {"what": "cell/brief.md and cell/lane.md (named at 7398a8a in my start prompt; not on Site__Agent__Programme-Manager dev at 14:55Z)", "who": "cl-8.programme-manager", "since": "2026-12-11T15:00Z"},
+  {"what": "Licence to Operate", "who": "cl-8.licence-to-operate", "since": "2026-12-11T15:00Z"}
+ ],
+ "talks_to": {
+  "cl-8.maestro gen 15 (parent)": "session_015gaHdbQM2tYFmsFhLeHuJA",
+  "cl-8.programme-manager (lead)": "session_015gaHdcB4N91pkwq48XdaCc",
+  "cl-8.licence-to-operate": "session_015gaHddqLWG9CBjk4r8CuQU"
+ },
+ "repositories": {
+  "agent_type": "SovereignWebsite/Site__Agent__Design (dev), push: this area and my key file only",
+  "cell_work": "SovereignWebsite/Site__Agent__Programme-Manager (dev), area site/factory/dinis-cruz/cl-8/; read by clone; push only by agreement with the programme manager"
+ },
+ "updated": "2026-12-11T15:00Z",
+ "read": {
+  "now": "dinis-cruz/cl-8/programme-designer/now.md",
+  "role": "dinis-cruz/cl-8/programme-designer/role.md",
+  "restart": "dinis-cruz/cl-8/programme-designer/restart.md",
+  "setup": "dinis-cruz/cl-8/programme-designer/setup.json"
+ }
+}
