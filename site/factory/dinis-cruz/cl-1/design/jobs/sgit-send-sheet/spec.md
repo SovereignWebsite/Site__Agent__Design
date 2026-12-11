@@ -44,7 +44,7 @@ From **Send encrypted** on the file page, the leading swipe and the context menu
 The sheet closes; the file's row and the In motion card show progress (files spec 3.1). When it finishes, a **Sent** sheet (medium):
 - `checkmark.circle.fill` (Good) "Sent", the name and size.
 - The link in a field with **Copy** and **Share** (`ShareLink`), the QR code (collapsed behind "Show QR code").
-- "Works until Thursday 18 December · unlimited downloads" and **Stop the link now** (destructive, confirmed). Stop needs the server route the panel asked for; until it exists, the row is shown disabled with "Coming: needs the server" rather than hidden, so nobody thinks the link cannot be stopped by design. (Detailed in the link-control job, next.)
+- "Works until Thursday 18 December · unlimited downloads" and **Stop the link now** (destructive, confirmed), real through SG/Send's delete route with the secret kept in the Keychain (link-control spec section 7).
 
 ## 5. Words (from the panel's glossary, small-business report)
 

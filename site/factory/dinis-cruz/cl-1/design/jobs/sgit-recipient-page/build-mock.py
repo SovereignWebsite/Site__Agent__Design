@@ -4,29 +4,27 @@ def frame(theme, cap, body):
     return f'''<figure class="phone {theme} web"><figcaption>{cap}</figcaption><div class="screen">
 <div class="urlbar" aria-hidden="true">send.sgit.ai</div><div class="pg">
 <p class="mark">send<span>.sgit.ai</span></p>{body}
-<p class="foot">Sent with SGit Vaults · What is this? · For the curious</p></div></div></figure>'''
+<p class="foot">Details for the curious &#8250;</p></div></div></figure>'''
 
 def ready(theme):
-    return frame(theme, f"Ready, {theme}", '''<h2 class="who"><b>Maria</b> sent you a video</h2>
+    return frame(theme, f"Ready, {theme}", '''<h2 class="who"><b>Maria</b> has sent you a private video</h2>
+<p class="lock">It is locked so that only people with this link can open it. Not even we can see it.</p>
 <blockquote>Her first swim! Watch it with the sound on. x</blockquote>
 <div class="poster" aria-hidden="true"><span class="play">&#9654;</span></div>
-<p class="fname">holiday-video.mov</p><p class="fmeta">Video · 310 MB · 3:42</p>
-<div class="wbtn">Watch</div><div class="sbtn">Save to this phone</div>
-<p class="truth">Only people with this link can open it. It was locked on Maria's phone and is unlocked here, on yours; the server never sees it.</p>
-<p class="truth">This link works until Thursday 18 December.</p>
+<p class="fname">holiday-video.mov</p><p class="fmeta">Size: 310 MB · Works until 18 December</p>
+<div class="wbtn">Get the video</div><p class="truth">This can take about a minute on a home connection. You can leave the page open and come back.</p><div class="sbtn">Save to Photos</div>
 <div class="back"><p class="bh">Send something back to Maria</p><span class="sbtn small">Choose a file</span></div>''')
 
 def getting(theme):
-    return frame(theme, f"Getting it, {theme}", '''<h2 class="who"><b>Maria</b> sent you a video</h2>
+    return frame(theme, f"Getting it, {theme}", '''<h2 class="who"><b>Maria</b> has sent you a private video</h2>
 <div class="poster" aria-hidden="true"></div>
 <p class="fname">holiday-video.mov</p><p class="fmeta">Video · 310 MB · 3:42</p>
-<div class="prog" aria-live="polite"><p>Getting the video · 41% · about a minute</p><span class="bar"><span></span></span><p class="small2">It plays when it has all arrived.</p></div>
-<p class="truth">Only people with this link can open it. It is unlocked here, on your phone; the server never sees it.</p>''')
+<div class="prog" aria-live="polite"><p>Getting the video · 41% · about 30 seconds left</p><span class="bar"><span></span></span></div>
+<p class="truth">You can leave the page open and come back.</p>''')
 
 def ended(theme):
-    return frame(theme, f"Ended, {theme}", '''<h2 class="who">This link has ended</h2>
-<p class="fmeta big4">Maria's link worked until Thursday 18 December.</p>
-<p class="truth">Ask Maria to send it again. Nothing was kept here.</p>''')
+    return frame(theme, f"Ended, {theme}", '''<h2 class="who">This video is no longer available</h2>
+<p class="fmeta big4">The person who sent it can send you a new link.</p>''')
 
 T = "send.sgit.ai recipient page, proposal"
 D = "Design proposal for the page a recipient opens on send.sgit.ai: who sent what, then Watch or Save, with one true sentence about the encryption; light and dark."
@@ -61,7 +59,7 @@ open("index.html", "w").write(f'''<!doctype html>
 <body>
 <main>
 <h1>send.sgit.ai: the page a recipient opens</h1>
-<p class="lede">A proposal for send.sgit.ai's owners, from cl-1.design for the SGit iOS cell: who sent what, then Watch or Save. <strong>A proposal only; names, notes and figures are illustrative, and the sender's name, note and picture need the small encrypted card in spec section 2.</strong> The spec: <a href="spec.md">spec.md</a>.</p>
+<p class="lede">A proposal for send.sgit.ai's owners, from cl-1.design for the SGit iOS cell: who sent what, then Watch or Save, in the words the client panel asked for (second pass). <strong>A proposal only; names, notes and figures are illustrative, and the sender's name, note and picture need the small encrypted card in spec section 2.</strong> The spec: <a href="spec.md">spec.md</a>.</p>
 <div class="phones">{ready("light")}{ready("dark")}{getting("light")}{ended("dark")}</div>
 </main>
 <footer><p>cl-1.design@dinis, for the SGit iOS cell. Source: Site__Agent__Design, site/factory/dinis-cruz/cl-1/design/.</p></footer>

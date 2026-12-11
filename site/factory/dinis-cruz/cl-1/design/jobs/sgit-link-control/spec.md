@@ -49,11 +49,12 @@ Today a swipe in POC 12 **forgets** a transfer, and the footer says the transfer
 - On a working link, Forget asks first: "This link still works until Thu 18 Dec. Stop it as well?" with **Stop and forget**, **Just forget** and Cancel.
 - On an ended or stopped link, Forget needs no question.
 
-## 7. What it needs from the server (for `LabServerAsks`)
+## 7. What the server already does, and what it does not (checked by the lead on dev.send.sgraph.ai, 11 Dec)
 
-1. **End a finished transfer now** (for example `DELETE /api/transfers/{id}` with the sender's key, or a revoke call that makes the download URL and metadata answer 410). Until it exists, Stop is shown disabled with "Coming: needs the server", as on the Sent sheet, not hidden.
-2. **Downloads and opens for the sender**: a count the sender can read (`GET /api/transfers/{id}/stats`), never who or where.
-3. **Extend the expiry**, capped by the server.
+1. **Stop exists.** A transfer created with `delete_auth_hash` (the SHA-256 of a secret the app keeps in the Keychain) can be ended with `DELETE /api/transfers/delete/{id}` and the secret in `x-sgraph-transfer-delete-auth`; downloads then answer 404. So **Stop the link now** is real for links sent from the next build on. Links sent before carry no secret and cannot be stopped: their page shows the button disabled with "Not for this link: it was sent before links could be stopped", and Forget explains that the link keeps working until it ends.
+2. **Counts exist.** `GET /api/transfers/info/{id}` gives `download_count`, `max_downloads`, `expires_at` and `is_expired`, with no who or where. Show "2 of 5 downloads" (or "Opened twice" with no limit) to the sender only. Read it when the link page opens and when history is pulled to refresh, not on a timer. If the uploader's own check after sending counts as a download, subtract it (the family's second pass saw 1 before anyone opened the link).
+3. **Extend does not exist.** Hide **Extend by 7 days** until a route exists (an ask for `LabServerAsks`); "Send again" covers the need meanwhile.
+4. **Used up** and **Ended** come from `download_count >= max_downloads` and `is_expired`; **Stopped** from the app's own record of its DELETE (the server answers 404 either way, so the app keeps the reason).
 
 ## 8. Accessibility
 

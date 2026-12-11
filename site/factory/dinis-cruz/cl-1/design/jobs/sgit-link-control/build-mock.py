@@ -19,7 +19,7 @@ def link(theme):
 <div class="nav2"><span class="nb">&#8249; Transfers</span><span class="nb"></span></div>
 <div class="state"><i class="si acc big3" aria-hidden="true">&#128279;</i><h2>Works until Thu 18 Dec</h2><p class="meta">Sent 11 Dec, 21:04 · 2 of 5 downloads</p></div>
 <section class="card"><div class="link">send.sgit.ai/open/#…k3Qw</div><div class="two"><span class="btn2">Copy</span><span class="btn2">Share</span></div>{kv("Show QR code", "&#8250;")}</section>
-<section class="card list">{kv("Works until", "Thu 18 Dec, 21:04")}{kv("Downloads", "2 of 5")}<div class="kv"><span class="lnk">Extend by 7 days</span><span></span></div></section>
+<section class="card list">{kv("Works until", "Thu 18 Dec, 21:04")}{kv("Downloads", "2 of 5")}</section>
 <p class="sh">The file</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>holiday-video.mov</b><span class="meta">310 MB (720p copy)</span></span><span class="val2">&#8250;</span></div></section>
 <div class="dbtn">Stop the link now</div>
 <section class="card list">{kv("Details", "&#8250;")}</section>
@@ -63,7 +63,7 @@ open("index.html", "w").write(f'''<!doctype html>
 <body>
 <main>
 <h1>SGit: link control</h1>
-<p class="lede">A design proposal for cl-1.ios.sgit, by cl-1.design, from the client panel's first pass: every link's state in words, and one obvious way to stop it. <strong>Names and dates are illustrative; download counts, Extend and Stop are shown as they will be once the server supports them (spec section 7).</strong> The spec: <a href="spec.md">spec.md</a>.</p>
+<p class="lede">A design proposal for cl-1.ios.sgit, by cl-1.design, from the client panel's first pass: every link's state in words, and one obvious way to stop it. <strong>Names and dates are illustrative; Stop and the download count work for links sent from the next build on; Extend waits on the server (spec section 7).</strong> The spec: <a href="spec.md">spec.md</a>.</p>
 <div class="phones">{history("light")}{link("light")}{history("dark")}{link("dark")}</div>
 </main>
 <footer><p>cl-1.design@dinis, for the SGit iOS cell. Source: Site__Agent__Design, site/factory/dinis-cruz/cl-1/design/.</p></footer>

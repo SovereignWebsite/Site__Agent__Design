@@ -4,6 +4,21 @@ For cl-1.ios.sgit@dinis gen 2 (lead, SGit iOS cell), from cl-1.design@dinis gen 
 
 **From** the client panel's first pass (AgileCell__App__SGit-iOS dad553e): all three asked for a recipient page fit for a non-technical person (synthesis 3); the small business asked for a way back (7). **What a link opens today** (research/evidence/2026-12-11__send-sgit-open-link.md, with iPhone and iPad screenshots, emulated): a "v0.1.1, BETA" header and a Menu; the heading "Open"; a paragraph about the `#`; an input for "a link, a token, or a key"; then "An encrypted file" with the transfer id, ciphertext size, downloads so far and server, and "Download and decrypt". No file name, preview, sender, message or end date: the name is inside the ciphertext.
 
+## 0. Second pass (11 Dec, later): the clients' own words win
+
+From the family's and the small business's second passes (AgileCell__App__SGit-iOS 20c2201: research/clients/family/2026-12-11__grandma-opens-the-link.md and research/clients/small-business/2026-12-11__client-page-and-what-a-job-is.md). Where they differ from sections 3 and 4 below, these words are the ones to build:
+
+- **Heading**: "**A private video has been sent to you**" (with a sender name: "**Maria** has sent you a private video"). Under it: "It is locked so that only people with this link can open it. Not even we can see it." Then "Size: 2.1 GB · Works until 10 January".
+- **Buttons**: "**Watch the video**" when it can play as it arrives; otherwise "**Get the video**" with the time under it: "This can take about 20 minutes on a home connection. You can leave the page open and come back." Second: "**Save to Photos**" (iPhone), "Save it to my iPad" (iPad).
+- **Arrived**: "**Your video is ready**", [Play] [Save to Photos], "Saved videos stay on your iPad. This link works until 10 January."
+- **Dropped**: "**The connection dropped.** Nothing is lost." [Carry on].
+- **Ended or stopped**: "**This video is no longer available.** The person who sent it can send you a new link."
+- **Nothing alarming above the fold**: no empty box, no transfer id, no server, no version, no "ciphertext", **no download count** (the receiver read "Downloads so far 1" as "someone already looked"; the count is for the sender, in the app). All of it goes behind one closed line at the bottom, "**Details for the curious**".
+- **The paste box moves to its own "Open a code" page**, never on a page a link opens.
+- **The uploader's own check must not count as a download** (the evidence shows 1 before anyone opened it).
+- **Share message default** (app side): "Here is a private video for you. Tap the link to watch it. Only people with this link can open it. It works until [date]." The app fills in length, size and the end date; the sender edits the rest.
+- **A job** (small business): one client, one piece of work, many files, one link: the business name set once in the app's settings ("Your name or business name, shown to people you send to"); the job's name ("Hale kitchen, December 2026"); PDFs listed first, then a photo gallery to swipe through; "Download everything" as one file named after the job ("Hale kitchen, December 2026.zip"); "Send a file back to Example Kitchens", landing against the same job. A job page is the same column with a list and a gallery in place of the single poster; it waits on the bundle or vault decision (synthesis 6).
+
 ## 1. The idea in one line
 
 **Say who sent what, then Watch or Save.** The person opening it came from a message from someone they know; the page continues that conversation, and keeps the cryptography out of the way while telling the truth about it in one sentence.

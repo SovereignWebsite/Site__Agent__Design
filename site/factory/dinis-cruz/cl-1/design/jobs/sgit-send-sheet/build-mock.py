@@ -33,7 +33,7 @@ def sent(theme):
 <section class="card"><div class="link">send.sgit.ai/open/#…k3Qw</div><div class="two"><span class="btn2">Copy</span><span class="btn2">Share</span></div>
 <div class="kv"><span>Show QR code</span><span class="val2">&#8250;</span></div></section>
 <section class="card"><div class="kv"><span>Works until</span><span class="val2">Thu 18 Dec</span></div><div class="kv"><span>Downloads</span><span class="val2">Unlimited</span></div>
-<div class="kv"><span class="stop">Stop the link now</span><span class="val2 soon">Coming: needs the server</span></div></section>
+<div class="kv"><span class="stopr">Stop the link now</span><span></span></div></section>
 </div></figure>'''
 
 T = "SGit send sheet, mock-up"

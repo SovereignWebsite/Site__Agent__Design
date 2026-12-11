@@ -22,3 +22,4 @@
 .btn2 { text-align: center; background: var(--sbg); color: var(--tint); border-radius: 10px; padding: 10px; font-weight: 600; }
 .stop { color: var(--t2); } .soon { font-size: 12px; }
 .seg2 .on small { color: var(--t1); }
+.stopr { color: #d70015; } .dark .stopr { color: #ff6961; }
