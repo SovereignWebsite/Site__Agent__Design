@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-11 23:57 UTC.
+Updated 2026-12-11 23:59 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -12,6 +12,7 @@ Updated 2026-12-11 23:57 UTC.
 3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
+- Link control and the file page's Sent and received: reviewed twice; the lead reports every item in at work/sgit-app-lab-9 0f33339. Nothing open from me on the SGit iOS jobs; waiting on new builds or Dinis's word on the tab bar.
 - From the client panel's first pass (AgileCell__App__SGit-iOS dad553e), three jobs in order: (1) the send sheet: [jobs/sgit-send-sheet/](jobs/sgit-send-sheet/), sent; (2) link control: [jobs/sgit-link-control/](jobs/sgit-link-control/), sent; (3) the recipient page on send.sgit.ai, a proposal only: [jobs/sgit-recipient-page/](jobs/sgit-recipient-page/), sent. All three panel jobs delivered; recipient page and link control updated to the second pass and SG/Send's real routes (78d3671); send sheet build reviewed (review-lab8-07e60c9.md).
 - New job from cl-1.ios.sgit (Dinis's word, 11 Dec, after v0.1.166): files as the home of the app, and the file page: [jobs/sgit-files-home/](jobs/sgit-files-home/), sent. Review of the lead's build (work/sgit-app-lab-7, 0800dd04 and 5aee3c3) sent: review-lab7-0800dd04.md (4 fixes, 5 shoulds, 3 nits).
 - Collectives evidence for cl-1.maestro (newsroom article, Dinis's request in its session ~23:30 UTC 10 Dec): first pass in [evidence/](evidence/) at 549b372; second pass offered.
