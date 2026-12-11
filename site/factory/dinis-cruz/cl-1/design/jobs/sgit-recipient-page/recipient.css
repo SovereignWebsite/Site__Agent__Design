@@ -1,0 +1,20 @@
+.web.light { --wbg: #fbfaf8; --wt1: #15171a; --wt2: #545a61; --acc2: #0b7468; --onacc: #fff; --line: #e3e1dc; --soft: #eef3f2; }
+.web.dark { --wbg: #111316; --wt1: #f1f2f3; --wt2: #a8aeb5; --acc2: #2fbfae; --onacc: #0b1312; --line: #2a2e33; --soft: #1a2321; }
+.web .screen { background: var(--wbg); color: var(--wt1); padding: 0; font: 17px/1.5 system-ui, -apple-system, sans-serif; }
+.urlbar { margin: 10px 16px 0; background: var(--soft); color: var(--wt2); border-radius: 10px; text-align: center; font-size: 14px; padding: 7px; }
+.pg { padding: 8px 20px 20px; }
+.mark { font-weight: 700; font-size: 15px; margin: 8px 0 18px; } .mark span { color: var(--acc2); }
+.who { font-size: 26px; line-height: 1.2; margin: 0 0 10px; font-weight: 600; } .who b { font-weight: 800; }
+blockquote { margin: 0 0 14px; padding: 8px 12px; border-left: 3px solid var(--acc2); background: var(--soft); border-radius: 0 8px 8px 0; font-size: 16px; }
+.poster { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; background: linear-gradient(135deg, #3b6e8f, #c98b5a); }
+.poster .play { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 38px; }
+.fname { margin: 10px 0 0; font-weight: 600; } .fmeta { margin: 0 0 14px; color: var(--wt2); font-size: 15px; font-variant-numeric: tabular-nums; }
+.big4 { font-size: 17px; }
+.wbtn { background: var(--acc2); color: var(--onacc); text-align: center; font-weight: 700; font-size: 18px; border-radius: 12px; padding: 14px; }
+.sbtn { display: block; margin-top: 10px; text-align: center; font-weight: 600; color: var(--acc2); border: 1.5px solid var(--acc2); border-radius: 12px; padding: 12px; }
+.sbtn.small { display: inline-block; padding: 8px 16px; margin: 0; font-size: 15px; }
+.truth { color: var(--wt2); font-size: 14px; margin: 12px 0 0; }
+.back { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); } .bh { margin: 0 0 8px; font-weight: 600; font-size: 16px; }
+.prog p { margin: 0 0 6px; font-weight: 600; font-variant-numeric: tabular-nums; } .prog .small2 { font-weight: 400; color: var(--wt2); font-size: 14px; margin-top: 6px; }
+.bar { display: block; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; } .bar span { display: block; width: 41%; height: 6px; background: var(--acc2); }
+.foot { margin: 22px 0 0; font-size: 13px; color: var(--wt2); text-align: center; }
