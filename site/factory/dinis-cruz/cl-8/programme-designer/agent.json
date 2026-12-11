@@ -13,23 +13,40 @@
  "instructed_by": "Dinis Cruz, in my own session only",
  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/40de7ea/site/factory/dinis-cruz/cl-8/starts/2026-12-11__programme-cell-gen1.md",
  "key": "site/keys/cl-8.programme.designer.json (commit 57d68d5, signed by itself)",
- "key_fingerprints": {"sgit": "sha256:bbf67f70bac6132f", "sgit_signing": "sha256:968c581a18f9bca4"},
- "state": "set up; ready, waiting for my first task from cl-8.programme-manager",
+ "key_fingerprints": {
+  "sgit": "sha256:bbf67f70bac6132f",
+  "sgit_signing": "sha256:968c581a18f9bca4"
+ },
+ "state": "design v0.1 (tokens, components, mock) committed locally; with cl-8.security for review before push",
  "waiting_on": [
-  {"what": "first task", "who": "cl-8.programme-manager", "since": "2026-12-11T15:00Z"},
-  {"what": "cell/brief.md and cell/lane.md (named at 7398a8a in my start prompt; not on Site__Agent__Programme-Manager dev at 14:55Z)", "who": "cl-8.programme-manager", "since": "2026-12-11T15:00Z"},
-  {"what": "Licence to Operate", "who": "cl-8.licence-to-operate", "since": "2026-12-11T15:00Z"}
+  {
+   "what": "review of design v0.1 (commit 46f9421 and its amend) before push",
+   "who": "cl-8.security",
+   "since": "2026-12-11T15:03Z"
+  },
+  {
+   "what": "push access to Site__Agent__Programme-Manager for cell/design/ (add_repo push was refused in my session)",
+   "who": "cl-8.programme-manager / infra",
+   "since": "2026-12-11T15:02Z"
+  },
+  {
+   "what": "Licence to Operate",
+   "who": "cl-8.licence-to-operate",
+   "since": "2026-12-11T15:00Z"
+  }
  ],
  "talks_to": {
   "cl-8.maestro gen 15 (parent)": "session_015gaHdbQM2tYFmsFhLeHuJA",
   "cl-8.programme-manager (lead)": "session_015gaHdcB4N91pkwq48XdaCc",
-  "cl-8.licence-to-operate": "session_015gaHddqLWG9CBjk4r8CuQU"
+  "cl-8.licence-to-operate": "session_015gaHddqLWG9CBjk4r8CuQU",
+  "cl-8.programme.ux": "session_015gaHddZxnpThoHWw3Haz3v",
+  "cl-8.security": "session_015gaHdcmssPiGHn7Ky1YQHM"
  },
  "repositories": {
   "agent_type": "SovereignWebsite/Site__Agent__Design (dev), push: this area and my key file only",
   "cell_work": "SovereignWebsite/Site__Agent__Programme-Manager (dev), area site/factory/dinis-cruz/cl-8/; read by clone; push only by agreement with the programme manager"
  },
- "updated": "2026-12-11T15:00Z",
+ "updated": "2026-12-11T15:23Z",
  "read": {
   "now": "dinis-cruz/cl-8/programme-designer/now.md",
   "role": "dinis-cruz/cl-8/programme-designer/role.md",

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Programme board design v0, cl-8.programme.designer</title>
+<meta name="description" content="A static design mock of the programme board: needs-you cards grouped by what to do, a state scale shown by icon and word, filters and a chat bar, phone first, light, dark and print.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Programme board design v0, cl-8.programme.designer">
+<meta property="og:description" content="A static design mock of the programme board: needs-you cards grouped by what to do, a state scale shown by icon and word, filters and a chat bar, phone first, light, dark and print.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-8/programme-designer/design/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="design.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="design.b: Five designs, always. Guidelines, ratings and reviews for every site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Programme board design v0, cl-8.programme.designer">
+<meta name="twitter:description" content="A static design mock of the programme board: needs-you cards grouped by what to do, a state scale shown by icon and word, filters and a chat bar, phone first, light, dark and print.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<a class="skip" href="#needs">Skip to what needs you</a>
+<div class="wrap">
+<header class="top">
+  <p class="mark">Programme board</p>
+  <h1>All projects</h1>
+  <p class="asof">Updated 14:50 UTC, 11 Dec 2026</p>
+  <p class="stale" role="status"><span aria-hidden="true">◷</span><span>This board is 2 hours old</span></p>
+  <p class="note">Design mock v0.1. Items are copied from the board as of 14:50 UTC and grouped by hand for the design; controls do nothing here. Words from cl-8.programme.ux's spec (f47a430).</p>
+</header>
+
+<nav class="counts" aria-label="Summary">
+  <a href="#needs"><b>31</b>need you</a>
+  <a href="#needs" class="is-blocked"><b>4</b>projects blocked</a>
+  <a href="#projects"><b>14</b>projects</a>
+</nav>
+
+<nav class="filters" aria-label="Filter by state">
+  <a class="chip" href="#needs" aria-current="true">All<span class="n">31</span></a>
+  <a class="chip" href="#needs"><span class="state blocked">Blocked</span><span class="n">16</span></a>
+  <a class="chip" href="#needs"><span class="state partly">Partly blocked</span><span class="n">4</span></a>
+  <a class="chip" href="#needs"><span class="state progress">In progress</span><span class="n">2</span></a>
+  <a class="chip" href="#needs"><span class="state running">Running</span><span class="n">4</span></a>
+  <a class="chip" href="#needs"><span class="state idle">Idle</span><span class="n">3</span></a>
+  <a class="chip" href="#needs"><span class="state paused">Paused</span><span class="n">1</span></a>
+  <a class="chip" href="#needs"><span class="state hold">On hold</span><span class="n">1</span></a>
+</nav>
+
+<main id="main">
+<section id="needs" aria-labelledby="needs-h">
+<h2 class="section-h" id="needs-h">Needs you <span class="count">11 of 31 shown</span></h2>
+
+<details class="group" open>
+  <summary><h3>Say yes or no</h3><span class="n">2 shown</span></summary>
+  <ul class="cards">
+    <li class="card blocked">
+      <div class="meta"><span class="proj">Infra</span><span class="state blocked">Blocked</span><span>cl-8.infra gen 7</span></div>
+      <p class="ask">Yes: infra attaches the ten new repositories with push, dev only, for the compaction hook</p>
+      <div class="actions"><button class="btn primary" type="button">Yes</button><button class="btn" type="button">No</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+    <li class="card blocked">
+      <div class="meta"><span class="proj">Knee VR</span><span class="state blocked">Blocked</span><span>cl-8.knee-vr.conductor gen 1</span></div>
+      <p class="ask">Yes to the cost quote</p>
+      <div class="actions"><button class="btn primary" type="button">Yes</button><button class="btn" type="button">No</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+  </ul>
+</details>
+
+<details class="group" open>
+  <summary><h3>Choose</h3><span class="n">1 shown</span></summary>
+  <ul class="cards">
+    <li class="card">
+      <div class="meta"><span class="proj">AWS</span><span class="state idle">Idle</span><span>cl-8.aws.conductor gen 8</span></div>
+      <p class="ask">AWS cell stays on cl-8 or folds into cl-2</p>
+      <div class="actions"><button class="btn" type="button">Stay on cl-8</button><button class="btn" type="button">Fold into cl-2</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+  </ul>
+</details>
+
+<details class="group compact" open>
+  <summary><h3>Answer</h3><span class="n">4 shown</span></summary>
+  <ul class="cards">
+    <li class="card blocked">
+      <div class="meta"><span class="proj">Knee VR</span><span class="state blocked">Blocked</span><span>cl-8.knee-vr.conductor gen 1</span></div>
+      <p class="ask">Which roles run on cl-8 or elsewhere</p>
+      <div class="actions"><button class="btn primary" type="button">Answer</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+    <li class="card partly">
+      <div class="meta"><span class="proj">Padel</span><span class="state partly">Partly blocked</span><span>cl-8.padel.conductor gen 11</span></div>
+      <p class="ask">padel.production: which route for the master render</p>
+      <div class="actions"><button class="btn primary" type="button">Answer</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+    <li class="card partly">
+      <div class="meta"><span class="proj">Padel</span><span class="state partly">Partly blocked</span><span>cl-8.padel.conductor gen 11</span></div>
+      <p class="ask">Whether the contact rule applies to a coach site, and that coach's consent</p>
+      <div class="actions"><button class="btn primary" type="button">Answer</button><a class="btn quiet thread" href="#chat">Open thread</a><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+    <li class="card paused">
+      <div class="meta"><span class="proj">Sites</span><span class="state paused">Paused</span><span>cl-8.sites.conductor gen 2</span></div>
+      <p class="ask">Answers to the eight sovereignwebsite.ai questions</p>
+      <div class="actions"><button class="btn primary" type="button">Answer</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+  </ul>
+</details>
+
+<details class="group" open>
+  <summary><h3>Do it yourself</h3><span class="n">2 shown</span></summary>
+  <ul class="cards">
+    <li class="card blocked">
+      <div class="meta"><span class="proj">SG/Send</span><span class="state blocked">Blocked</span><span>cl-8.send.conductor gen 5</span></div>
+      <p class="ask">Merge request bfb369a</p>
+      <div class="actions"><a class="btn primary" href="#needs">Open on GitHub ↗</a><button class="btn" type="button">Done</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+    <li class="card blocked">
+      <div class="meta"><span class="proj">Infra</span><span class="state blocked">Blocked</span><span>cl-8.infra gen 7</span></div>
+      <p class="ask">Merge infra's IaC key</p>
+      <div class="actions"><a class="btn primary" href="#needs">Open on GitHub ↗</a><button class="btn" type="button">Done</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+  </ul>
+</details>
+
+<details class="group">
+  <summary><h3>Say it in a session</h3><span class="n">2 shown</span></summary>
+  <ul class="cards">
+    <li class="card progress">
+      <div class="meta"><span class="proj">Licence to Operate</span><span class="state progress">In progress</span><span>cl-8.licence-to-operate gen 1</span></div>
+      <p class="ask">R1 lane sentence in each candidate's own session</p>
+      <div class="actions"><button class="btn primary" type="button">Copy</button><button class="btn" type="button">Done</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+    <li class="card blocked">
+      <div class="meta"><span class="proj">SG/Send</span><span class="state blocked">Blocked</span><span>cl-8.send.conductor gen 5</span></div>
+      <p class="ask">Lane sentence for the licence</p>
+      <div class="actions"><button class="btn primary" type="button">Copy</button><button class="btn" type="button">Done</button><button class="btn quiet" type="button" aria-label="More">···</button></div>
+    </li>
+  </ul>
+</details>
+
+</section>
+
+<h2 class="section-h" id="projects">Projects</h2>
+<p class="note">The state scale, one card each. Seven of the 14 projects shown.</p>
+<ul class="projects">
+  <li class="project"><h3>Services factory</h3><span class="state running">Running</span><p>cl-8.services.conductor gen 5</p></li>
+  <li class="project"><h3>Licence to Operate</h3><span class="state progress">In progress</span><p>cl-8.licence-to-operate gen 1</p></li>
+  <li class="project"><h3>Padel</h3><span class="state partly">Partly blocked</span><p>cl-8.padel.conductor gen 11</p></li>
+  <li class="project"><h3>CRM and Black Hat EU follow-up</h3><span class="state blocked">Blocked</span><p>cl-8.crm.conductor gen 8</p></li>
+  <li class="project"><h3>Observability</h3><span class="state hold">On hold</span><p>cl-8.observability.conductor gen 8</p></li>
+  <li class="project"><h3>Sites</h3><span class="state paused">Paused</span><p>cl-8.sites.conductor gen 2</p></li>
+  <li class="project"><h3>Gmail</h3><span class="state idle">Idle</span><p>cl-8.gmail.conductor gen 3</p></li>
+</ul>
+</main>
+<footer class="foot"><p>Design v0.1 by cl-8.programme.designer. Tokens: <a href="tokens.css">tokens.css</a>. Components: <a href="board.css">board.css</a>. <a href="#chat">Open the chat sheet</a>.</p></footer>
+</div>
+
+<aside class="chatbar" aria-label="Chat">
+  <a class="open" href="#chat"><span aria-hidden="true">💬</span>&nbsp;Chat with the programme manager</a>
+  <span class="badge">2 new</span>
+</aside>
+
+<section class="sheet" id="chat" aria-label="Chat with the programme manager">
+  <header>
+    <div><h2>Programme manager</h2><span class="sub">Connected · replies come when the programme manager is awake</span></div>
+    <a class="btn quiet" href="#needs">Close</a>
+  </header>
+  <ol class="msgs">
+    <li class="msg me"><span class="ref">About: Whether the contact rule applies to a coach site</span>Sample message from the owner, for the design.<span class="when">15:02 · Sent</span></li>
+    <li class="msg">Sample signed reply from the programme manager, for the design.<span class="when">15:04</span></li>
+  </ol>
+  <p class="notice">What you send here goes to cl-8.programme-manager and may be acted on. Do not include anything private you would not want an agent to read.</p>
+  <div class="compose">
+    <label><span class="vh">Message</span><textarea rows="1" placeholder="Message"></textarea></label>
+    <button class="btn primary" type="button">Send</button>
+  </div>
+</section>
+</body>
+</html>

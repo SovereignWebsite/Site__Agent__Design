@@ -1,0 +1,113 @@
+/* Programme board: design tokens v0 (cl-8.programme.designer, 11 Dec 2026)
+   One source for colour, type, space and state. No third-party fonts.
+   Light by default; dark by prefers-color-scheme; print forces light. */
+
+:root {
+  /* Surfaces and text (light) */
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --surface-2: #f3f1eb;
+  --fg: #1d1d1b;
+  --fg-muted: #5a5954;
+  --line: #e2dfd5;
+  --line-strong: #c9c5b8;
+  --accent: #2f6b4f;
+  --accent-fg: #ffffff;
+  --focus: #1f5fbf;
+
+  /* State scale: always shown as icon plus word, colour only reinforces.
+     -fg is text on --bg/--surface (>= 4.5:1), -bg is the chip tint, -edge the card stripe. */
+  --st-running-fg: #23613f;   --st-running-bg: #e3f1e8;   --st-running-edge: #3c8a5f;
+  --st-progress-fg: #1d5a73;  --st-progress-bg: #e1eff5;  --st-progress-edge: #3384a6;
+  --st-partly-fg: #7f4f00;    --st-partly-bg: #fbecd2;    --st-partly-edge: #c98a1b;
+  --st-blocked-fg: #9b2626;   --st-blocked-bg: #f8e1df;   --st-blocked-edge: #c43c3c;
+  --st-hold-fg: #5a4a8a;      --st-hold-bg: #ece8f6;      --st-hold-edge: #8573b8;
+  --st-idle-fg: #5a5954;      --st-idle-bg: #ecebe6;      --st-idle-edge: #a3a199;
+
+  /* Notices */
+  --stale-fg: #7f4f00;
+  --stale-bg: #fdf3df;
+  --stale-line: #e8c37a;
+
+  /* Type: system stack only; scale ratio about 1.2 */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --fs-xs: 0.75rem;    /* 12px: print footer only */
+  --fs-sm: 0.8125rem;  /* 13px: meta line (project, state, owner) */
+  --fs-base: 1rem;     /* 16px: body, buttons */
+  --fs-md: 1.0625rem;  /* 17px: the ask on a card */
+  --fs-lg: 1.25rem;    /* 20px: group headings */
+  --fs-xl: 1.625rem;   /* 26px: page title */
+  --fs-num: 2rem;      /* 32px: headline count */
+  --lh-tight: 1.25;
+  --lh: 1.5;
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 650;
+
+  /* Space (4px base) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+
+  /* Shape, size, motion */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --target: 44px;          /* minimum tap target */
+  --bar-h: 56px;           /* bottom chat bar */
+  --edge-w: 4px;           /* card state stripe */
+  --page-max: 64rem;
+  --sheet-side-w: 24rem;   /* chat as side panel from 900px */
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-sheet: 0 -8px 24px rgba(0, 0, 0, 0.18);
+  --ease: 160ms ease-out;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141513;
+    --surface: #1c1d1a;
+    --surface-2: #252622;
+    --fg: #ecebe6;
+    --fg-muted: #aeaca4;
+    --line: #2f302b;
+    --line-strong: #46473f;
+    --accent: #7fc3a0;
+    --accent-fg: #0f1a14;
+    --focus: #8ab4ff;
+
+    --st-running-fg: #8fd4ad;   --st-running-bg: #1d3327;   --st-running-edge: #5fb488;
+    --st-progress-fg: #8ccbe6;  --st-progress-bg: #1a2f38;  --st-progress-edge: #5aa9cc;
+    --st-partly-fg: #f0c06a;    --st-partly-bg: #3a2d14;    --st-partly-edge: #d9a23f;
+    --st-blocked-fg: #f6a1a1;   --st-blocked-bg: #3d1d1d;   --st-blocked-edge: #e06a6a;
+    --st-hold-fg: #c2b5ec;      --st-hold-bg: #2a2540;      --st-hold-edge: #9d8ad6;
+    --st-idle-fg: #b5b3ab;      --st-idle-bg: #2a2a27;      --st-idle-edge: #77756e;
+
+    --stale-fg: #f0c06a;
+    --stale-bg: #33280f;
+    --stale-line: #6b5320;
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-sheet: 0 -8px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@media print {
+  :root {
+    --bg: #ffffff; --surface: #ffffff; --surface-2: #f4f4f4;
+    --fg: #000000; --fg-muted: #444444; --line: #bbbbbb; --line-strong: #888888;
+    --accent: #1f4d38;
+    --st-running-fg: #1f4d38; --st-progress-fg: #174a5f; --st-partly-fg: #6a4200;
+    --st-blocked-fg: #8a1f1f; --st-hold-fg: #4a3c78; --st-idle-fg: #444444;
+    --st-running-bg: transparent; --st-progress-bg: transparent; --st-partly-bg: transparent;
+    --st-blocked-bg: transparent; --st-hold-bg: transparent; --st-idle-bg: transparent;
+    --stale-fg: #6a4200; --stale-bg: #ffffff;
+    color-scheme: light;
+  }
+}
