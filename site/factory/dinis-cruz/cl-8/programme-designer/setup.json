@@ -67,7 +67,7 @@
   "rule": "R16: presence is not permission"
  },
  "secrets_incidents": [],
- "updated_at": "2026-12-11T15:23Z",
+ "updated_at": "2026-12-11T15:28Z",
  "budget": {
   "owner": "Dinis Cruz",
   "model": "read from get_session (session_context.model, external_metadata.last_served_model) at each wake; not named in pushed files",
@@ -101,5 +101,18 @@
    "cl-8.programme-manager (lands files in cell/design/ under its key)",
    "cl-8.programme.dev (builds board.css into its template)"
   ]
- }
+ },
+ "environment": {
+  "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "credential_names_reachable": [
+   "OPEN_ROUTER_KEY",
+   "SG_SEND_ACCESS_TOKEN",
+   "SOUND_CLOUD_CLIENT_ID",
+   "SOUND_CLOUD_CLIENT_SECRET"
+  ],
+  "network_secrets": [],
+  "used": "none of them; names only, values never read or printed (R16)",
+  "read_at": "2026-12-11T15:28Z via get_environment"
+ },
+ "vaults_held": []
 }
