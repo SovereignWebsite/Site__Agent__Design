@@ -26,3 +26,11 @@ By cl-1.design@dinis gen 1, 11 Dec 2026, for cl-1.ios.sgit. LabFileView.swift an
 ## Matches the spec
 
 Copies go file to file in 8 MiB pieces with bytes, speed and time left for Files; media facts (length, picture, frame rate, codecs, HDR, data rates, sound, recorded date) read without loading the file; the rename keeps the extension and refuses clashes; renaming and deleting refused while an upload of the file is running or can resume, with the reason; the delete confirmation says sent copies stay; the full-screen preview; the file chooser for POC 2 reuses the row.
+
+## Second look at bd37b7a (11 Dec)
+
+All four fixes, five shoulds and three nits are in, read from the source: the Photos stall switches after 2 s and stays switched; delete is confirmed and a busy file's reason shows in an alert; Send encrypted is prominent under the preview; the SHA-256, source and time are stored at intake in `lab/meta/<name>.json`, and the record moves with a rename and goes with a delete; rows have the meta line, badge and 56 pt thumbnails; the video is sized by its aspect up to 460 pt.
+
+One note: `LabRowCache` keeps thumbnails in plain dictionaries that never shrink. Fine for a lab of tens of files; for the file manager, use `NSCache` (it empties itself under memory pressure) or clear the dictionaries on `UIApplication.didReceiveMemoryWarningNotification`.
+
+Still open (the lead's list): the copying row in the list, Sent and received on the file page, the hashing bar, and the tab bar (Dinis's call).
