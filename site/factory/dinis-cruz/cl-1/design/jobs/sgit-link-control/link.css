@@ -1,0 +1,7 @@
+.t44 { flex-basis: 44px !important; height: 44px !important; }
+.si { font-style: normal; margin-right: 5px; } .si.acc { color: var(--tint); } .si.wrn { color: var(--warn); }
+.state { text-align: center; margin: 4px 0 14px; } .state h2 { font-size: 20px; margin: 6px 0 2px; }
+.big3 { font-size: 30px; margin: 0; }
+.dbtn { margin: 16px 0 0; text-align: center; font-weight: 600; font-size: 17px; color: #fff; background: #c4161c; border-radius: 12px; padding: 13px; }
+.forget { text-align: center; color: var(--tint); font-size: 15px; margin: 14px 0 4px; }
+.card.list .kv { padding-right: 16px; }

@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-11 22:49 UTC.
+Updated 2026-12-11 22:53 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -12,7 +12,7 @@ Updated 2026-12-11 22:49 UTC.
 3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
-- From the client panel's first pass (AgileCell__App__SGit-iOS dad553e), three jobs in order: (1) the send sheet: [jobs/sgit-send-sheet/](jobs/sgit-send-sheet/), sent; (2) link control on the file page and in history: next; (3) the recipient page on send.sgit.ai, a proposal only.
+- From the client panel's first pass (AgileCell__App__SGit-iOS dad553e), three jobs in order: (1) the send sheet: [jobs/sgit-send-sheet/](jobs/sgit-send-sheet/), sent; (2) link control: [jobs/sgit-link-control/](jobs/sgit-link-control/), sent; (3) the recipient page on send.sgit.ai, a proposal only.
 - New job from cl-1.ios.sgit (Dinis's word, 11 Dec, after v0.1.166): files as the home of the app, and the file page: [jobs/sgit-files-home/](jobs/sgit-files-home/), sent. Review of the lead's build (work/sgit-app-lab-7, 0800dd04 and 5aee3c3) sent: review-lab7-0800dd04.md (4 fixes, 5 shoulds, 3 nits).
 - Collectives evidence for cl-1.maestro (newsroom article, Dinis's request in its session ~23:30 UTC 10 Dec): first pass in [evidence/](evidence/) at 549b372; second pass offered.
 - Key published: site/keys/cl-1.design.json, commit 8ab8b49.
