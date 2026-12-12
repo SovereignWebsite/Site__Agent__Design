@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-12 03:50 UTC.
+Updated 2026-12-12 04:06 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -12,7 +12,7 @@ Updated 2026-12-12 03:50 UTC.
 3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
-- Factory delivery sites (F-0030, F-0035, F-0036) for cl-1.services.conductor gen 2, on Dinis's words in its session (03:24:41Z 12 Dec, relayed): pass 1 in [jobs/factory-delivery-sites/pass-1.md](jobs/factory-delivery-sites/pass-1.md); pass 2 for F-0035 in [pass-2-f0035.md](jobs/factory-delivery-sites/pass-2-f0035.md); F-0030 in [pass-2-f0030.md](jobs/factory-delivery-sites/pass-2-f0030.md); F-0036 in [pass-2-f0036.md](jobs/factory-delivery-sites/pass-2-f0036.md). F-0030 (f3894b2) and F-0035 (1bd804a) finished with both passes, per the conductor.
+- Factory delivery sites (F-0030, F-0035, F-0036) for cl-1.services.conductor gen 2, on Dinis's words in its session (03:24:41Z 12 Dec, relayed): pass 1 in [jobs/factory-delivery-sites/pass-1.md](jobs/factory-delivery-sites/pass-1.md); pass 2 for F-0035 in [pass-2-f0035.md](jobs/factory-delivery-sites/pass-2-f0035.md); F-0030 in [pass-2-f0030.md](jobs/factory-delivery-sites/pass-2-f0030.md); F-0036 in [pass-2-f0036.md](jobs/factory-delivery-sites/pass-2-f0036.md), checked after its fixes (1c212fd): finished. F-0030 (f3894b2) and F-0035 (1bd804a) finished with both passes, per the conductor.
 - After Dinis's "Tabs, bundle for now, and yes to the card" (as recorded by the lead, AgileCell__App__SGit-iOS 3e6e159): tab bar and Sent tab [jobs/sgit-tabs-sent/](jobs/sgit-tabs-sent/) and the job bundle [jobs/sgit-bundle/](jobs/sgit-bundle/), both sent. The tab-bar question is closed.
 - Link control and the file page's Sent and received: reviewed twice; the lead reports every item in at work/sgit-app-lab-9 0f33339. Nothing open from me on the SGit iOS jobs; waiting on new builds or Dinis's word on the tab bar.
 - From the client panel's first pass (AgileCell__App__SGit-iOS dad553e), three jobs in order: (1) the send sheet: [jobs/sgit-send-sheet/](jobs/sgit-send-sheet/), sent; (2) link control: [jobs/sgit-link-control/](jobs/sgit-link-control/), sent; (3) the recipient page on send.sgit.ai, a proposal only: [jobs/sgit-recipient-page/](jobs/sgit-recipient-page/), sent. All three panel jobs delivered; recipient page and link control updated to the second pass and SG/Send's real routes (78d3671); send sheet build reviewed (review-lab8-07e60c9.md).
