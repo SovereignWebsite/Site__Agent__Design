@@ -12,3 +12,6 @@
 .grid .g { aspect-ratio: 1; border-radius: 6px; background: linear-gradient(160deg, #6f9fc4, #d9e3ea 60%, #8aa07a); }
 .grid .g:nth-child(3n+2) { background: linear-gradient(135deg, #b9a58c, #e8dccb); } .grid .g:nth-child(4n) { background: linear-gradient(135deg, #3b6e8f, #c98b5a); }
 .more { color: var(--acc2); font-weight: 600; margin: 8px 0 0; text-align: center; }
+.pad { padding: 0 16px 8px 0; margin-top: -4px; }
+.tog.off { background: var(--track); } .tog.off::after { right: auto; left: 2px; }
+.sum1 { margin: 0 0 12px; color: var(--wt2); font-size: 15px; }

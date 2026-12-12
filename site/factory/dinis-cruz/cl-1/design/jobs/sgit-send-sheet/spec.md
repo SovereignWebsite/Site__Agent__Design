@@ -39,6 +39,8 @@ From **Send encrypted** on the file page, the leading swipe and the context menu
 
 **3.8 The button**, pinned at the bottom (`safeAreaInset(edge: .bottom)`), full width, `.borderedProminent`, 50 pt: it names what it does, **Send 2.0 GB** or **Send smaller copy · 310 MB** or **Send on Wi-Fi · 2.0 GB** (when waiting). Under it, `.footnote`, `.secondary`: "Encrypted on this phone. The server never sees the file."
 
+**3.9 Your name and a note** (12 Dec, from the bundle format: every send carries a card, a single file being a bundle of one): **Your name** read-only from Settings ("Set your name" when empty) and an optional **Note**, both sealed in the card for the recipient's page.
+
 ## 4. After Send
 
 The sheet closes; the file's row and the In motion card show progress (files spec 3.1). When it finishes, a **Sent** sheet (medium):
