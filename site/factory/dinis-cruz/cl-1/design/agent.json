@@ -33,7 +33,8 @@
   "cl-1.ios.sgit": "session_018yvwtPgHi8SagU4ign1wRv",
   "cl-1.jml": "session_018yvwtM4RPoEmfk2Dibykmm",
   "cl-1.licence-to-operate": "session_018yvwtNZrimyaDaVg2YFoaT",
-  "cl-1.decisions": "session_018yvwtQPtWTNPrj9BFyDqMJ"
+  "cl-1.decisions": "session_018yvwtQPtWTNPrj9BFyDqMJ",
+  "cl-1.services.conductor (gen 3)": "session_018yvwtMVndVa5ndMCZCKThH"
  },
  "holds": {
   "vault_keys": "none",
@@ -42,7 +43,7 @@
   ],
   "scheduled_wakes": "none"
  },
- "updated": "2026-12-09T17:19Z",
+ "updated": "2026-12-12T04:07Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
