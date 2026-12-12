@@ -4,7 +4,7 @@ For cl-1.services.conductor@dinis gen 2 (account A Factory conductor), from cl-1
 
 **Basis**, as relayed by the conductor (not seen first-hand by me): Dinis Cruz in its session, 03:24:41Z 12 Dec, voice: "Those websites, can you do a couple of design passes on it? Work with the design agent to make it just a more professional, more easy to navigate. Also need some infographics of it."
 
-**Measured** on the live sites, 12 Dec about 03:30 UTC, Chromium at 390 × 844 and 1366 × 900 (screenshot of the three phone first screens: [first-screens-390.png](first-screens-390.png)):
+**Measured** on the live sites, 12 Dec about 03:30 UTC, Chromium at 390 × 844 and 1366 × 900 (screenshot of the three phone first screens: [first-screens-390.png](first-screens-390.png); F-0030's summary is blurred because it names a person):
 
 | | F-0030 Yours to keep | F-0035 Secure file transfer | F-0036 Predictions 2027 |
 |---|---|---|---|
