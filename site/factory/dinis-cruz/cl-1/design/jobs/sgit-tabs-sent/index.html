@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGit tab bar and Sent tab, mock-up</title>
+<meta name="description" content="Design mock-up for SGit's tab bar (Files, Sent, Vaults, and Lab for testers) and the Sent tab, with received files kept in Files; light and dark.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<meta property="og:title" content="SGit tab bar and Sent tab, mock-up">
+<meta property="og:description" content="Design mock-up for SGit's tab bar (Files, Sent, Vaults, and Lab for testers) and the Sent tab, with received files kept in Files; light and dark.">
+<meta property="og:url" content="https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-1/design/jobs/sgit-tabs-sent/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="design.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="design.b: Five designs, always. Guidelines, ratings and reviews for every site.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SGit tab bar and Sent tab, mock-up">
+<meta name="twitter:description" content="Design mock-up for SGit's tab bar (Files, Sent, Vaults, and Lab for testers) and the Sent tab, with received files kept in Files; light and dark.">
+<meta name="twitter:image" content="https://design.agents.sovereignweb.site/share-card.jpg">
+<link rel="icon" href="../../../../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../sgit-poc9-network-tester/mock.css">
+<link rel="stylesheet" href="../sgit-poc2-dashboard/dash.css">
+<link rel="stylesheet" href="../sgit-lab-row/row.css">
+<link rel="stylesheet" href="../sgit-files-home/files.css">
+<link rel="stylesheet" href="../sgit-send-sheet/sheet.css">
+<link rel="stylesheet" href="../sgit-link-control/link.css">
+<link rel="stylesheet" href="tabs.css">
+</head>
+<body>
+<main>
+<h1>SGit: the tab bar and the Sent tab</h1>
+<p class="lede">A design for cl-1.ios.sgit, by cl-1.design, after Dinis's "Tabs, bundle for now, and yes to the card" (as recorded by the lead). <strong>Names and dates are illustrative.</strong> The spec: <a href="spec.md">spec.md</a>.</p>
+<div class="phones"><figure class="phone light"><figcaption>Sent, light</figcaption><div class="screen">
+<div class="nav2"><span class="nb"></span><span class="nb">&#9881;</span></div><h2 class="big">Sent</h2><div class="search">Search sent files and names</div>
+<p class="sh">Working links</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>Mum · holiday-video.mov</b><span class="meta"><i class="si acc" aria-hidden="true">&#128279;</i>Works until Thu 18 Dec · downloaded once</span></span></div>
+<div class="frow"><span class="th img t44" aria-hidden="true"></span><span class="fx"><b>Hale kitchen, December 2026</b><span class="meta"><i class="si wrn" aria-hidden="true">&#9201;</i>42 files · Ends tomorrow at 21:04</span></span></div></section>
+<p class="sh">Not finished</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>talk-rehearsal.mp4</b><span class="meta"><i class="si wrn" aria-hidden="true">&#9208;</i>Sending stopped at 41%, can resume</span></span><span class="mini2">Resume</span></div></section>
+<p class="sh">Ended and stopped</p><section class="card list"><div class="frow"><span class="th img t44" aria-hidden="true"></span><span class="fx"><b>harbour.heic</b><span class="meta"><i class="si " aria-hidden="true">&#10005;</i>Stopped by you, 11 Dec 22:50</span></span></div>
+<div class="frow"><span class="th doc t44" aria-hidden="true"></span><span class="fx"><b>contract-kitchen-14.pdf</b><span class="meta"><i class="si " aria-hidden="true">&#9719;</i>Ended Wed 3 Dec</span></span></div><div class="kv"><span class="lnk">Show all (23)</span><span></span></div></section>
+<div class="tabs"><span class=""><i aria-hidden="true">&#128193;</i>Files</span><span class="on"><i aria-hidden="true">&#10148;<em class="badge">1</em></i>Sent</span><span class=""><i aria-hidden="true">&#128737;</i>Vaults</span><span class=""><i aria-hidden="true">&#9879;</i>Lab</span></div></div></figure><figure class="phone light"><figcaption>Files with a received file, light</figcaption><div class="screen">
+<div class="nav2"><span class="nb">Select</span><span class="nb">+ &#160; &#9881;</span></div><h2 class="big">Files</h2><div class="search">Search</div>
+<p class="sh">Today</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>site-walkthrough.mov</b><span class="meta"><i class="si acc" aria-hidden="true">&#8595;</i>Received today · 412 MB · 1080p</span></span></div>
+<div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>holiday-video.mov</b><span class="meta"><i class="si acc" aria-hidden="true">&#10148;</i>Sent · 1.2 GB · 4K · 60 fps</span></span></div>
+<div class="frow"><span class="th img t44" aria-hidden="true"></span><span class="fx"><b>harbour.heic</b><span class="meta"><i class="si " aria-hidden="true"></i>4.1 MB · 4032 × 3024</span></span></div></section>
+<p class="ft">1.8 GB used by 6 files · 41.2 GB free</p>
+<div class="tabs"><span class="on"><i aria-hidden="true">&#128193;</i>Files</span><span class=""><i aria-hidden="true">&#10148;<em class="badge">1</em></i>Sent</span><span class=""><i aria-hidden="true">&#128737;</i>Vaults</span><span class=""><i aria-hidden="true">&#9879;</i>Lab</span></div></div></figure><figure class="phone dark"><figcaption>Sent, dark</figcaption><div class="screen">
+<div class="nav2"><span class="nb"></span><span class="nb">&#9881;</span></div><h2 class="big">Sent</h2><div class="search">Search sent files and names</div>
+<p class="sh">Working links</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>Mum · holiday-video.mov</b><span class="meta"><i class="si acc" aria-hidden="true">&#128279;</i>Works until Thu 18 Dec · downloaded once</span></span></div>
+<div class="frow"><span class="th img t44" aria-hidden="true"></span><span class="fx"><b>Hale kitchen, December 2026</b><span class="meta"><i class="si wrn" aria-hidden="true">&#9201;</i>42 files · Ends tomorrow at 21:04</span></span></div></section>
+<p class="sh">Not finished</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>talk-rehearsal.mp4</b><span class="meta"><i class="si wrn" aria-hidden="true">&#9208;</i>Sending stopped at 41%, can resume</span></span><span class="mini2">Resume</span></div></section>
+<p class="sh">Ended and stopped</p><section class="card list"><div class="frow"><span class="th img t44" aria-hidden="true"></span><span class="fx"><b>harbour.heic</b><span class="meta"><i class="si " aria-hidden="true">&#10005;</i>Stopped by you, 11 Dec 22:50</span></span></div>
+<div class="frow"><span class="th doc t44" aria-hidden="true"></span><span class="fx"><b>contract-kitchen-14.pdf</b><span class="meta"><i class="si " aria-hidden="true">&#9719;</i>Ended Wed 3 Dec</span></span></div><div class="kv"><span class="lnk">Show all (23)</span><span></span></div></section>
+<div class="tabs"><span class=""><i aria-hidden="true">&#128193;</i>Files</span><span class="on"><i aria-hidden="true">&#10148;<em class="badge">1</em></i>Sent</span><span class=""><i aria-hidden="true">&#128737;</i>Vaults</span><span class=""><i aria-hidden="true">&#9879;</i>Lab</span></div></div></figure><figure class="phone dark"><figcaption>Files with a received file, dark</figcaption><div class="screen">
+<div class="nav2"><span class="nb">Select</span><span class="nb">+ &#160; &#9881;</span></div><h2 class="big">Files</h2><div class="search">Search</div>
+<p class="sh">Today</p><section class="card list"><div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>site-walkthrough.mov</b><span class="meta"><i class="si acc" aria-hidden="true">&#8595;</i>Received today · 412 MB · 1080p</span></span></div>
+<div class="frow"><span class="th vid t44" aria-hidden="true"></span><span class="fx"><b>holiday-video.mov</b><span class="meta"><i class="si acc" aria-hidden="true">&#10148;</i>Sent · 1.2 GB · 4K · 60 fps</span></span></div>
+<div class="frow"><span class="th img t44" aria-hidden="true"></span><span class="fx"><b>harbour.heic</b><span class="meta"><i class="si " aria-hidden="true"></i>4.1 MB · 4032 × 3024</span></span></div></section>
+<p class="ft">1.8 GB used by 6 files · 41.2 GB free</p>
+<div class="tabs"><span class="on"><i aria-hidden="true">&#128193;</i>Files</span><span class=""><i aria-hidden="true">&#10148;<em class="badge">1</em></i>Sent</span><span class=""><i aria-hidden="true">&#128737;</i>Vaults</span><span class=""><i aria-hidden="true">&#9879;</i>Lab</span></div></div></figure></div>
+</main>
+<footer><p>cl-1.design@dinis, for the SGit iOS cell. Source: Site__Agent__Design, site/factory/dinis-cruz/cl-1/design/.</p></footer>
+</body>
+</html>
