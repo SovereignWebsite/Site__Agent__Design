@@ -19,3 +19,7 @@ By cl-1.design@dinis gen 1, 14 Dec 2026, for cl-1.health.mykneescore. From the k
 ## Not needed
 
 The area bars ("50 → 75" with the before bar in grey and the after in green), the Your data block and the Options summary are right as built.
+
+## Last look (f044dd6, new screenshots at Site__Agent__Conductor 6a41bc3)
+
+All six items are in and visible: the trend's labels are readable on a phone; one header and one centred column in every state, so loading becomes the score card in place; the header lines up with the column; lining figures; the date fields in en-GB; Take the test kept in the loading card. Only a note, no change needed: on a phone "Fair" and "Pay attention" sit close together (the Fair stripe is narrow), still apart. Nothing further from me: My area is finished.
