@@ -1,0 +1,39 @@
+.mk { --iv: #faf7ef; --gr: #16382d; --gr2: #0e2b22; --gd: #b58f47; --gdt: #7d6230; --gdl: #d4b06a; --ink: #1e2a25; --mut: #55625c; --ln2: #e4ddcc; }
+.mks { background: var(--iv); color: var(--ink); padding: 18px 16px 20px; border-radius: 28px; font: 16px/1.5 system-ui, -apple-system, sans-serif; border: 1px solid var(--ln2); }
+.kick { margin: 0; color: var(--gdt); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; }
+.t2 { font-family: Georgia, "Cormorant Garamond", serif; font-weight: 500; font-size: 26px; margin: 2px 0 14px; color: var(--gr); }
+.score { background: var(--gr); color: #f3efe3; border-radius: 16px; padding: 16px; }
+.lab { margin: 0; color: var(--gdl); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+.big5 { margin: 4px 0 0; font-family: Georgia, serif; font-size: 56px; line-height: 1; } .big5 span { font: 15px system-ui, sans-serif; }
+.band { margin: 6px 0 10px; font-weight: 600; }
+.score svg { display: block; max-width: 100%; height: auto; }
+.bandg { fill: rgba(212,176,106,.16); } .bandp { fill: rgba(255,255,255,.06); }
+.win { fill: none; stroke: var(--gdl); stroke-dasharray: 3 3; }
+.bl { fill: #cfc8b4; font-size: 10.5px; } .ax2 { fill: #cfc8b4; font-size: 11px; } .pv { fill: #fff; font-size: 12px; font-weight: 700; }
+.ln { stroke: var(--gdl); stroke-width: 2.5; } .pt { fill: var(--gdl); stroke: var(--gr); stroke-width: 2; }
+.next { margin: 8px 0 12px; font-size: 14px; color: #e6e0cf; }
+.gold { background: var(--gd); color: var(--gr2); font-weight: 700; text-align: center; border-radius: 999px; padding: 13px; }
+.rep { text-align: center; margin: 10px 0 0; text-decoration: underline; font-size: 15px; }
+.h3 { font-family: Georgia, serif; font-weight: 500; font-size: 21px; color: var(--gr); margin: 20px 0 8px; }
+.res { background: #fff; border: 1px solid var(--ln2); border-radius: 12px; }
+.rr { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid var(--ln2); min-height: 44px; } .rr:last-child { border-bottom: 0; }
+.rr span:first-child { flex: 1; display: flex; flex-direction: column; } .rr small { color: var(--mut); font-size: 13px; }
+.sc { font-family: Georgia, serif; font-size: 24px; color: var(--gr); } .chev2 { color: var(--mut); font-size: 20px; }
+.tl { margin: 10px 2px 14px; font-size: 15px; text-decoration: underline; color: var(--gr); }
+.fold { border-top: 1px solid var(--ln2); padding: 12px 2px; color: var(--gr); font-weight: 600; }
+.disc { color: var(--mut); font-size: 13px; margin: 14px 0 0; }
+.steps { list-style: none; padding: 0; margin: 10px 0 14px; } .steps li { padding: 6px 0 6px 28px; position: relative; }
+.steps li::before { position: absolute; left: 0; width: 20px; text-align: center; font-weight: 700; }
+.steps .ok::before { content: "\2713"; color: var(--gdl); } .steps .go::before { content: "\25CC"; color: #fff; } .steps .wait { color: #b9b29e; } .steps .wait::before { content: "\00B7"; }
+.hint { margin: 8px 0 0; font-size: 13px; color: #e6e0cf; text-align: center; }
+.skel .sk { display: block; height: 14px; width: 70%; border-radius: 7px; background: #ece6d6; }
+.tbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; color: var(--gr); }
+.opt { border: 1px solid var(--gr); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+.panel { background: #fff; border: 1px solid var(--ln2); border-radius: 12px; padding: 12px; }
+.pl { margin: 4px 0 6px; font-size: 13px; color: var(--mut); font-weight: 600; }
+.seg3 { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; } .seg3 span { border: 1px solid var(--ln2); border-radius: 999px; padding: 6px 12px; font-size: 14px; }
+.seg3 .on { background: var(--gr); color: #fff; border-color: var(--gr); }
+.sum2 { margin: 10px 0; font-size: 13px; color: var(--gdt); font-weight: 600; }
+.q { font-family: Georgia, serif; font-size: 19px; color: var(--gr); margin: 8px 0 10px; }
+.ans { background: #fff; border: 1px solid var(--ln2); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
+.ans.last { border: 1.5px dashed var(--gdt); } .ans small { display: block; color: var(--gdt); font-size: 12px; font-weight: 600; }
