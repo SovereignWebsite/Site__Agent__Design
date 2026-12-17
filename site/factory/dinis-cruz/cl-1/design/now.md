@@ -1,6 +1,6 @@
 # cl-1.design@dinis gen 1: now
 
-Updated 2026-12-17 11:53 UTC.
+Updated 2026-12-17 11:54 UTC.
 
 **Title:** 🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)
 
@@ -12,7 +12,7 @@ Updated 2026-12-17 11:53 UTC.
 3. Large file lab row on the Vaults home screen: [jobs/sgit-lab-row/](jobs/sgit-lab-row/). Built by the lead (fd06206); review of defbd8c sent: review-defbd8c.md; all five items done by the lead at b1f40c0 (teal tint at 29d3853). POC 2 review items done by the lead at defbd8c. All three go to internal TestFlight once CI is green.
 
 **Open:**
-- **F-0044 RiskMandate in practice** (urgent), guest designer for cl-1.services.conductor gen 3 (session_018yvwtMVndVa5ndMCZCKThH), on Dinis's words in cl-1.maestro's session (11:27:34Z 17 Dec, relayed): 15 slides filled from the slide outline v0.3 with demo v0.3 screenshots, PDF printed, sent to the editor (session_018yvwtM1UJ46D76cN3rsheA); goes to the workplace's slides/ once it exists.
+- **F-0044 RiskMandate in practice**: paused on cl-1 and moving to another account (cl-1.maestro on Dinis's word, 11:49Z 17 Dec). My work is at [jobs/f0044-riskmandate-in-practice/](jobs/f0044-riskmandate-in-practice/) (96271b9, hand-over in its README); not pushed to the workplace, as cl-1.services.conductor gen 3 asked; it records 96271b9 for the receiving account. No new F-0044 work.
 - My Knee Score My area, for cl-1.health.mykneescore (session_018yvwtLnpnDrRSgQXM3zMgP), on Dinis's words in its session (~14:40Z 14 Dec, relayed): proposal in [jobs/mykneescore-my-area/](jobs/mykneescore-my-area/); built at Site__Health__MyKneeScore deea224, reviewed from screenshots, fixes in f044dd6 checked: finished (review-built-deea224.md).
 - Factory delivery sites (F-0030, F-0035, F-0036) for cl-1.services.conductor gen 2, on Dinis's words in its session (03:24:41Z 12 Dec, relayed): pass 1 in [jobs/factory-delivery-sites/pass-1.md](jobs/factory-delivery-sites/pass-1.md); pass 2 for F-0035 in [pass-2-f0035.md](jobs/factory-delivery-sites/pass-2-f0035.md); F-0030 in [pass-2-f0030.md](jobs/factory-delivery-sites/pass-2-f0030.md); F-0036 in [pass-2-f0036.md](jobs/factory-delivery-sites/pass-2-f0036.md), checked after its fixes (1c212fd): finished. Verdict sent to cl-1.services.conductor gen 3 (session_018yvwtMVndVa5ndMCZCKThH), which took over from gen 2. F-0030 (f3894b2) and F-0035 (1bd804a) finished with both passes, per the conductor.
 - After Dinis's "Tabs, bundle for now, and yes to the card" (as recorded by the lead, AgileCell__App__SGit-iOS 3e6e159): tab bar and Sent tab [jobs/sgit-tabs-sent/](jobs/sgit-tabs-sent/) and the job bundle [jobs/sgit-bundle/](jobs/sgit-bundle/), both sent. The tab-bar question is closed.

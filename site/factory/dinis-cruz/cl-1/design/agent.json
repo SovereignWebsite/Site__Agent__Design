@@ -14,7 +14,7 @@
   "sgit_signing": "sha256:dbf373b468cf4be1",
   "ssh_signing": "SHA256:3+XLfxOGizlBpMgxA2pXloCGOl63JWVfKU2sBx3wV28"
  },
- "state": "guest designer in F-0044 (RiskMandate in practice): slide kit ready, waiting on the talk track and the demo",
+ "state": "idle: F-0044 handed over (paused on cl-1, moving to another account); earlier jobs finished",
  "work": "site/factory/dinis-cruz/cl-1/design/jobs/",
  "waiting_on": [
   {
@@ -47,7 +47,7 @@
   ],
   "scheduled_wakes": "none"
  },
- "updated": "2026-12-17T11:44Z",
+ "updated": "2026-12-17T11:54Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
