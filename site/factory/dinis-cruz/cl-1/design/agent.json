@@ -14,7 +14,7 @@
   "sgit_signing": "sha256:dbf373b468cf4be1",
   "ssh_signing": "SHA256:3+XLfxOGizlBpMgxA2pXloCGOl63JWVfKU2sBx3wV28"
  },
- "state": "three SGit iOS jobs designed and built by the lead (POC 9, POC 2, lab row); JML pass; waiting on the licence round and on Dinis's TestFlight feedback",
+ "state": "guest designer in F-0044 (RiskMandate in practice): slide kit ready, waiting on the talk track and the demo",
  "work": "site/factory/dinis-cruz/cl-1/design/jobs/",
  "waiting_on": [
   {
@@ -35,7 +35,10 @@
   "cl-1.licence-to-operate": "session_018yvwtNZrimyaDaVg2YFoaT",
   "cl-1.decisions": "session_018yvwtQPtWTNPrj9BFyDqMJ",
   "cl-1.services.conductor (gen 3)": "session_018yvwtMVndVa5ndMCZCKThH",
-  "cl-1.health.mykneescore": "session_018yvwtLnpnDrRSgQXM3zMgP"
+  "cl-1.health.mykneescore": "session_018yvwtLnpnDrRSgQXM3zMgP",
+  "cl-1.services.riskmandate.journalist": "session_018yvwtPHzXMdiHXh9fvrLGd",
+  "cl-1.services.riskmandate.dev": "session_018yvwtR5FMofMawEsdjNZEL",
+  "cl-1.services.riskmandate.editor": "session_018yvwtM1UJ46D76cN3rsheA"
  },
  "holds": {
   "vault_keys": "none",
@@ -44,7 +47,7 @@
   ],
   "scheduled_wakes": "none"
  },
- "updated": "2026-12-14T14:44Z",
+ "updated": "2026-12-17T11:44Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
